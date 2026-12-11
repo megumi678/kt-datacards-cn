@@ -1,8 +1,14 @@
 # Kill Team 中文卡牌 · Tabletop Simulator
 
-为 Tabletop Simulator（TTS）提供 Kill Team 中文规则卡牌与队伍卡盒。当前资源包覆盖 **48 个队伍、1,298 张卡牌**，可在游戏内搜索队伍并生成对应卡盒。
+为 Tabletop Simulator（TTS）提供 Kill Team 中文规则卡牌与队伍卡盒。当前资源包覆盖 **50 个队伍、1,345 张卡牌**，可在游戏内搜索队伍并生成对应卡盒。
 
 本项目基于 [kt-datacards](https://github.com/Wen-Qualtu/kt-datacards) 进行中文资源适配，卡面主要来自 Warhammer Community 发布的官方简体中文规则 PDF。
+
+## 2026-12-11 更新
+
+- 新增咒缚军团（Legion of the Damned）与强蛮人暴群（Nobz Mob），共 47 张卡牌，使用 2026-12-09 发布的官方中文 PDF。
+- 调整生成器的中文名称转义，修复“混沌教派”末字显示异常。更新后需重新安装并放置生成器。
+- 本次只添加两个队伍，其他队伍规则资源保留原发布版本。新增队伍尚待游戏内验证。
 
 ## 功能
 
@@ -17,7 +23,7 @@
 
 使用前需要已安装 Tabletop Simulator，并能访问 GitHub 的原始资源域名 `raw.githubusercontent.com`。
 
-1. 在仓库首页点击 **Code → Download ZIP**，下载后完整解压。资源包约 535 MiB，下载可能需要一些时间。
+1. 在仓库首页点击 **Code → Download ZIP**，下载后完整解压。资源包约 616 MiB，下载可能需要一些时间。
 2. 打开解压后的文件夹，双击 **Install.cmd**。
 3. 脚本会将中文生成器和死亡天使示例卡盒复制到 Windows“文档”目录下的：
 
@@ -25,7 +31,7 @@
    My Games\Tabletop Simulator\Saves\Saved Objects\KT Chinese GitHub
    ```
 
-安装完成后即可进入游戏。示例卡盒仅提供死亡天使，**中文生成器可选择全部 48 个队伍**。
+安装完成后即可进入游戏。示例卡盒仅提供死亡天使，**中文生成器可选择全部 50 个队伍**。
 
 也可以手动安装：将仓库 `SavedObjects` 文件夹中的两个 JSON 文件复制到上述目录；目标目录不存在时可自行创建。
 
@@ -64,7 +70,7 @@
 - 执政官之手的大享乐者卡在本次使用的官方中文 PDF 中缺失，因此提供基于原模板英文卡的**非官方中文补译**，卡面已明确标注，数值沿用原模板。
 - 自动属性沿用原模板，未随中文卡面重新解析；若与卡面不同，请核对当前使用的规则版本。
 
-本项目已进行游戏内使用测试，以及资源引用、Lua 语法、图片解码和 48 队生成流程的模拟检查。这不代表每张卡牌均已逐一核对；构建时的检查记录见 [validation.json](validation.json)。
+本项目已进行游戏内使用测试，以及资源引用、Lua 语法、图片解码和 50 队生成流程的模拟检查。这不代表每张卡牌均已逐一核对；构建时的检查记录见 [validation.json](validation.json)。
 
 ## 项目结构
 

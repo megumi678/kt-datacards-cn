@@ -253,7 +253,8 @@ Write-Host "Installed into: $target"
     checks = validate(output, base)
     write_json(output / 'deployment.json', {'base_url':base, 'teams':reports, 'validated_asset_references':checks,
                'validation':'Static assets and Lua checks; only Angels of Death has user-confirmed in-game validation.'})
-    sources = ['tools/build_chinese_all.py','tools/create_chinese_supplements.py','tools/verify_chinese_release.py',
+    sources = ['config/defaults/tts-script/team-spawner-clean-script.lua',
+               'tools/build_chinese_all.py','tools/create_chinese_supplements.py','tools/verify_chinese_release.py',
                'config/chinese-face-map.json','config/defaults/tts-token/token-bag-script.lua','pipeline/steps/warcom/scraper.py']
     sources += [p.relative_to(ROOT).as_posix() for p in (ROOT/'layers/chinese-supplements').glob('*.pdf')]
     for relative in sources:

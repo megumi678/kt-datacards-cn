@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-11",
+  "teams": {
+    "legion-of-the-damned": {
+      "url": "https://assets.warhammer-community.com/chi_09-12_kill_team_team_rules_legion_of_the_damned-lhuwbmbpne-67k0uyn9dr.pdf",
+      "pdf_sha256": "2d03a167bd92d9574f44fc3a874ab923cc532d0e639c27c826fc3e01c443ba1a"
+    },
+    "nobz-mob": {
+      "url": "https://assets.warhammer-community.com/chi_09-12_kill_team_team_rules_nobz_mob-cbt2hnqsev-45bgwjgdzm.pdf",
+      "pdf_sha256": "6923330894cb97d98af4f774e39fe635c1d7a4c4c59e4492ed75f0537d0a2ab8"
+    }
+  }
+}

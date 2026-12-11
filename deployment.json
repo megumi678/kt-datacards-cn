@@ -442,8 +442,26 @@
       "removed_duplicate_cards": 0,
       "source_notes": [],
       "tts_client_verified": false
+    },
+    {
+      "team": "legion-of-the-damned",
+      "name": "咒缚军团",
+      "cards": 21,
+      "content_faces": 23,
+      "removed_duplicate_cards": 0,
+      "source_notes": [],
+      "tts_client_verified": false
+    },
+    {
+      "team": "nobz-mob",
+      "name": "强蛮人暴群",
+      "cards": 26,
+      "content_faces": 32,
+      "removed_duplicate_cards": 0,
+      "source_notes": [],
+      "tts_client_verified": false
     }
   ],
-  "validated_asset_references": 4478,
-  "validation": "Static assets and Lua checks; only Angels of Death has user-confirmed in-game validation."
+  "validated_asset_references": 4665,
+  "validation": "Static checks and simulated spawns; December additions require TTS smoke testing."
 }

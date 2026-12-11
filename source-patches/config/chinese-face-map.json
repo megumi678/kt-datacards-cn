@@ -21179,6 +21179,788 @@
           ]
         }
       ]
+    },
+    "legion-of-the-damned": {
+      "name": "咒缚军团",
+      "box": "output/legion-of-the-damned/tts_objects/Legion Of The Damned.json",
+      "faces": [
+        {
+          "category": "datacards",
+          "name": "LEGIONNAIRE SERGEANT",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page01_card1_landscape.pdf",
+          "asset": "output/legion-of-the-damned/cards/datacards/legionnaire-sergeant-front.jpg",
+          "source_sha256": "7b182bb8d873f78cf3419d0dd1a6263c741f95f87ba995d6f5e60d4a7a1ec865",
+          "chinese_heading": "咒缚军士",
+          "size": [
+            338.1600036621094,
+            193.67999267578125
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "LEGIONNAIRE ANCIENT",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page01_card2_landscape.pdf",
+          "asset": "output/legion-of-the-damned/cards/datacards/legionnaire-ancient-front.jpg",
+          "source_sha256": "d4407aa2506ab2070d352feb73b2a1bb970d8a822b73b915132c35aeec337807",
+          "chinese_heading": "咒缚旗手",
+          "size": [
+            338.1600036621094,
+            194.16000366210938
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "LEGIONNAIRE GUNNER",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page01_card3_landscape.pdf",
+          "asset": "output/legion-of-the-damned/cards/datacards/legionnaire-gunner-front.jpg",
+          "source_sha256": "ff020f80001f5d1373792f7b5efb1942836835a4a37cc26a9f1ed6027a5c7132",
+          "chinese_heading": "咒缚炮手",
+          "size": [
+            337.9200134277344,
+            193.1999969482422
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "LEGIONNAIRE INCINERATOR",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page01_card4_landscape.pdf",
+          "asset": "output/legion-of-the-damned/cards/datacards/legionnaire-incinerator-front.jpg",
+          "source_sha256": "8ae07afadf0422099f4b469a9fe36e5b225b34ad71b6015f459fbe71d17969cd",
+          "chinese_heading": "咒缚灼焰者",
+          "size": [
+            338.3999938964844,
+            193.9199981689453
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "SPECTRAL LEGIONNAIRE",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page02_card1_landscape.pdf",
+          "asset": "output/legion-of-the-damned/cards/datacards/spectral-legionnaire-front.jpg",
+          "source_sha256": "b5cbaf411c61e15655ecf27808cd7d14aab937b76ba4bbe23ad5baf66cf6fcc4",
+          "chinese_heading": "咒缚诡影",
+          "size": [
+            338.1600036621094,
+            193.67999267578125
+          ]
+        },
+        {
+          "category": "equipment",
+          "name": "gheist-shells",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page06_card3_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/equipment/legion-of-the-damned-gheist-shells-front.jpg",
+          "source_sha256": "978ba09210079a4a58a605b0ee4f025421375ab887326cacaee136eeb0b6adca",
+          "chinese_heading": "咒缚军团 | 阵营装备 | 幽魂子弹",
+          "size": [
+            193.67999267578125,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "equipment",
+          "name": "imperial-tarot-scryer",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page06_card4_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/equipment/legion-of-the-damned-imperial-tarot-scryer-front.jpg",
+          "source_sha256": "dce00b5edf5e2b79cd64fa922a81e285993aee08051cbbbca7e071fb392c29b9",
+          "chinese_heading": "咒缚军团 | 阵营装备 | 帝国塔罗占卜师",
+          "size": [
+            193.9199981689453,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "equipment",
+          "name": "seals-of-execration",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page07_card1_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/equipment/legion-of-the-damned-seals-of-execration-front.jpg",
+          "source_sha256": "fc099ad2e69b5974064a99344a88927cf2d018d97f6bfe6f8d749b0d3629426a",
+          "chinese_heading": "咒缚军团 | 阵营装备 | 憎恶封印",
+          "size": [
+            193.67999267578125,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "equipment",
+          "name": "ghostly-flames",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page07_card2_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/equipment/legion-of-the-damned-ghostly-flames-front.jpg",
+          "source_sha256": "4b5ebe09e3fe0c5eb390dfc55c269e1805b675fff312ed1c18cff8e48242cbea",
+          "chinese_heading": "咒缚军团 | 阵营装备 | 幽火",
+          "size": [
+            193.9199981689453,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "faction_rules",
+          "name": "arrive-in-time-of-need",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page03_card2_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-arrive-in-time-of-need-front.jpg",
+          "source_sha256": "e118d8059cb449ddd25fb698b094da40e8dd890e2df8de9d57fed7bac85f8ca6",
+          "chinese_heading": "咒缚军团 | 阵营规则 | 应援而至",
+          "size": [
+            193.9199981689453,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "faction_rules",
+          "name": "arrive-in-time-of-need",
+          "card_number": 1,
+          "side": "back",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page03_card3_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-arrive-in-time-of-need-back.jpg",
+          "source_sha256": "e99760ec71b405210ef0cf31778a63982802dc7b3dff56164cfa9cb1252bbd19",
+          "chinese_heading": "在交战阶段，预备队中的己方咒缚军团正常进 | 行激活，但不能在还有杀戮区其他己方特工可供 | 激活的情况下这样做。每当您激活这类在预备队",
+          "size": [
+            193.67999267578125,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "faction_rules",
+          "name": "pyromortis",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page03_card4_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-pyromortis-front.jpg",
+          "source_sha256": "8ff1c13ee3989c3c4af25a3a4909bd1ccf3c373e5b6479d10f80c51dfa7ec596",
+          "chinese_heading": "咒缚军团 | 阵营规则 | 焚身业火",
+          "size": [
+            193.9199981689453,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "faction_rules",
+          "name": "pyromortis",
+          "card_number": 1,
+          "side": "back",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page04_card1_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-pyromortis-back.jpg",
+          "source_sha256": "811239d4e3380efe51af74ea7a4ca74228f89b2e7c71d215e62a466180d7dbbe",
+          "chinese_heading": "焚身业火 | 等级 | 额外规则",
+          "size": [
+            193.67999267578125,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "token_guide",
+          "name": "TOKEN GUIDE",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page04_card2_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/token_guide/legion-of-the-damned-token-guide-front.jpg",
+          "source_sha256": "08849d0eded19155b21a0ad8596005b1783b457ad6c7b2615ae14acc9b880972",
+          "chinese_heading": "咒缚军团 | 标识/指示物指南 | 具现标识",
+          "size": [
+            193.9199981689453,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "firefight_ploys",
+          "name": "strike-fear",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page05_card3_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-strike-fear-front.jpg",
+          "source_sha256": "85dd2bb4c43764a3bdabf6fe48b14e004db9a069fb108bca4f64260ff2501f9f",
+          "chinese_heading": "咒缚军团 | 交战计谋 | 惊惧突袭",
+          "size": [
+            193.67999267578125,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "firefight_ploys",
+          "name": "eternal-martyrs",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page05_card4_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-eternal-martyrs-front.jpg",
+          "source_sha256": "f86ba6bba4c3e8c240e70fe5e55893e39de1c57c1c326cd30b6080293756fb43",
+          "chinese_heading": "咒缚军团 | 交战计谋 | 永恒殉道者",
+          "size": [
+            193.9199981689453,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "firefight_ploys",
+          "name": "spectral-forms",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page06_card1_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-spectral-forms-front.jpg",
+          "source_sha256": "3a1470877f97d549b1ca944e1a5ab6e90ef75106b83fecb753937f66c59e3836",
+          "chinese_heading": "咒缚军团 | 交战计谋 | 诡影形体",
+          "size": [
+            193.67999267578125,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "firefight_ploys",
+          "name": "the-emperors-wrath",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page06_card2_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-the-emperors-wrath-front.jpg",
+          "source_sha256": "43d6a4db3a0caec18d7baf9fdf057a782b9297f4cd6d51f6caa04e62421d2241",
+          "chinese_heading": "咒缚军团 | 交战计谋 | 帝皇之怒",
+          "size": [
+            193.9199981689453,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "operatives_selection",
+          "name": "OPERATIVE SELECTION",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page03_card1_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/operatives_selection/legion-of-the-damned-operative-selection-front.jpg",
+          "source_sha256": "adc3e80dfa2bdfd7c8ff7b70ea472360ff4ef6e3c52dec89667a9c4faff05481",
+          "chinese_heading": "咒缚军团   | 杀戮小队 | 原型：搜索与摧毁，安全保护",
+          "size": [
+            193.67999267578125,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "strategy_ploys",
+          "name": "damnation-bolts",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page04_card3_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-damnation-bolts-front.jpg",
+          "source_sha256": "7a74a502d0cc8f67e9746977e6c434036810f6fd52bad98641d6ece5ad0999d5",
+          "chinese_heading": "咒缚军团 | 战略计谋 | 咒缚爆矢",
+          "size": [
+            193.67999267578125,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "strategy_ploys",
+          "name": "burning-malice",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page04_card4_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-burning-malice-front.jpg",
+          "source_sha256": "3e742768ae46f68cf700385ef24f70c968e9fd6e81ccd1510321302ac68db386",
+          "chinese_heading": "咒缚军团 | 战略计谋 | 炽热恨意",
+          "size": [
+            193.9199981689453,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "strategy_ploys",
+          "name": "undying-revenants",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page05_card1_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-undying-revenants-front.jpg",
+          "source_sha256": "60e3ba26bed7b591fc5f7d74e2b59c27b2b23edf133925525d5a5058ad12ec1b",
+          "chinese_heading": "咒缚军团 | 战略计谋 | 不灭精魂",
+          "size": [
+            193.67999267578125,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "strategy_ploys",
+          "name": "supernatural-might",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/legion-of-the-damned/cards/legion-of-the-damned_page05_card2_portrait.pdf",
+          "asset": "output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-supernatural-might-front.jpg",
+          "source_sha256": "2cd3c4c430f7658851f39b048642c0dce2fffe3154c0203dc4e73ce5b0bedb6d",
+          "chinese_heading": "咒缚军团 | 战略计谋 | 超自然伟力",
+          "size": [
+            193.9199981689453,
+            338.6400146484375
+          ]
+        }
+      ]
+    },
+    "nobz-mob": {
+      "name": "强蛮人暴群",
+      "box": "output/nobz-mob/tts_objects/Nobz Mob.json",
+      "faces": [
+        {
+          "category": "datacards",
+          "name": "KILLA BOSS",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page01_card1_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/killa-boss-front.jpg",
+          "source_sha256": "05ab2cb1f5071b2e874650230d878b313c2a7bb6280784b19e96f088c30fcdcc",
+          "chinese_heading": "杀戮头目",
+          "size": [
+            338.1600036621094,
+            193.67999267578125
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "KILLA BOSS",
+          "card_number": 1,
+          "side": "back",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page01_card2_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/killa-boss-back.jpg",
+          "source_sha256": "fc53c2b85bc3782b12a00107f3ec6f7999b9560cc2628473e66c50911f2080d7",
+          "chinese_heading": "杀戮头目",
+          "size": [
+            338.1600036621094,
+            194.16000366210938
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "BOSS NOB",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page01_card3_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/boss-nob-front.jpg",
+          "source_sha256": "7f832a3a9fb950eae784e93bf8b6d21592c46a412093919892daaf2caadfb694",
+          "chinese_heading": "强蛮人头目",
+          "size": [
+            337.9200134277344,
+            193.1999969482422
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "DAKKA BOSS",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page01_card4_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/dakka-boss-front.jpg",
+          "source_sha256": "13ac774a260812a16b63964dcbbeab811511980036de8605e80a7e89275caa50",
+          "chinese_heading": "突突头目",
+          "size": [
+            338.3999938964844,
+            193.9199981689453
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "HACKA BOSS",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page02_card1_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/hacka-boss-front.jpg",
+          "source_sha256": "34568443c15bd540387ae8076049c1834a8d9373e0ba22fc21a643340367ee33",
+          "chinese_heading": "劈砍头目",
+          "size": [
+            338.1600036621094,
+            193.67999267578125
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "KLAW BOSS",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page02_card2_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/klaw-boss-front.jpg",
+          "source_sha256": "b14929843683247fe42ee88b87de2b5214de2f5829a157208d8e510864337d19",
+          "chinese_heading": "利爪头目",
+          "size": [
+            338.1600036621094,
+            194.16000366210938
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "KLAW BOSS",
+          "card_number": 1,
+          "side": "back",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page02_card3_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/klaw-boss-back.jpg",
+          "source_sha256": "7d411255188b1f46815f3ef0919a5d07efd2f15ef9f86a215701d707bea9696f",
+          "chinese_heading": "利爪头目",
+          "size": [
+            337.9200134277344,
+            193.1999969482422
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "KLOBBER BOSS",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page02_card4_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/klobber-boss-front.jpg",
+          "source_sha256": "906ee07a41f1965e49dc5e2aa09af0eb8b0a39da54afab9bc07680f17226d4b6",
+          "chinese_heading": "棍棒头目",
+          "size": [
+            338.3999938964844,
+            193.9199981689453
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "KLOBBER BOSS",
+          "card_number": 1,
+          "side": "back",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page03_card1_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/klobber-boss-back.jpg",
+          "source_sha256": "4241e06a187b378676bab99364f1e5cb34f56a3c779b3a79fde61cce5ee243bc",
+          "chinese_heading": "棍棒头目",
+          "size": [
+            338.1600036621094,
+            193.67999267578125
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "SKORCHA BOSS",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page03_card2_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/skorcha-boss-front.jpg",
+          "source_sha256": "f9d653333bc9b8227d72a9110659558b7f3b0b377b82e5e2a2a76d49a537fd6d",
+          "chinese_heading": "烧烤头目",
+          "size": [
+            338.1600036621094,
+            194.16000366210938
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "SKORCHA BOSS",
+          "card_number": 1,
+          "side": "back",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page03_card3_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/skorcha-boss-back.jpg",
+          "source_sha256": "589cb724e31c586ee7a99de5b3f5e3cc6dc4bdefb84ffac6b80ac5f0afa978bc",
+          "chinese_heading": "烧烤头目",
+          "size": [
+            337.9200134277344,
+            193.1999969482422
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "BOMB GROT",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page03_card4_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/bomb-grot-front.jpg",
+          "source_sha256": "ec87e51deadfa77a1cd13d8513ea980577076844985cf77f7e29c97368072595",
+          "chinese_heading": "炸弹地精",
+          "size": [
+            338.3999938964844,
+            193.9199981689453
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "KNIFE GROT",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page04_card1_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/knife-grot-front.jpg",
+          "source_sha256": "4e0a7aa147f3e9898ac2af74a5fc8c88ab8d3f9e251f403740ff28afe34d7ccc",
+          "chinese_heading": "刀地精",
+          "size": [
+            338.1600036621094,
+            193.67999267578125
+          ]
+        },
+        {
+          "category": "datacards",
+          "name": "GUN GROT",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page04_card2_landscape.pdf",
+          "asset": "output/nobz-mob/cards/datacards/gun-grot-front.jpg",
+          "source_sha256": "5e7ab801bdcc8d74661bfff8f23b10abb31b0ba574fe1ee497260a2b796f0d27",
+          "chinese_heading": "枪地精",
+          "size": [
+            338.1600036621094,
+            194.16000366210938
+          ]
+        },
+        {
+          "category": "equipment",
+          "name": "bosspoles",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page08_card3_portrait.pdf",
+          "asset": "output/nobz-mob/cards/equipment/nobz-mob-bosspoles-front.jpg",
+          "source_sha256": "b24bf97616a562fad1f7b74c934f611d0cac827881506cbf9e8a85110249cdfb",
+          "chinese_heading": "强蛮人暴群 | 阵营装备 | 头目旗杆",
+          "size": [
+            193.67999267578125,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "equipment",
+          "name": "skav-squig",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page08_card4_portrait.pdf",
+          "asset": "output/nobz-mob/cards/equipment/nobz-mob-skav-squig-front.jpg",
+          "source_sha256": "b4b4e46cfd927c87b920d0767751611ddb54b84d73529165d2190797c15874bb",
+          "chinese_heading": "强蛮人暴群 | 阵营装备 | 鼠跳跳",
+          "size": [
+            193.9199981689453,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "equipment",
+          "name": "mek-speshul",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page09_card1_portrait.pdf",
+          "asset": "output/nobz-mob/cards/equipment/nobz-mob-mek-speshul-front.jpg",
+          "source_sha256": "6363b8a2abec7e570cfd2e2f2044ac0cc753eca7d29f752e9c60186322839ce8",
+          "chinese_heading": "强蛮人暴群 | 阵营装备 | 技师特制枪",
+          "size": [
+            193.67999267578125,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "equipment",
+          "name": "eavy-armour",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page09_card2_portrait.pdf",
+          "asset": "output/nobz-mob/cards/equipment/nobz-mob-eavy-armour-front.jpg",
+          "source_sha256": "72f06f4c5da6b6657ef1b7c73df3cb5245cc69b6bf92ef4fc640ecd09eab8060",
+          "chinese_heading": "强蛮人暴群 | 阵营装备 | 重型护甲",
+          "size": [
+            193.9199981689453,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "faction_rules",
+          "name": "might-makes-right",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page05_card3_portrait.pdf",
+          "asset": "output/nobz-mob/cards/faction_rules/nobz-mob-might-makes-right-front.jpg",
+          "source_sha256": "cad72d68451907e86cbe2a6d9ef0cd58f6cffcbb1a6fc1860dbe8459f3be539e",
+          "chinese_heading": "强蛮人暴群 | 阵营规则 | 力量即正义",
+          "size": [
+            193.67999267578125,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "faction_rules",
+          "name": "might-makes-right",
+          "card_number": 1,
+          "side": "back",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page05_card4_portrait.pdf",
+          "asset": "output/nobz-mob/cards/faction_rules/nobz-mob-might-makes-right-back.jpg",
+          "source_sha256": "14ab05e1ebd41fef7da633381806eabf657dee069cb008d758ade03bef974d0d",
+          "chinese_heading": "每当一名受到伤害的己方强蛮人暴群特工拥有 | 交战命令（来自“毁灭”武器规则和暴击攻击骰 | 的除外），您可以移除他的激怒指示物，并忽视",
+          "size": [
+            193.9199981689453,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "faction_rules",
+          "name": "ammo-runt",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page06_card1_portrait.pdf",
+          "asset": "output/nobz-mob/cards/faction_rules/nobz-mob-ammo-runt-front.jpg",
+          "source_sha256": "ed4cc81ddfa04a76f3d16c29640e92506871e2bcae3d974740d7ef983157f8ea",
+          "chinese_heading": "强蛮人暴群 | 阵营规则 | 弹药矮精",
+          "size": [
+            193.67999267578125,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "token_guide",
+          "name": "TOKEN GUIDE",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page06_card2_portrait.pdf",
+          "asset": "output/nobz-mob/cards/token_guide/nobz-mob-token-guide-front.jpg",
+          "source_sha256": "e0a4895acbb92f33bd5225b07ecfc347fb2edb146483f72c83aa2d2bbe534159",
+          "chinese_heading": "强蛮人暴群 | 标识/指示物指南 | 激怒 ",
+          "size": [
+            193.9199981689453,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "firefight_ploys",
+          "name": "up-for-a-scrap",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page07_card3_portrait.pdf",
+          "asset": "output/nobz-mob/cards/firefight_ploys/nobz-mob-up-for-a-scrap-front.jpg",
+          "source_sha256": "f895744710b54d492e4a6a491667c154bc7cf31561fb23b1bd1865fc6b712f78",
+          "chinese_heading": "强蛮人暴群 | 交战计谋 | 反手一击",
+          "size": [
+            193.67999267578125,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "firefight_ploys",
+          "name": "lucky-grot",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page07_card4_portrait.pdf",
+          "asset": "output/nobz-mob/cards/firefight_ploys/nobz-mob-lucky-grot-front.jpg",
+          "source_sha256": "c52fb1ee3a4fe8c1ea95dd18b227b7e1de5b9c949ecb5b1cc08d047b44dd536e",
+          "chinese_heading": "强蛮人暴群 | 交战计谋 | 好运地精",
+          "size": [
+            193.9199981689453,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "firefight_ploys",
+          "name": "duff-up",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page08_card1_portrait.pdf",
+          "asset": "output/nobz-mob/cards/firefight_ploys/nobz-mob-duff-up-front.jpg",
+          "source_sha256": "bb954d2134871797a7ad24288a6c57f16e8965a1f2dd8d735a71c6a54dba28e2",
+          "chinese_heading": "强蛮人暴群 | 交战计谋 | 痛扁一顿",
+          "size": [
+            193.67999267578125,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "firefight_ploys",
+          "name": "ere-we-go",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page08_card2_portrait.pdf",
+          "asset": "output/nobz-mob/cards/firefight_ploys/nobz-mob-ere-we-go-front.jpg",
+          "source_sha256": "002c8ff2d0af87e1a2221015082c239005ca5c219573cafcbdd504b7281c0701",
+          "chinese_heading": "强蛮人暴群 | 交战计谋 | 冲啊！",
+          "size": [
+            193.9199981689453,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "operatives_selection",
+          "name": "OPERATIVE SELECTION",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page05_card1_portrait.pdf",
+          "asset": "output/nobz-mob/cards/operatives_selection/nobz-mob-operative-selection-front.jpg",
+          "source_sha256": "612da7965439b2e5062c3cc1f51ae513d5a8839551f6457ab94bcdf4e27034dd",
+          "chinese_heading": "强蛮人暴群  | 杀戮小队 | 原型：搜索与摧毁，安全保护",
+          "size": [
+            193.67999267578125,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "operatives_selection",
+          "name": "OPERATIVE SELECTION",
+          "card_number": 1,
+          "side": "back",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page05_card2_portrait.pdf",
+          "asset": "output/nobz-mob/cards/operatives_selection/nobz-mob-operative-selection-back.jpg",
+          "source_sha256": "16368a689318700e3f5aad3960d8f59ef89d3c690fb699bed5bf5108fae721ff",
+          "chinese_heading": "  | ↘ 4 名强蛮人暴群特工，从以下列表进行选 | 择：",
+          "size": [
+            193.9199981689453,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "strategy_ploys",
+          "name": "dakka-dakka-dakka",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page06_card3_portrait.pdf",
+          "asset": "output/nobz-mob/cards/strategy_ploys/nobz-mob-dakka-dakka-dakka-front.jpg",
+          "source_sha256": "2854ce719791ef224d70782758faa180bf8e828239d88ad6e41777519a10ef52",
+          "chinese_heading": "强蛮人暴群 | 战略计谋 | 突！突！突！",
+          "size": [
+            193.67999267578125,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "strategy_ploys",
+          "name": "waaagh",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page06_card4_portrait.pdf",
+          "asset": "output/nobz-mob/cards/strategy_ploys/nobz-mob-waaagh-front.jpg",
+          "source_sha256": "1fed2f3902deda599c633adc719d5b3e3a3929e604e7a31888704fdacae0ee78",
+          "chinese_heading": "强蛮人暴群 | 战略计谋 | WAAAGH!",
+          "size": [
+            193.9199981689453,
+            338.3999938964844
+          ]
+        },
+        {
+          "category": "strategy_ploys",
+          "name": "get-stuck-in",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page07_card1_portrait.pdf",
+          "asset": "output/nobz-mob/cards/strategy_ploys/nobz-mob-get-stuck-in-front.jpg",
+          "source_sha256": "e8d572cf51b098f7ceeba08a73ba249cce64ced42f4f513b1440024cbc6efe16",
+          "chinese_heading": "强蛮人暴群 | 战略计谋 | 贴上去",
+          "size": [
+            193.67999267578125,
+            338.6400146484375
+          ]
+        },
+        {
+          "category": "strategy_ploys",
+          "name": "orks-is-never-beaten",
+          "card_number": 1,
+          "side": "front",
+          "source": "layers/warcom/extracted/nobz-mob/cards/nobz-mob_page07_card2_portrait.pdf",
+          "asset": "output/nobz-mob/cards/strategy_ploys/nobz-mob-orks-is-never-beaten-front.jpg",
+          "source_sha256": "abe35cecd908a2a2e8e05630bdf8c5e26f8ee5a511a37d296e90eff6f4e6c9f4",
+          "chinese_heading": "强蛮人暴群 | 战略计谋 | 绿皮永不言败",
+          "size": [
+            193.9199981689453,
+            338.6400146484375
+          ]
+        }
+      ]
     }
   },
   "known_source_notes": [

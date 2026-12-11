@@ -161,6 +161,12 @@
       "url": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/tts_objects/Kommandos.json"
     }
   },
+  "legion-of-the-damned": {
+    "name": "咒缚军团",
+    "box": {
+      "url": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/tts_objects/Legion%20Of%20The%20Damned.json"
+    }
+  },
   "legionaries": {
     "name": "军团",
     "box": {
@@ -183,6 +189,12 @@
     "name": "复仇之爪",
     "box": {
       "url": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/tts_objects/Nemesis%20Claw.json"
+    }
+  },
+  "nobz-mob": {
+    "name": "强蛮人暴群",
+    "box": {
+      "url": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/tts_objects/Nobz%20Mob.json"
     }
   },
   "novitiates": {
