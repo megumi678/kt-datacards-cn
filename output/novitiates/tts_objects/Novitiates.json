@@ -1728,7 +1728,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/operatives_selection/novitiates-operative-selection-front.jpg?v=64c78f8818c5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/operatives_selection/novitiates-operative-selection-front.jpg?v=560674b1b688",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/operatives_selection/novitiates-operative-selection-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1790,8 +1790,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/faction_rules/novitiates-acts-of-faith-front.jpg?v=344c5d059e08",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/faction_rules/novitiates-acts-of-faith-back.jpg?v=ac75eba5b207",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/faction_rules/novitiates-acts-of-faith-front.jpg?v=8ea16ade4042",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/faction_rules/novitiates-acts-of-faith-back.jpg?v=1d027be2d129",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1852,7 +1852,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/token_guide/novitiates-token-guide-front.jpg?v=17b6cc76cbf2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/token_guide/novitiates-token-guide-front.jpg?v=2cb0bf84d497",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/token_guide/novitiates-token-guide-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1927,7 +1927,7 @@
       ],
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-condemnor-front.jpg?v=c314ac6bc8a0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-condemnor-front.jpg?v=a8871f0dc8b0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-condemnor-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1936,8 +1936,8 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-dialogus-front.jpg?v=1fc0890e060e",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-dialogus-back.jpg?v=6571e18a6909",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-dialogus-front.jpg?v=6569e8fc22a3",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-dialogus-back.jpg?v=c5f8da36330b",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1945,7 +1945,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-duellist-front.jpg?v=71864451faa4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-duellist-front.jpg?v=4683daf9aa01",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-duellist-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1954,7 +1954,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-exactor-front.jpg?v=f437feca02a5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-exactor-front.jpg?v=41647322e6c4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-exactor-back.jpg?v=1784729912",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1963,8 +1963,8 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-hospitaller-front.jpg?v=c750cbf929e0",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-hospitaller-back.jpg?v=d610e6770b9b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-hospitaller-front.jpg?v=0d6534d28cba",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-hospitaller-back.jpg?v=e0679926dcf9",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1972,7 +1972,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-militant-front.jpg?v=353933ab487d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-militant-front.jpg?v=fe24234e69d9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-militant-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1981,7 +1981,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-penitent-front.jpg?v=f6e05d544bbf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-penitent-front.jpg?v=6b2bbac2bc46",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-penitent-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1990,7 +1990,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-preceptor-front.jpg?v=afce66f57552",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-preceptor-front.jpg?v=24fbb21bf88b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-preceptor-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1999,7 +1999,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-pronatus-front.jpg?v=786144f0a61e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-pronatus-front.jpg?v=ccfe5a96b44e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-pronatus-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2008,7 +2008,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-purgatus-front.jpg?v=5e966f94b9be",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-purgatus-front.jpg?v=1603bf054b3f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-purgatus-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2017,7 +2017,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-reliquarius-front.jpg?v=77bb533ba8c0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-reliquarius-front.jpg?v=9e8b08bc13d8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-reliquarius-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2026,7 +2026,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-superior-front.jpg?v=f4a1d6397eac",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-superior-front.jpg?v=43f0be3dc5f9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/datacards/novitiate-superior-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2659,7 +2659,7 @@
       ],
       "CustomDeck": {
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-auto-chastisers-front.jpg?v=0d75eeb836c8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-auto-chastisers-front.jpg?v=35a8ee7ad254",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-auto-chastisers-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2668,7 +2668,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-holy-embrocations-front.jpg?v=a14da87c6480",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-holy-embrocations-front.jpg?v=8822f77a7eac",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-holy-embrocations-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2677,7 +2677,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-icon-of-faith-front.jpg?v=6ed30c0f1a9e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-icon-of-faith-front.jpg?v=e763b801192c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-icon-of-faith-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2686,7 +2686,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-sanctified-rounds-front.jpg?v=4bdc83583360",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-sanctified-rounds-front.jpg?v=b7a00e8652df",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/equipment/novitiates-sanctified-rounds-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2943,7 +2943,7 @@
       ],
       "CustomDeck": {
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-blazing-inferno-front.jpg?v=5488cfc5e215",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-blazing-inferno-front.jpg?v=934b190d80a1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-blazing-inferno-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2952,7 +2952,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-blinding-aura-front.jpg?v=6f59eb7c598f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-blinding-aura-front.jpg?v=c356df063037",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-blinding-aura-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2961,7 +2961,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-glorious-martyrdom-front.jpg?v=238cf2cb2e38",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-glorious-martyrdom-front.jpg?v=da3d8ccfe172",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-glorious-martyrdom-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2970,7 +2970,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-guided-by-faith-front.jpg?v=8dd791aea589",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-guided-by-faith-front.jpg?v=f58326ff8a1b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/firefight_ploys/novitiates-guided-by-faith-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3227,7 +3227,7 @@
       ],
       "CustomDeck": {
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-ardent-vengeance-front.jpg?v=88fb6ae0bb3a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-ardent-vengeance-front.jpg?v=cb798a9d5cdb",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-ardent-vengeance-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3236,7 +3236,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-blessed-rejuvenation-front.jpg?v=ca074cea417f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-blessed-rejuvenation-front.jpg?v=9780cc893dfd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-blessed-rejuvenation-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3245,7 +3245,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-defenders-of-the-faith-front.jpg?v=04888cc43d94",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-defenders-of-the-faith-front.jpg?v=dd562d0db886",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-defenders-of-the-faith-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3254,7 +3254,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-righteous-advance-front.jpg?v=ca53e919ec07",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-righteous-advance-front.jpg?v=7440d340e036",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/novitiates/cards/strategy_ploys/novitiates-righteous-advance-back.jpg?v=1783538340",
           "NumWidth": 1,
           "NumHeight": 1,

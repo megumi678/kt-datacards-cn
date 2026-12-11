@@ -1278,7 +1278,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/operatives_selection/kommandos-operative-selection-front.jpg?v=91e32e5dd39a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/operatives_selection/kommandos-operative-selection-front.jpg?v=222c761caff8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/operatives_selection/kommandos-operative-selection-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1340,7 +1340,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/faction_rules/kommandos-throat-slittas-front.jpg?v=d09a4c9dfc75",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/faction_rules/kommandos-throat-slittas-front.jpg?v=d5a9fa23ba75",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/faction_rules/kommandos-throat-slittas-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1402,7 +1402,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/token_guide/kommandos-token-guide-front.jpg?v=7fce25c30f39",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/token_guide/kommandos-token-guide-front.jpg?v=59698dbf42d2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/token_guide/kommandos-token-guide-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1476,8 +1476,8 @@
       ],
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-bomb-squig-front.jpg?v=0e8d05795d8b",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-bomb-squig-back.jpg?v=32d7d0fee882",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-bomb-squig-front.jpg?v=e23ee847bcca",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-bomb-squig-back.jpg?v=27a868b60213",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1485,7 +1485,7 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-boss-nob-front.jpg?v=944b6173b7b2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-boss-nob-front.jpg?v=17391b690c2e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-boss-nob-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1494,7 +1494,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-boy-front.jpg?v=0d9b6107fb9a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-boy-front.jpg?v=5de09b18259e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-boy-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1503,7 +1503,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-breacha-boy-front.jpg?v=0fcc94b42102",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-breacha-boy-front.jpg?v=93cfbd59ab68",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-breacha-boy-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1512,7 +1512,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-burna-boy-front.jpg?v=daaffc759270",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-burna-boy-front.jpg?v=5b8d8d8296a0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-burna-boy-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1521,7 +1521,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-comms-boy-front.jpg?v=0229123ed1bb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-comms-boy-front.jpg?v=3bf2fcdace3a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-comms-boy-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1530,7 +1530,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-dakka-boy-front.jpg?v=0e8312f84ae4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-dakka-boy-front.jpg?v=cea565fcbe9e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-dakka-boy-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1539,7 +1539,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-grot-front.jpg?v=0b1c1bf11e80",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-grot-front.jpg?v=0240550a2fd3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-grot-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1548,7 +1548,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-rokkit-boy-front.jpg?v=55b8b2cdff29",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-rokkit-boy-front.jpg?v=b1d8307b471f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-rokkit-boy-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1557,7 +1557,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-slasha-boy-front.jpg?v=5305b3b229d5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-slasha-boy-front.jpg?v=2f65586a53b7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-slasha-boy-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1566,7 +1566,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-snipa-boy-front.jpg?v=9705dc0b875d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-snipa-boy-front.jpg?v=416fd14a562b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/datacards/kommando-snipa-boy-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2152,7 +2152,7 @@
       ],
       "CustomDeck": {
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-choppas-front.jpg?v=120a74f879d5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-choppas-front.jpg?v=45d574fc1214",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-choppas-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2161,7 +2161,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-collapsible-stocks-front.jpg?v=8438388d624d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-collapsible-stocks-front.jpg?v=b57698a64aca",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-collapsible-stocks-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2170,7 +2170,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-dynamite-front.jpg?v=5a200c233e52",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-dynamite-front.jpg?v=64929b53f718",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-dynamite-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2179,7 +2179,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-harpoon-front.jpg?v=50ba0ed754a5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-harpoon-front.jpg?v=a39e43cfee38",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/equipment/kommandos-harpoon-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2436,7 +2436,7 @@
       ],
       "CustomDeck": {
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-just-a-scratch-front.jpg?v=08c19f2d9572",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-just-a-scratch-front.jpg?v=4c41d068e43f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-just-a-scratch-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2445,7 +2445,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-krump-em-front.jpg?v=fe9bf46dcfda",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-krump-em-front.jpg?v=81d07b9c93a7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-krump-em-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2454,7 +2454,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-kunnin-but-brutal-front.jpg?v=1f3f7d47b90e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-kunnin-but-brutal-front.jpg?v=d1e9e4ad834e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-kunnin-but-brutal-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2463,7 +2463,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-shake-it-off-front.jpg?v=ac071aca8794",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-shake-it-off-front.jpg?v=abb2651087c2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/firefight_ploys/kommandos-shake-it-off-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2720,7 +2720,7 @@
       ],
       "CustomDeck": {
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-dakka-dakka-dakka-front.jpg?v=30109b64139c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-dakka-dakka-dakka-front.jpg?v=273694b48f9e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-dakka-dakka-dakka-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2729,7 +2729,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-skulk-about-front.jpg?v=bc77efaac6e1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-skulk-about-front.jpg?v=a2a524350f67",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-skulk-about-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2738,7 +2738,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-sssshhhh-front.jpg?v=eb5fc3653b9a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-sssshhhh-front.jpg?v=5b9b00baa68d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-sssshhhh-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2747,7 +2747,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-waaagh-front.jpg?v=2cacae1f40b4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-waaagh-front.jpg?v=8de98c440234",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/kommandos/cards/strategy_ploys/kommandos-waaagh-back.jpg?v=1783538121",
           "NumWidth": 1,
           "NumHeight": 1,

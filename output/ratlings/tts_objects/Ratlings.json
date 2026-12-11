@@ -1878,8 +1878,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/operatives_selection/ratlings-operative-selection-front.jpg?v=160c333ee212",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/operatives_selection/ratlings-operative-selection-back.jpg?v=a609553a6ed1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/operatives_selection/ratlings-operative-selection-front.jpg?v=8e92fae1b4c1",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/operatives_selection/ratlings-operative-selection-back.jpg?v=43b38482162f",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1940,7 +1940,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/faction_rules/ratlings-scarper-front.jpg?v=3c39600ea611",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/faction_rules/ratlings-scarper-front.jpg?v=a4c1f095b65d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/faction_rules/ratlings-scarper-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2002,7 +2002,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/token_guide/ratlings-token-guide-front.jpg?v=7bea5cc29ffd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/token_guide/ratlings-token-guide-front.jpg?v=8f9bdeab64aa",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/token_guide/ratlings-token-guide-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2078,7 +2078,7 @@
       ],
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/bullgryn-front.jpg?v=2fd61cc64bac",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/bullgryn-front.jpg?v=41108b017861",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/bullgryn-back.jpg?v=1784729913",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2087,7 +2087,7 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ogryn-front.jpg?v=ae7c0685a81a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ogryn-front.jpg?v=a831db3a8ac8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ogryn-back.jpg?v=1784729913",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2096,7 +2096,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-battlemutt-front.jpg?v=ca01491cb05c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-battlemutt-front.jpg?v=d25092d1134b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-battlemutt-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2105,7 +2105,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-big-shot-front.jpg?v=31a818341a39",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-big-shot-front.jpg?v=e9be98eac596",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-big-shot-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2114,8 +2114,8 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-bomber-front.jpg?v=73b3ebf2f785",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-bomber-back.jpg?v=19225c97202e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-bomber-front.jpg?v=672574aa3af5",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-bomber-back.jpg?v=5f0fd561a86a",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2123,7 +2123,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-fixer-front.jpg?v=f579410dcf88",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-fixer-front.jpg?v=0aa6aef096d3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-fixer-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2132,7 +2132,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-hardbit-front.jpg?v=efdcf5d2a1cf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-hardbit-front.jpg?v=f65f2ee6b73f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-hardbit-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2141,8 +2141,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-raider-front.jpg?v=8528ea46fd50",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-raider-back.jpg?v=72757698842a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-raider-front.jpg?v=3b2b8491d2da",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-raider-back.jpg?v=c2186e72e086",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2150,7 +2150,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-sneak-front.jpg?v=509faa291d47",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-sneak-front.jpg?v=242bc903c427",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-sneak-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2159,7 +2159,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-sniper-front.jpg?v=e797ed7331ce",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-sniper-front.jpg?v=4b7b27678f3b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-sniper-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2168,7 +2168,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-spotter-front.jpg?v=ba937bbec780",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-spotter-front.jpg?v=e1b7191b106b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-spotter-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2177,7 +2177,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-stashmaster-front.jpg?v=b86ee29c7af2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-stashmaster-front.jpg?v=2375eca62b62",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-stashmaster-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2186,7 +2186,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-vox-thief-front.jpg?v=41be23dab621",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-vox-thief-front.jpg?v=dfd4da3b8d46",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/datacards/ratling-vox-thief-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2866,7 +2866,7 @@
       ],
       "CustomDeck": {
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-improvised-armour-front.jpg?v=e8731ba105fc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-improvised-armour-front.jpg?v=44d8a4af153c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-improvised-armour-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2875,7 +2875,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-lucky-round-front.jpg?v=5b57a6863072",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-lucky-round-front.jpg?v=8cf95293c628",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-lucky-round-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2884,7 +2884,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-purloined-rations-front.jpg?v=434404b576cc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-purloined-rations-front.jpg?v=a34b01254f97",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-purloined-rations-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2893,7 +2893,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-stolen-goods-front.jpg?v=b0dbdb8e9768",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-stolen-goods-front.jpg?v=c843724d79ee",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/equipment/ratlings-stolen-goods-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3150,7 +3150,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-larcenous-front.jpg?v=873a1a1bbfad",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-larcenous-front.jpg?v=8e7797adc5ae",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-larcenous-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3159,7 +3159,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-sharpshot-front.jpg?v=95d8298b0e83",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-sharpshot-front.jpg?v=b90053254e2e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-sharpshot-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3168,7 +3168,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-shoot-and-hide-front.jpg?v=62bda0add6ff",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-shoot-and-hide-front.jpg?v=4365d93b97f0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-shoot-and-hide-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3177,7 +3177,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-survival-instincts-front.jpg?v=bbc053c8ddad",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-survival-instincts-front.jpg?v=a7e55e337a40",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/firefight_ploys/ratlings-survival-instincts-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3434,7 +3434,7 @@
       ],
       "CustomDeck": {
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-crack-shots-front.jpg?v=d12ced6b14ed",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-crack-shots-front.jpg?v=5aaa19cdf5b8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-crack-shots-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3443,7 +3443,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-frontline-assault-front.jpg?v=3dff129b5516",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-frontline-assault-front.jpg?v=69c17f85caf8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-frontline-assault-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3452,7 +3452,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-shifty-front.jpg?v=6735184f4e3e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-shifty-front.jpg?v=050c7753b5fc",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-shifty-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3461,7 +3461,7 @@
           "Type": 0
         },
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-sniper-positions-front.jpg?v=9176395b6c44",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-sniper-positions-front.jpg?v=dfe083f3c2d8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/ratlings/cards/strategy_ploys/ratlings-sniper-positions-back.jpg?v=1783538375",
           "NumWidth": 1,
           "NumHeight": 1,

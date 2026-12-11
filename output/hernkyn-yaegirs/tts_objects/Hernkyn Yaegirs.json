@@ -1760,7 +1760,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/operatives_selection/hernkyn-yaegirs-operative-selection-front.jpg?v=0d3742d86d0b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/operatives_selection/hernkyn-yaegirs-operative-selection-front.jpg?v=62342f37433f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/operatives_selection/hernkyn-yaegirs-operative-selection-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1825,7 +1825,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/faction_rules/hernkyn-yaegirs-dauntless-explorers-front.jpg?v=6d241b6c98cf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/faction_rules/hernkyn-yaegirs-dauntless-explorers-front.jpg?v=4a3446137e9b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/faction_rules/hernkyn-yaegirs-dauntless-explorers-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1834,8 +1834,8 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/faction_rules/hernkyn-yaegirs-resourceful-front.jpg?v=af8c19876e96",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/faction_rules/hernkyn-yaegirs-resourceful-back.jpg?v=4da4ec350024",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/faction_rules/hernkyn-yaegirs-resourceful-front.jpg?v=ed3e1a1009f6",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/faction_rules/hernkyn-yaegirs-resourceful-back.jpg?v=e95664fe195c",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1992,7 +1992,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/token_guide/hernkyn-yaegirs-token-guide-front.jpg?v=ca88f2bf7425",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/token_guide/hernkyn-yaegirs-token-guide-front.jpg?v=5c8ef7917d6b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/token_guide/hernkyn-yaegirs-token-guide-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2063,7 +2063,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-bladekyn-front.jpg?v=2267c6624a55",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-bladekyn-front.jpg?v=f5bdee36d2b8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-bladekyn-back.jpg?v=1783537906",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2072,7 +2072,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-bombast-front.jpg?v=9d676bf37cce",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-bombast-front.jpg?v=ce8e1a786189",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-bombast-back.jpg?v=1783537906",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2081,7 +2081,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-gunner-front.jpg?v=049ff0188573",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-gunner-front.jpg?v=170698d19dc8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-gunner-back.jpg?v=1783537906",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2090,7 +2090,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-ironbraek-front.jpg?v=38e496e6f3bf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-ironbraek-front.jpg?v=731e9c6a1ecd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-ironbraek-back.jpg?v=1783537906",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2099,7 +2099,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-riflekyn-front.jpg?v=c6681a4d6707",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-riflekyn-front.jpg?v=cf9ac59d298d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-riflekyn-back.jpg?v=1783537906",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2108,7 +2108,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-theyn-front.jpg?v=d5b4c009ea7c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-theyn-front.jpg?v=bd9a650a8eb0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-theyn-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2117,7 +2117,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-tracker-front.jpg?v=fca10eec2a03",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-tracker-front.jpg?v=f23c671f3f45",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-tracker-back.jpg?v=1783537906",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2126,7 +2126,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-warrior-front.jpg?v=654b15d98ec6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-warrior-front.jpg?v=dacb58fa1a2d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/datacards/yaegir-warrior-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2571,7 +2571,7 @@
       ],
       "CustomDeck": {
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-firestorm-bolt-shells-front.jpg?v=a2432f66021b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-firestorm-bolt-shells-front.jpg?v=d6e9008ec9fa",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-firestorm-bolt-shells-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2580,7 +2580,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-kv-ceramide-undersuit-front.jpg?v=209b557c6296",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-kv-ceramide-undersuit-front.jpg?v=7f9fbafc82b1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-kv-ceramide-undersuit-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2589,7 +2589,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-plasma-knives-front.jpg?v=887e14c65048",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-plasma-knives-front.jpg?v=06858e756e42",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-plasma-knives-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2598,7 +2598,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-stabilised-bolt-shells-front.jpg?v=287fca327a51",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-stabilised-bolt-shells-front.jpg?v=2965ef57ddbe",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/equipment/hernkyn-yaegirs-stabilised-bolt-shells-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2855,7 +2855,7 @@
       ],
       "CustomDeck": {
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-bonds-that-bind-front.jpg?v=5a571fdc6590",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-bonds-that-bind-front.jpg?v=2accb0c77e6a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-bonds-that-bind-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2864,7 +2864,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-no-kin-left-behind-front.jpg?v=4e30a981a21f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-no-kin-left-behind-front.jpg?v=568bf96b1c99",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-no-kin-left-behind-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2873,7 +2873,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-stalwart-defence-front.jpg?v=1c62df314275",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-stalwart-defence-front.jpg?v=5554fbd024dd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-stalwart-defence-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2882,7 +2882,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-sturdy-front.jpg?v=352c1e28345d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-sturdy-front.jpg?v=e0609ba76474",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/firefight_ploys/hernkyn-yaegirs-sturdy-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3139,7 +3139,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-hidden-engagement-front.jpg?v=772b81433ba9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-hidden-engagement-front.jpg?v=252c8fc60587",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-hidden-engagement-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3148,7 +3148,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-in-position-front.jpg?v=2ed1fd14915a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-in-position-front.jpg?v=fb64309c090c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-in-position-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3157,7 +3157,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-masterful-bladework-front.jpg?v=e5a71674ce0a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-masterful-bladework-front.jpg?v=e8e8e022aaac",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-masterful-bladework-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3166,7 +3166,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-tough-survivalists-front.jpg?v=251187571721",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-tough-survivalists-front.jpg?v=4c130a506842",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hernkyn-yaegirs/cards/strategy_ploys/hernkyn-yaegirs-tough-survivalists-back.jpg?v=1783537909",
           "NumWidth": 1,
           "NumHeight": 1,

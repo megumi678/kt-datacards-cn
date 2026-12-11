@@ -281,8 +281,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/operatives_selection/void-dancer-troupe-operative-selection-front.jpg?v=d8a1997555bc",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/operatives_selection/void-dancer-troupe-operative-selection-back.jpg?v=25b33b24b642",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/operatives_selection/void-dancer-troupe-operative-selection-front.jpg?v=1142032e54bd",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/operatives_selection/void-dancer-troupe-operative-selection-back.jpg?v=ee9889f9c04c",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -346,7 +346,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/faction_rules/void-dancer-troupe-harlequins-panoply-front.jpg?v=47ed70b2be65",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/faction_rules/void-dancer-troupe-harlequins-panoply-front.jpg?v=66533fc27aed",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/faction_rules/void-dancer-troupe-harlequins-panoply-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -355,8 +355,8 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/faction_rules/void-dancer-troupe-saedath-front.jpg?v=af1c7f7f32e5",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/faction_rules/void-dancer-troupe-saedath-back.jpg?v=bd765577bda8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/faction_rules/void-dancer-troupe-saedath-front.jpg?v=9d5cb39f7bb9",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/faction_rules/void-dancer-troupe-saedath-back.jpg?v=e262b6b378a8",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -518,7 +518,7 @@
       ],
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/death-jester-front.jpg?v=8c93f63b5742",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/death-jester-front.jpg?v=4f0b9b3b34dd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/death-jester-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -527,8 +527,8 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/lead-player-front.jpg?v=b8f9382486c0",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/lead-player-back.jpg?v=d90820b2343c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/lead-player-front.jpg?v=1bf45740fda9",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/lead-player-back.jpg?v=2184b767a420",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -536,7 +536,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/player-front.jpg?v=0b00f4bb3485",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/player-front.jpg?v=ad633d985c44",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/player-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -545,8 +545,8 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/shadowseer-front.jpg?v=8d707905c31b",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/shadowseer-back.jpg?v=2b5e7cd9f307",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/shadowseer-front.jpg?v=b8d15b0268e4",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/datacards/shadowseer-back.jpg?v=bcc2c8eaece3",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -802,7 +802,7 @@
       ],
       "CustomDeck": {
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-death-mask-front.jpg?v=9c9e94d1e844",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-death-mask-front.jpg?v=f573eccb0595",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-death-mask-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -811,7 +811,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-shrieker-toxin-rounds-front.jpg?v=f280f3fa62c5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-shrieker-toxin-rounds-front.jpg?v=aeddc96dba30",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-shrieker-toxin-rounds-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -820,7 +820,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-understudys-mask-front.jpg?v=368f7ea3fbf6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-understudys-mask-front.jpg?v=19e580ee8130",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-understudys-mask-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -829,7 +829,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-wraithbone-talisman-front.jpg?v=4971095fb625",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-wraithbone-talisman-front.jpg?v=99d0f494373a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/equipment/void-dancer-troupe-wraithbone-talisman-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1086,7 +1086,7 @@
       ],
       "CustomDeck": {
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-domino-field-front.jpg?v=b3d40f29c8e0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-domino-field-front.jpg?v=e1da6c21ccfd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-domino-field-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1095,7 +1095,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-elusive-target-front.jpg?v=bfd047b422c2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-elusive-target-front.jpg?v=c6884cc8ab1e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-elusive-target-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1104,7 +1104,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-murderous-entrance-front.jpg?v=0367ee8d9eb9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-murderous-entrance-front.jpg?v=ddbb23b0ed8f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-murderous-entrance-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1113,7 +1113,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-the-curtain-falls-front.jpg?v=22bed06a0de6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-the-curtain-falls-front.jpg?v=dc78389ba11d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/firefight_ploys/void-dancer-troupe-the-curtain-falls-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1370,7 +1370,7 @@
       ],
       "CustomDeck": {
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-cegorachs-jest-front.jpg?v=c273100fbe82",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-cegorachs-jest-front.jpg?v=9e6f054e7601",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-cegorachs-jest-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1379,7 +1379,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-darting-salvo-front.jpg?v=a4d38a311156",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-darting-salvo-front.jpg?v=642feb963634",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-darting-salvo-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1388,7 +1388,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-prismatic-blur-front.jpg?v=2cd9b25bd75f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-prismatic-blur-front.jpg?v=4944cc2b116e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-prismatic-blur-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1397,7 +1397,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-rising-crescendo-front.jpg?v=1ff4b184805f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-rising-crescendo-front.jpg?v=802c33e016e9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/void-dancer-troupe/cards/strategy_ploys/void-dancer-troupe-rising-crescendo-back.jpg?v=1783538570",
           "NumWidth": 1,
           "NumHeight": 1,

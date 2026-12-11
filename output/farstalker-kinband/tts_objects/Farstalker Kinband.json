@@ -1878,8 +1878,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/operatives_selection/farstalker-kinband-operative-selection-front.jpg?v=726c39e8da99",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/operatives_selection/farstalker-kinband-operative-selection-back.jpg?v=b25a332c099d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/operatives_selection/farstalker-kinband-operative-selection-front.jpg?v=c59f759f4558",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/operatives_selection/farstalker-kinband-operative-selection-back.jpg?v=e2610622ddbc",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1940,7 +1940,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/faction_rules/farstalker-kinband-farstalker-front.jpg?v=e8969c6ae5a4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/faction_rules/farstalker-kinband-farstalker-front.jpg?v=960b606339fd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/faction_rules/farstalker-kinband-farstalker-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2002,7 +2002,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/token_guide/farstalker-kinband-token-guide-front.jpg?v=db627ad099a6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/token_guide/farstalker-kinband-token-guide-front.jpg?v=e31a36c94a9c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/token_guide/farstalker-kinband-token-guide-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2076,7 +2076,7 @@
       ],
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-bow-hunter-front.jpg?v=f04998847839",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-bow-hunter-front.jpg?v=7c0e7911cc4f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-bow-hunter-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2085,7 +2085,7 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-cold-blood-front.jpg?v=14218b06aab0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-cold-blood-front.jpg?v=ef2c922482c8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-cold-blood-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2094,7 +2094,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-cut-skin-front.jpg?v=e07318873d6e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-cut-skin-front.jpg?v=4064ceb61daf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-cut-skin-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2103,7 +2103,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-heavy-gunner-front.jpg?v=0bbcb0f7c696",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-heavy-gunner-front.jpg?v=70ccc0fc9bc8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-heavy-gunner-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2112,7 +2112,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-hound-front.jpg?v=2ee6bb68e6ec",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-hound-front.jpg?v=b2633b45cf56",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-hound-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2121,7 +2121,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-kill-broker-front.jpg?v=2d8e6c5f1175",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-kill-broker-front.jpg?v=2239b7734fcd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-kill-broker-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2130,8 +2130,8 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-long-sight-front.jpg?v=5c4129bdf42c",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-long-sight-back.jpg?v=c6e2d6b28b6a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-long-sight-front.jpg?v=60acaf504fa0",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-long-sight-back.jpg?v=72516ba79b77",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2139,7 +2139,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-pistolier-front.jpg?v=68ff6f14aebf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-pistolier-front.jpg?v=8765f58cce6f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-pistolier-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2148,7 +2148,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-stalker-front.jpg?v=61039b84038f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-stalker-front.jpg?v=e891d2622f06",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-stalker-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2157,8 +2157,8 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-tracker-front.jpg?v=a973008eef6d",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-tracker-back.jpg?v=69f1caffa822",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-tracker-front.jpg?v=12efde6cd83d",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-tracker-back.jpg?v=8f28d0d7ae70",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2166,7 +2166,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-warrior-front.jpg?v=b4ce7b045696",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-warrior-front.jpg?v=c88eef9ea54d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/datacards/kroot-warrior-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2752,7 +2752,7 @@
       ],
       "CustomDeck": {
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-meat-front.jpg?v=49c8c0135477",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-meat-front.jpg?v=adefc420a67b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-meat-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2761,7 +2761,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-piercing-shot-front.jpg?v=22f24bf99aaf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-piercing-shot-front.jpg?v=01fe5eaab057",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-piercing-shot-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2770,7 +2770,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-toxin-shot-front.jpg?v=1afc8b36fc4b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-toxin-shot-front.jpg?v=8360c3ef8f38",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-toxin-shot-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2779,7 +2779,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-trophy-front.jpg?v=df8bd77d6bac",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-trophy-front.jpg?v=69243120e8f2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/equipment/farstalker-kinband-trophy-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3036,7 +3036,7 @@
       ],
       "CustomDeck": {
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-poach-front.jpg?v=ed1bbaedf1d3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-poach-front.jpg?v=dd494d180487",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-poach-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3045,7 +3045,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-savage-ambush-front.jpg?v=0c6464245ec3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-savage-ambush-front.jpg?v=4b1fcf9c1069",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-savage-ambush-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3054,7 +3054,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-slip-away-front.jpg?v=fece2a140ca1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-slip-away-front.jpg?v=a2820bebd6ec",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-slip-away-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3063,7 +3063,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-vengeance-for-the-kinband-front.jpg?v=9d68b4240645",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-vengeance-for-the-kinband-front.jpg?v=96b406b19398",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/firefight_ploys/farstalker-kinband-vengeance-for-the-kinband-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3320,7 +3320,7 @@
       ],
       "CustomDeck": {
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-bound-front.jpg?v=57cb453c8bfd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-bound-front.jpg?v=0016179dbc44",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-bound-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3329,7 +3329,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-cut-throats-front.jpg?v=a265d44db70c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-cut-throats-front.jpg?v=bb04ebd084ee",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-cut-throats-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3338,7 +3338,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-prey-front.jpg?v=83a0890355c0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-prey-front.jpg?v=d3b0596a3e8b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-prey-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3347,7 +3347,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-rogue-front.jpg?v=6581dc4d588a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-rogue-front.jpg?v=37850188422b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/farstalker-kinband/cards/strategy_ploys/farstalker-kinband-rogue-back.jpg?v=1783537890",
           "NumWidth": 1,
           "NumHeight": 1,

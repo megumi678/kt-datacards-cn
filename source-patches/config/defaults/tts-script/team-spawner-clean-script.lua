@@ -49,11 +49,15 @@ function loadTeamList()
                 allTeams[#allTeams + 1] = {
                     slug = slug,
                     name = slugToName(slug),
+                    sort_key = entry.sort_key or slug,
                     url = entry.box.url
                 }
             end
         end
-        table.sort(allTeams, function(a, b) return a.name:lower() < b.name:lower() end)
+        table.sort(allTeams, function(a, b)
+            if a.sort_key == b.sort_key then return a.slug < b.slug end
+            return a.sort_key < b.sort_key
+        end)
         updateDescription()
         print("[Spawner] Loaded " .. #allTeams .. " teams")
     end)

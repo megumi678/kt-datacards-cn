@@ -1578,7 +1578,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/operatives_selection/deathwatch-operative-selection-front.jpg?v=2720fb2ce5ed",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/operatives_selection/deathwatch-operative-selection-front.jpg?v=06351514db83",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/operatives_selection/deathwatch-operative-selection-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1643,7 +1643,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/faction_rules/deathwatch-special-issue-ammunition-front.jpg?v=1f125a723458",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/faction_rules/deathwatch-special-issue-ammunition-front.jpg?v=05562adc0f49",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/faction_rules/deathwatch-special-issue-ammunition-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1652,7 +1652,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/faction_rules/deathwatch-veteran-astartes-front.jpg?v=1b178f01c440",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/faction_rules/deathwatch-veteran-astartes-front.jpg?v=87b33b21bf58",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/faction_rules/deathwatch-veteran-astartes-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1810,7 +1810,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/token_guide/deathwatch-token-guide-front.jpg?v=b2e8eaeaca5e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/token_guide/deathwatch-token-guide-front.jpg?v=ff7df0d4a3b9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/token_guide/deathwatch-token-guide-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1884,7 +1884,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-aegis-veteran-front.jpg?v=3a9747735c79",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-aegis-veteran-front.jpg?v=43a8d71d2e6b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-aegis-veteran-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1893,7 +1893,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-blademaster-veteran-front.jpg?v=11cdedee8785",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-blademaster-veteran-front.jpg?v=6dc49fb92ad3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-blademaster-veteran-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1902,7 +1902,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-bombard-veteran-front.jpg?v=0d6e7bc56e96",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-bombard-veteran-front.jpg?v=2c288d5e2db6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-bombard-veteran-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1911,7 +1911,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-breacher-veteran-front.jpg?v=855c73db6305",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-breacher-veteran-front.jpg?v=45dc81f42ab2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-breacher-veteran-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1920,7 +1920,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-demolisher-veteran-front.jpg?v=73e66265252f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-demolisher-veteran-front.jpg?v=bde7afde9533",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-demolisher-veteran-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1929,7 +1929,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-disruptor-veteran-front.jpg?v=1f3a07e60124",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-disruptor-veteran-front.jpg?v=0e65a0739ddf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-disruptor-veteran-back.jpg?v=1784729907",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1938,7 +1938,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-gunner-veteran-front.jpg?v=5e224f26d541",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-gunner-veteran-front.jpg?v=e10fe63f8f9b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-gunner-veteran-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1947,7 +1947,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-headtaker-veteran-front.jpg?v=f3601efa0a65",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-headtaker-veteran-front.jpg?v=f910ed35cb10",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-headtaker-veteran-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1956,7 +1956,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-horde-slayer-veteran-front.jpg?v=6ac13641c5ca",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-horde-slayer-veteran-front.jpg?v=f6378114e75b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-horde-slayer-veteran-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1965,7 +1965,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-marksman-veteran-front.jpg?v=5652837eb7da",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-marksman-veteran-front.jpg?v=16008e5883a8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-marksman-veteran-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1974,7 +1974,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-watch-sergeant-front.jpg?v=c1f627cc23a3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-watch-sergeant-front.jpg?v=5b268f31b5a8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/datacards/deathwatch-watch-sergeant-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2560,7 +2560,7 @@
       ],
       "CustomDeck": {
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-ammunition-reserve-front.jpg?v=4281dfd33a52",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-ammunition-reserve-front.jpg?v=e2e5550d8287",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-ammunition-reserve-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2569,7 +2569,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-digital-weapons-front.jpg?v=15e6ff79bd08",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-digital-weapons-front.jpg?v=c076719b010b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-digital-weapons-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2578,7 +2578,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-sanctus-v-bioscryer-cuffs-front.jpg?v=696deb0ab3d2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-sanctus-v-bioscryer-cuffs-front.jpg?v=0251b1cc90f9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-sanctus-v-bioscryer-cuffs-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2587,7 +2587,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-scrutavore-servo-thrall-front.jpg?v=0b54357f7939",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-scrutavore-servo-thrall-front.jpg?v=a9e76b877765",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/equipment/deathwatch-scrutavore-servo-thrall-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2844,7 +2844,7 @@
       ],
       "CustomDeck": {
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-advanced-auspex-scan-front.jpg?v=0977b611c07f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-advanced-auspex-scan-front.jpg?v=9a4c08573767",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-advanced-auspex-scan-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2853,7 +2853,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-auspicator-tracking-front.jpg?v=ead7bfafad62",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-auspicator-tracking-front.jpg?v=9ebbfa9775c2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-auspicator-tracking-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2862,7 +2862,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-suffer-not-the-alien-front.jpg?v=993581501d82",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-suffer-not-the-alien-front.jpg?v=c039d9a2d4e9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-suffer-not-the-alien-back.jpg?v=1784729907",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2871,7 +2871,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-transhuman-physiology-front.jpg?v=804b9be9b8f3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-transhuman-physiology-front.jpg?v=479e72457a4c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/firefight_ploys/deathwatch-transhuman-physiology-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3128,7 +3128,7 @@
       ],
       "CustomDeck": {
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-and-they-shall-know-no-fear-front.jpg?v=7d3f7336d0af",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-and-they-shall-know-no-fear-front.jpg?v=aabae65f051d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-and-they-shall-know-no-fear-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3137,7 +3137,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-mission-tactics-front.jpg?v=5c7bf2e96822",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-mission-tactics-front.jpg?v=25125b0dbac6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-mission-tactics-back.jpg?v=1784729907",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3146,7 +3146,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-the-long-vigil-front.jpg?v=8f47f62d6fd9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-the-long-vigil-front.jpg?v=435927438216",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-the-long-vigil-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3155,7 +3155,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-the-shield-that-slays-front.jpg?v=60bc6363fd6e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-the-shield-that-slays-front.jpg?v=5badd1f8fa7a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/deathwatch/cards/strategy_ploys/deathwatch-the-shield-that-slays-back.jpg?v=1783537866",
           "NumWidth": 1,
           "NumHeight": 1,

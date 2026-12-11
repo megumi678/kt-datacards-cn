@@ -1730,8 +1730,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/operatives_selection/hand-of-the-archon-operative-selection-front.jpg?v=4e22c76d2204",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/operatives_selection/hand-of-the-archon-operative-selection-back.jpg?v=3abdc8034d1b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/operatives_selection/hand-of-the-archon-operative-selection-front.jpg?v=3ca9b0f595d9",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/operatives_selection/hand-of-the-archon-operative-selection-back.jpg?v=855f3a46217d",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1795,8 +1795,8 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/faction_rules/hand-of-the-archon-power-from-pain-front.jpg?v=978646a7d8ed",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/faction_rules/hand-of-the-archon-power-from-pain-back.jpg?v=377f1989ec90",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/faction_rules/hand-of-the-archon-power-from-pain-front.jpg?v=6e17e3012ca5",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/faction_rules/hand-of-the-archon-power-from-pain-back.jpg?v=f5605044cd99",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1804,7 +1804,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/faction_rules/hand-of-the-archon-rifles-front.jpg?v=af24fba5aaa0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/faction_rules/hand-of-the-archon-rifles-front.jpg?v=ca155e68d8c4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/faction_rules/hand-of-the-archon-rifles-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1962,7 +1962,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/token_guide/hand-of-the-archon-token-guide-front.jpg?v=8a890d8b85ab",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/token_guide/hand-of-the-archon-token-guide-front.jpg?v=b46286c75bc1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/token_guide/hand-of-the-archon-token-guide-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2034,7 +2034,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-agent-front.jpg?v=897cd84cf1af",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-agent-front.jpg?v=a5e817c69a6e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-agent-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2043,8 +2043,8 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-archsybarite-front.jpg?v=9f5f1ca260b1",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-archsybarite-back.jpg?v=e36fbc9aa9b6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-archsybarite-front.jpg?v=4d57b4e27151",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-archsybarite-back.jpg?v=3a9d5ecc2b44",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2052,7 +2052,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-crimson-duellist-front.jpg?v=44f7e305e388",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-crimson-duellist-front.jpg?v=f372fa721733",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-crimson-duellist-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2061,8 +2061,8 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-disciple-of-yaelindra-front.jpg?v=6333ca02b76b",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-disciple-of-yaelindra-back.jpg?v=65aef55ebb8d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-disciple-of-yaelindra-front.jpg?v=63ddb5077a50",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-disciple-of-yaelindra-back.jpg?v=e1aaf598b442",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2070,8 +2070,8 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-elixicant-front.jpg?v=0d818b5c01bf",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-elixicant-back.jpg?v=b1b0f40e143e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-elixicant-front.jpg?v=cf778ac87926",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-elixicant-back.jpg?v=021bee2f7a94",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2079,7 +2079,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-flayer-front.jpg?v=9d9717968d62",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-flayer-front.jpg?v=56cf2f8d4466",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-flayer-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2088,7 +2088,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-gunner-front.jpg?v=7d57d025b95f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-gunner-front.jpg?v=9f51509a8cf2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-gunner-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2097,7 +2097,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-heavy-gunner-front.jpg?v=dd888668e47a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-heavy-gunner-front.jpg?v=4825a52cfa79",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-heavy-gunner-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2106,8 +2106,8 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-skysplinter-assassin-front.jpg?v=3e2646b03ddd",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-skysplinter-assassin-back.jpg?v=40019fd9bf0d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-skysplinter-assassin-front.jpg?v=13206f21697f",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/datacards/kabalite-skysplinter-assassin-back.jpg?v=3cbba8ec1fe6",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2598,7 +2598,7 @@
       ],
       "CustomDeck": {
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-chain-snare-front.jpg?v=f526f78a880f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-chain-snare-front.jpg?v=b84c032b670a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-chain-snare-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2607,7 +2607,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-refined-poison-front.jpg?v=c580184a856d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-refined-poison-front.jpg?v=16603c2fa5ed",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-refined-poison-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2616,7 +2616,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-toxin-coating-front.jpg?v=36d5f6dd74d1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-toxin-coating-front.jpg?v=cfeb70bbcf64",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-toxin-coating-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2625,7 +2625,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-wicked-blades-front.jpg?v=9b0320cfaa50",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-wicked-blades-front.jpg?v=052e3ad013c7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/equipment/hand-of-the-archon-wicked-blades-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2882,7 +2882,7 @@
       ],
       "CustomDeck": {
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-cruel-deception-front.jpg?v=d2b1607624a4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-cruel-deception-front.jpg?v=d474fe2bb505",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-cruel-deception-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2891,7 +2891,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-devious-scheme-front.jpg?v=09b1b82dd56d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-devious-scheme-front.jpg?v=a06a0def90d3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-devious-scheme-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2900,7 +2900,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-heinous-arrogance-front.jpg?v=ba22d46020bf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-heinous-arrogance-front.jpg?v=1dde7ff439c9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-heinous-arrogance-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2909,7 +2909,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-prey-on-the-wounded-front.jpg?v=389c5b0129f4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-prey-on-the-wounded-front.jpg?v=140889ce2b53",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/firefight_ploys/hand-of-the-archon-prey-on-the-wounded-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3166,7 +3166,7 @@
       ],
       "CustomDeck": {
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-blade-artists-front.jpg?v=df7f146bdd63",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-blade-artists-front.jpg?v=32e7b7a46704",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-blade-artists-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3175,7 +3175,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-denizens-of-night-front.jpg?v=3eb45319c812",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-denizens-of-night-front.jpg?v=1862717555bf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-denizens-of-night-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3184,7 +3184,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-from-darkness-death-front.jpg?v=c6bb6d60149d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-from-darkness-death-front.jpg?v=78b06d630068",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-from-darkness-death-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3193,7 +3193,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-merciless-sadists-front.jpg?v=1f56deed9176",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-merciless-sadists-front.jpg?v=d76026111808",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hand-of-the-archon/cards/strategy_ploys/hand-of-the-archon-merciless-sadists-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,

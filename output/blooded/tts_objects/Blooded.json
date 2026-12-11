@@ -1878,8 +1878,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/operatives_selection/blooded-operative-selection-front.jpg?v=71cd226d774c",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/operatives_selection/blooded-operative-selection-back.jpg?v=26807f965dc8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/operatives_selection/blooded-operative-selection-front.jpg?v=f31460014604",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/operatives_selection/blooded-operative-selection-back.jpg?v=c45650b95fef",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1940,8 +1940,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/faction_rules/blooded-blooded-front.jpg?v=5d690af33f0e",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/faction_rules/blooded-blooded-back.jpg?v=ba3a6b6a7b19",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/faction_rules/blooded-blooded-front.jpg?v=85d82a121223",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/faction_rules/blooded-blooded-back.jpg?v=060c1a1182d9",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2002,7 +2002,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/token_guide/blooded-token-guide-front.jpg?v=6dd45db0e015",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/token_guide/blooded-token-guide-front.jpg?v=38a69f790c13",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/token_guide/blooded-token-guide-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2078,7 +2078,7 @@
       ],
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-brimstone-grenadier-front.jpg?v=db948f95032f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-brimstone-grenadier-front.jpg?v=ab2fd272a9ae",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-brimstone-grenadier-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2087,7 +2087,7 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-butcher-front.jpg?v=a7ed5afc4323",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-butcher-front.jpg?v=5c59005100d0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-butcher-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2096,8 +2096,8 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-chieftain-front.jpg?v=239ebe6a77b1",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-chieftain-back.jpg?v=26a6fef56c6c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-chieftain-front.jpg?v=6d8cd565971b",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-chieftain-back.jpg?v=70e7c78d8a02",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2105,7 +2105,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-commsman-front.jpg?v=3f2bd248ab69",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-commsman-front.jpg?v=93e6bdf8ec2c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-commsman-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2114,8 +2114,8 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-corpseman-front.jpg?v=a0ce3d14a7ba",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-corpseman-back.jpg?v=97f189403a52",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-corpseman-front.jpg?v=d18c9807ec71",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-corpseman-back.jpg?v=32d88d35362e",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2123,7 +2123,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-enforcer-front.jpg?v=c11707ebe53a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-enforcer-front.jpg?v=7206a00b84bb",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-enforcer-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2132,7 +2132,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-flenser-front.jpg?v=ddbe90835d29",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-flenser-front.jpg?v=2d2eeda2dfce",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-flenser-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2141,7 +2141,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-gunner-front.jpg?v=603056057b31",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-gunner-front.jpg?v=c226a4ceb5ef",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-gunner-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2150,7 +2150,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-ogryn-front.jpg?v=1b3cdf4081dc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-ogryn-front.jpg?v=83f93e53cdeb",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-ogryn-back.jpg?v=1784729905",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2159,7 +2159,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-sharpshooter-front.jpg?v=095b9a3bb312",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-sharpshooter-front.jpg?v=45f9e3a0c5db",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-sharpshooter-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2168,7 +2168,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-thug-front.jpg?v=3f591428783d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-thug-front.jpg?v=d0ce7563350e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-thug-back.jpg?v=1784729905",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2177,7 +2177,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-trench-sweeper-front.jpg?v=851f6dc997c6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-trench-sweeper-front.jpg?v=55c61c1120d5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-trench-sweeper-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2186,7 +2186,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-trooper-front.jpg?v=1cac893dd27b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-trooper-front.jpg?v=4c207596acfa",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/datacards/traitor-trooper-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2866,7 +2866,7 @@
       ],
       "CustomDeck": {
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-chaos-sigil-front.jpg?v=a19152a9cbfa",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-chaos-sigil-front.jpg?v=c34b2f7470ce",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-chaos-sigil-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2875,7 +2875,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-sinister-trophies-front.jpg?v=6c9e1c6a7b45",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-sinister-trophies-front.jpg?v=f66596fa1351",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-sinister-trophies-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2884,7 +2884,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-symbols-of-bloody-worship-front.jpg?v=7e0819054fb8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-symbols-of-bloody-worship-front.jpg?v=e8f63e99a8ff",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-symbols-of-bloody-worship-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2893,7 +2893,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-wicked-blades-front.jpg?v=5e0869e97dd8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-wicked-blades-front.jpg?v=d7d50f95d45c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/equipment/blooded-wicked-blades-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3150,7 +3150,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-callous-disregard-front.jpg?v=81510be41f80",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-callous-disregard-front.jpg?v=c05978be498e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-callous-disregard-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3159,7 +3159,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-dark-favour-front.jpg?v=8caa9a12b2ce",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-dark-favour-front.jpg?v=79291c40cb79",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-dark-favour-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3168,7 +3168,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-moment-of-repute-front.jpg?v=829f9b765cd9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-moment-of-repute-front.jpg?v=a04390edb59c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-moment-of-repute-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3177,7 +3177,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-reward-earned-front.jpg?v=cab0b3b6d8a7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-reward-earned-front.jpg?v=de3e501adef9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/firefight_ploys/blooded-reward-earned-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3434,7 +3434,7 @@
       ],
       "CustomDeck": {
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-bitter-demise-front.jpg?v=fa7d4fe19e64",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-bitter-demise-front.jpg?v=d464a3ac918a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-bitter-demise-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3443,7 +3443,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-glory-kill-front.jpg?v=654dbeb8b073",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-glory-kill-front.jpg?v=2166fd9f1df2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-glory-kill-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3452,7 +3452,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-malevolent-grit-front.jpg?v=dc85f341099f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-malevolent-grit-front.jpg?v=d9244cdc7a48",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-malevolent-grit-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3461,7 +3461,7 @@
           "Type": 0
         },
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-reckless-aspirant-front.jpg?v=55eac7d8bcb9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-reckless-aspirant-front.jpg?v=5d4504ab00a1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/blooded/cards/strategy_ploys/blooded-reckless-aspirant-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,

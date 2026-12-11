@@ -284,8 +284,8 @@
       ],
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/operatives_selection/hunter-clade-operative-selection-card1-front.jpg?v=8df6019027e2",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/operatives_selection/hunter-clade-operative-selection-card1-back.jpg?v=035428fd4164",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/operatives_selection/hunter-clade-operative-selection-card1-front.jpg?v=758e07195ba8",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/operatives_selection/hunter-clade-operative-selection-card1-back.jpg?v=6416df374f79",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -293,7 +293,7 @@
           "Type": 0
         },
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/operatives_selection/hunter-clade-operative-selection-card2-front.jpg?v=3f863ad5bdfc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/operatives_selection/hunter-clade-operative-selection-card2-front.jpg?v=e5a6b7e39c0a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/operatives_selection/hunter-clade-operative-selection-card2-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -454,8 +454,8 @@
       ],
       "CustomDeck": {
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/faction_rules/hunter-clade-doctrina-imperatives-front.jpg?v=68f8a90ec5f4",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/faction_rules/hunter-clade-doctrina-imperatives-back.jpg?v=3ab680be9737",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/faction_rules/hunter-clade-doctrina-imperatives-front.jpg?v=8e871bc88c6e",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/faction_rules/hunter-clade-doctrina-imperatives-back.jpg?v=e1d5c003422a",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -463,8 +463,8 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/faction_rules/hunter-clade-doctrina-imperatives-2-front.jpg?v=68f8a90ec5f4",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/faction_rules/hunter-clade-doctrina-imperatives-2-back.jpg?v=589f86f288c2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/faction_rules/hunter-clade-doctrina-imperatives-2-front.jpg?v=8e871bc88c6e",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/faction_rules/hunter-clade-doctrina-imperatives-2-back.jpg?v=4aea01b2e519",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -636,7 +636,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-infiltrator-princeps-front.jpg?v=3783c982c551",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-infiltrator-princeps-front.jpg?v=c0bbd981a429",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-infiltrator-princeps-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -645,7 +645,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-infiltrator-warrior-front.jpg?v=2fbd0e06610c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-infiltrator-warrior-front.jpg?v=bcaa1f13bfe1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-infiltrator-warrior-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -654,7 +654,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-ruststalker-princeps-front.jpg?v=7ea10e5398d3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-ruststalker-princeps-front.jpg?v=8a86eeacd2b5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-ruststalker-princeps-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -663,7 +663,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-ruststalker-warrior-front.jpg?v=a87c9811c14f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-ruststalker-warrior-front.jpg?v=a2bdb90248d6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/sicarian-ruststalker-warrior-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -672,8 +672,8 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-alpha-front.jpg?v=ddf427818ed7",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-alpha-back.jpg?v=f61f68a5e680",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-alpha-front.jpg?v=fb8049f17d7d",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-alpha-back.jpg?v=a421a7cff73a",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -681,7 +681,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-diktat-front.jpg?v=d05dbc8974ba",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-diktat-front.jpg?v=23a3f4b0759c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-diktat-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -690,7 +690,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-gunner-front.jpg?v=7022cf4cae37",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-gunner-front.jpg?v=34eec86cc27b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-gunner-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -699,7 +699,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-surveyor-front.jpg?v=21b48d9511d1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-surveyor-front.jpg?v=84c1ad84ce3d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-surveyor-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -708,7 +708,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-warrior-front.jpg?v=6fa53bc68a09",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-warrior-front.jpg?v=700f24c1fac5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-ranger-warrior-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -717,8 +717,8 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-alpha-front.jpg?v=0af72e830852",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-alpha-back.jpg?v=5f7968099f17",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-alpha-front.jpg?v=20edd1ea15e6",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-alpha-back.jpg?v=0cfe9e47b08f",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -726,7 +726,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-diktat-front.jpg?v=ef8d6d556ae4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-diktat-front.jpg?v=14d2e9bd0699",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-diktat-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -735,7 +735,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-gunner-front.jpg?v=f97f9a168764",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-gunner-front.jpg?v=09b9fa8cef83",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-gunner-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -744,7 +744,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-surveyor-front.jpg?v=a7820c54eab5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-surveyor-front.jpg?v=10410e776d89",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-surveyor-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -753,7 +753,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-warrior-front.jpg?v=9d6616e9d2bc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-warrior-front.jpg?v=b7d10b72a541",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/datacards/skitarii-vanguard-warrior-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1480,7 +1480,7 @@
       ],
       "CustomDeck": {
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-extremis-mind-link-front.jpg?v=dacff48b8e36",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-extremis-mind-link-front.jpg?v=72335195ba67",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-extremis-mind-link-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1489,7 +1489,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-rad-bombardment-front.jpg?v=f9decf8b8cca",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-rad-bombardment-front.jpg?v=a108bf0c7c1a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-rad-bombardment-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1498,7 +1498,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-redundancy-systems-front.jpg?v=a757f0ada282",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-redundancy-systems-front.jpg?v=fc7c8517880e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-redundancy-systems-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1507,7 +1507,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-refractor-field-front.jpg?v=68786b78cb17",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-refractor-field-front.jpg?v=e45e0bb29cc6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/equipment/hunter-clade-refractor-field-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1764,7 +1764,7 @@
       ],
       "CustomDeck": {
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-command-override-front.jpg?v=eb73b9e5f662",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-command-override-front.jpg?v=c74e1941bdc2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-command-override-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1773,7 +1773,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-control-edict-front.jpg?v=266f66ae95f7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-control-edict-front.jpg?v=873f89c00727",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-control-edict-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1782,8 +1782,8 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-omnissiahs-imperative-front.jpg?v=6fd3878c3cac",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-omnissiahs-imperative-back.jpg?v=920408d7b351",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-omnissiahs-imperative-front.jpg?v=e826f0cae14c",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-omnissiahs-imperative-back.jpg?v=351f564fe9c0",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1791,7 +1791,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-scrapcode-overload-front.jpg?v=21bae4905cf9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-scrapcode-overload-front.jpg?v=d0712165f422",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/firefight_ploys/hunter-clade-scrapcode-overload-back.jpg?v=1784729910",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2048,7 +2048,7 @@
       ],
       "CustomDeck": {
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-accelerant-agents-front.jpg?v=0683c894f8d9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-accelerant-agents-front.jpg?v=bd9b20ec3a7c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-accelerant-agents-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2057,7 +2057,7 @@
           "Type": 0
         },
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-debilitating-irradiation-front.jpg?v=1248ce5c63c0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-debilitating-irradiation-front.jpg?v=6a3da5239d57",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-debilitating-irradiation-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2066,7 +2066,7 @@
           "Type": 0
         },
         "1028": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-neurostatic-interference-front.jpg?v=5326620e5dcb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-neurostatic-interference-front.jpg?v=67c9898fd7ed",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-neurostatic-interference-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2075,7 +2075,7 @@
           "Type": 0
         },
         "1029": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-scouting-protocol-front.jpg?v=07ef42081ae2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-scouting-protocol-front.jpg?v=b95550ee3fa8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hunter-clade/cards/strategy_ploys/hunter-clade-scouting-protocol-back.jpg?v=1783538133",
           "NumWidth": 1,
           "NumHeight": 1,

@@ -1728,8 +1728,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/operatives_selection/exaction-squad-operative-selection-front.jpg?v=d5e73be76ec6",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/operatives_selection/exaction-squad-operative-selection-back.jpg?v=cff4055c2245",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/operatives_selection/exaction-squad-operative-selection-front.jpg?v=8e3501f761fa",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/operatives_selection/exaction-squad-operative-selection-back.jpg?v=0683e6fb1ec5",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1794,7 +1794,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/faction_rules/exaction-squad-marked-for-justice-front.jpg?v=f366a0a7ef05",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/faction_rules/exaction-squad-marked-for-justice-front.jpg?v=1d3d47e58cff",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/faction_rules/exaction-squad-marked-for-justice-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1803,7 +1803,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/faction_rules/exaction-squad-repress-front.jpg?v=6243380e7d94",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/faction_rules/exaction-squad-repress-front.jpg?v=d5026a1a6316",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/faction_rules/exaction-squad-repress-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1812,7 +1812,7 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/faction_rules/exaction-squad-ruthless-efficiency-front.jpg?v=af66976f092b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/faction_rules/exaction-squad-ruthless-efficiency-front.jpg?v=27dc1cd48719",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/faction_rules/exaction-squad-ruthless-efficiency-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2017,7 +2017,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/token_guide/exaction-squad-token-guide-front.jpg?v=095f5416fe59",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/token_guide/exaction-squad-token-guide-front.jpg?v=4449451e3baa",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/token_guide/exaction-squad-token-guide-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2092,7 +2092,7 @@
       ],
       "CustomDeck": {
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-castigator-front.jpg?v=27517f5176b1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-castigator-front.jpg?v=4b323ecb9edb",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-castigator-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2101,8 +2101,8 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-chirurgant-front.jpg?v=a2e52b64c698",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-chirurgant-back.jpg?v=a845b7499666",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-chirurgant-front.jpg?v=104d5c455392",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-chirurgant-back.jpg?v=e8b8464240fa",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2110,7 +2110,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-gunner-front.jpg?v=5c78301deb10",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-gunner-front.jpg?v=597b08453f19",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-gunner-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2119,8 +2119,8 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-leashmaster-front.jpg?v=2f7f67a76196",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-leashmaster-back.jpg?v=70b3ca9540ab",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-leashmaster-front.jpg?v=9300708a2b6f",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-leashmaster-back.jpg?v=3cb7cb29febd",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2128,7 +2128,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-malocator-front.jpg?v=a70d2ee46f20",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-malocator-front.jpg?v=02be57debf77",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-malocator-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2137,7 +2137,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-marksman-front.jpg?v=b148da98771c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-marksman-front.jpg?v=e019007fe164",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-marksman-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2146,8 +2146,8 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-proctor-exactant-front.jpg?v=f5cf9b72dc49",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-proctor-exactant-back.jpg?v=e1760f98fc68",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-proctor-exactant-front.jpg?v=0d9aa493d2cf",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-proctor-exactant-back.jpg?v=f3097853308d",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2155,7 +2155,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-revelatum-front.jpg?v=a7e749287962",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-revelatum-front.jpg?v=5c5fb4da2147",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-revelatum-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2164,7 +2164,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-subductor-front.jpg?v=ec9ad07500ac",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-subductor-front.jpg?v=78498f066087",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-subductor-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2173,7 +2173,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-vigilant-front.jpg?v=eca67a4fb735",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-vigilant-front.jpg?v=df304fbb7e8c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-vigilant-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2182,7 +2182,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-vox-signifier-front.jpg?v=9c09dedfdec0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-vox-signifier-front.jpg?v=3fd2cdf6196e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/arbites-vox-signifier-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2191,7 +2191,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/r-vr-cyber-mastiff-front.jpg?v=6dae375462fc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/r-vr-cyber-mastiff-front.jpg?v=6e3a609ab790",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/datacards/r-vr-cyber-mastiff-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2824,7 +2824,7 @@
       ],
       "CustomDeck": {
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-manacles-front.jpg?v=4063ebd82eb3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-manacles-front.jpg?v=85cb2d89ad46",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-manacles-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2833,7 +2833,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-reinforced-mirror-visor-front.jpg?v=b264845155e9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-reinforced-mirror-visor-front.jpg?v=5180c0b43daf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-reinforced-mirror-visor-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2842,7 +2842,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-special-issue-shells-front.jpg?v=452c98263a96",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-special-issue-shells-front.jpg?v=0542362c049d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-special-issue-shells-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2851,7 +2851,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-strobing-phosphor-lumen-front.jpg?v=705020cf48a4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-strobing-phosphor-lumen-front.jpg?v=4baae21b37a9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/equipment/exaction-squad-strobing-phosphor-lumen-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3108,7 +3108,7 @@
       ],
       "CustomDeck": {
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-brutal-backup-front.jpg?v=8a446a85ea6b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-brutal-backup-front.jpg?v=7ff47c46ac19",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-brutal-backup-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3117,7 +3117,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-exact-punishment-front.jpg?v=f19f19b675ba",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-exact-punishment-front.jpg?v=8d9baa9db456",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-exact-punishment-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3126,7 +3126,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-execution-order-front.jpg?v=eef19a7ad688",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-execution-order-front.jpg?v=c15792656f71",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-execution-order-back.jpg?v=1784729908",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3135,7 +3135,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-long-arm-of-the-emperors-law-front.jpg?v=f14014ad6ad9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-long-arm-of-the-emperors-law-front.jpg?v=3c6e1130d2bf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/firefight_ploys/exaction-squad-long-arm-of-the-emperors-law-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3392,7 +3392,7 @@
       ],
       "CustomDeck": {
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-dispense-justice-front.jpg?v=f27cc0379a37",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-dispense-justice-front.jpg?v=b84f581fafd6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-dispense-justice-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3401,7 +3401,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-guilt-reveals-itself-front.jpg?v=18ca454ce158",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-guilt-reveals-itself-front.jpg?v=b555478cf47b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-guilt-reveals-itself-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3410,7 +3410,7 @@
           "Type": 0
         },
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-inviolate-jurisdiction-front.jpg?v=4103774b0f86",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-inviolate-jurisdiction-front.jpg?v=56506902ad93",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-inviolate-jurisdiction-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3419,7 +3419,7 @@
           "Type": 0
         },
         "1028": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-terminal-decree-front.jpg?v=f8984a5123d7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-terminal-decree-front.jpg?v=f16fdbae84e0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exaction-squad/cards/strategy_ploys/exaction-squad-terminal-decree-back.jpg?v=1783537891",
           "NumWidth": 1,
           "NumHeight": 1,

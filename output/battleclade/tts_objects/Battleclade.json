@@ -1278,8 +1278,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/operatives_selection/battleclade-operative-selection-front.jpg?v=df10b2132bf3",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/operatives_selection/battleclade-operative-selection-back.jpg?v=9cca12f0b1cc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/operatives_selection/battleclade-operative-selection-front.jpg?v=196ef365f045",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/operatives_selection/battleclade-operative-selection-back.jpg?v=ecfb347829fd",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1340,8 +1340,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/faction_rules/battleclade-noospheric-network-front.jpg?v=873c3375b1e1",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/faction_rules/battleclade-noospheric-network-back.jpg?v=5acd1312c74a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/faction_rules/battleclade-noospheric-network-front.jpg?v=0c1e6d8f7ca1",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/faction_rules/battleclade-noospheric-network-back.jpg?v=12e7cfed0622",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1402,7 +1402,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/token_guide/battleclade-token-guide-front.jpg?v=a4b00432693a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/token_guide/battleclade-token-guide-front.jpg?v=17e9f51af12a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/token_guide/battleclade-token-guide-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1472,7 +1472,7 @@
       ],
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-auto-proxy-servitor-front.jpg?v=3dfde0b17d03",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-auto-proxy-servitor-front.jpg?v=0703f2e5138d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-auto-proxy-servitor-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1481,7 +1481,7 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-breacher-servitor-front.jpg?v=b9ff683fe43e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-breacher-servitor-front.jpg?v=c801c74d16c5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-breacher-servitor-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1490,7 +1490,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-combat-servitor-front.jpg?v=5673e0406a88",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-combat-servitor-front.jpg?v=b4dceb956f8d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-combat-servitor-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1499,7 +1499,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-gun-servitor-front.jpg?v=2baba8e20199",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-gun-servitor-front.jpg?v=9e42094be976",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-gun-servitor-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1508,8 +1508,8 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-servitor-underseer-front.jpg?v=6658fc10d3a4",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-servitor-underseer-back.jpg?v=2b58540fba78",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-servitor-underseer-front.jpg?v=74fc71c456fa",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-servitor-underseer-back.jpg?v=eca4e9a2e361",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1517,7 +1517,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-technoarcheologist-front.jpg?v=c4e1301f1bbf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-technoarcheologist-front.jpg?v=9e78f1ce9dd9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-technoarcheologist-back.jpg?v=1784729905",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1526,8 +1526,8 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-technomedic-servitor-front.jpg?v=cabe84c72630",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-technomedic-servitor-back.jpg?v=fe06d77fbe52",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-technomedic-servitor-front.jpg?v=c58f79b18320",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/datacards/battleclade-technomedic-servitor-back.jpg?v=5b20f7b69c87",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1924,7 +1924,7 @@
       ],
       "CustomDeck": {
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-concealed-apparatus-front.jpg?v=fc91cbc1fa35",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-concealed-apparatus-front.jpg?v=d6203dd10dc1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-concealed-apparatus-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1933,7 +1933,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-covert-guises-front.jpg?v=5b410eabb30e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-covert-guises-front.jpg?v=35b4a579d577",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-covert-guises-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1942,7 +1942,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-electromantic-capacitors-front.jpg?v=e7a1b7940b54",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-electromantic-capacitors-front.jpg?v=29adac571052",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-electromantic-capacitors-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1951,7 +1951,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-neurocyclic-reserve-cells-front.jpg?v=928988831204",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-neurocyclic-reserve-cells-front.jpg?v=f9b3091e0fd2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/equipment/battleclade-neurocyclic-reserve-cells-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2208,7 +2208,7 @@
       ],
       "CustomDeck": {
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-auto-ferric-supplication-front.jpg?v=f3504a812254",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-auto-ferric-supplication-front.jpg?v=1774e8a7a541",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-auto-ferric-supplication-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2217,7 +2217,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-remote-access-front.jpg?v=8ef71fc7ccfc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-remote-access-front.jpg?v=f1c88aeaef53",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-remote-access-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2226,7 +2226,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-servile-surrogacy-front.jpg?v=4b9450b16bf2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-servile-surrogacy-front.jpg?v=72001b333161",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-servile-surrogacy-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2235,7 +2235,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-system-exorcism-front.jpg?v=4e9f2021a6a7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-system-exorcism-front.jpg?v=e2720ac0cf35",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/firefight_ploys/battleclade-system-exorcism-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2492,7 +2492,7 @@
       ],
       "CustomDeck": {
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-duty-of-reclamation-front.jpg?v=58623c87c229",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-duty-of-reclamation-front.jpg?v=586459878994",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-duty-of-reclamation-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2501,7 +2501,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-incantation-of-the-iron-soul-front.jpg?v=e09af0f6f9dd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-incantation-of-the-iron-soul-front.jpg?v=76f95c1b22ed",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-incantation-of-the-iron-soul-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2510,7 +2510,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-noospheric-possession-front.jpg?v=f83fbe416695",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-noospheric-possession-front.jpg?v=b1cdee86b1c7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-noospheric-possession-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2519,7 +2519,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-prioritised-acquisition-front.jpg?v=824f1e4405e6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-prioritised-acquisition-front.jpg?v=2eae648f7b1b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/battleclade/cards/strategy_ploys/battleclade-prioritised-acquisition-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,

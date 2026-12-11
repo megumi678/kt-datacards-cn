@@ -1130,7 +1130,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/operatives_selection/vespid-stingwings-operative-selection-front.jpg?v=b2e57f3e21ff",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/operatives_selection/vespid-stingwings-operative-selection-front.jpg?v=77fb7bfa439f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/operatives_selection/vespid-stingwings-operative-selection-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1196,8 +1196,8 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/faction_rules/vespid-stingwings-communion-front.jpg?v=9b237b16b460",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/faction_rules/vespid-stingwings-communion-back.jpg?v=08133f808f73",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/faction_rules/vespid-stingwings-communion-front.jpg?v=e1eef8885177",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/faction_rules/vespid-stingwings-communion-back.jpg?v=f3daef5c4048",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1205,7 +1205,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/faction_rules/vespid-stingwings-fly-front.jpg?v=c11104f2143b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/faction_rules/vespid-stingwings-fly-front.jpg?v=7e0cc3f0306f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/faction_rules/vespid-stingwings-fly-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1214,7 +1214,7 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/faction_rules/vespid-stingwings-neutron-charge-front.jpg?v=974a50a089d3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/faction_rules/vespid-stingwings-neutron-charge-front.jpg?v=825f9aac0dcc",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/faction_rules/vespid-stingwings-neutron-charge-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1419,7 +1419,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/token_guide/vespid-stingwings-token-guide-front.jpg?v=5fa6f682ad21",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/token_guide/vespid-stingwings-token-guide-front.jpg?v=6ab8d0f7259f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/token_guide/vespid-stingwings-token-guide-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1489,8 +1489,8 @@
       ],
       "CustomDeck": {
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/oversight-drone-front.jpg?v=504225b2b3ba",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/oversight-drone-back.jpg?v=76ea1ec890fe",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/oversight-drone-front.jpg?v=a72a1cfd5e05",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/oversight-drone-back.jpg?v=be26f3b4de07",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1498,7 +1498,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-longsting-front.jpg?v=8f8e2872438c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-longsting-front.jpg?v=43e5cd0ef95d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-longsting-back.jpg?v=1783538541",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1507,7 +1507,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-shadestrain-front.jpg?v=3173df54bf05",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-shadestrain-front.jpg?v=cf0c2c63497a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-shadestrain-back.jpg?v=1783538541",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1516,7 +1516,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-skyblast-front.jpg?v=70dd439c11e6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-skyblast-front.jpg?v=b938903621b3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-skyblast-back.jpg?v=1783538541",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1525,7 +1525,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-strain-leader-front.jpg?v=d87717154a4f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-strain-leader-front.jpg?v=8062ce4cc8cf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-strain-leader-back.jpg?v=1784729915",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1534,8 +1534,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-swarmguard-front.jpg?v=629aae8baafc",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-swarmguard-back.jpg?v=11726e2ce768",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-swarmguard-front.jpg?v=247819c9f3af",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-swarmguard-back.jpg?v=e8cb59df03a8",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1543,7 +1543,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-warrior-front.jpg?v=d62f7ddeb4e7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-warrior-front.jpg?v=cb61c17defe2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/datacards/vespid-warrior-back.jpg?v=1783538541",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1941,7 +1941,7 @@
       ],
       "CustomDeck": {
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-accelerant-stimulant-front.jpg?v=2c9038ab978c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-accelerant-stimulant-front.jpg?v=eb322a9d9abe",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-accelerant-stimulant-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1950,7 +1950,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-aggression-stimulant-front.jpg?v=80c1439c980a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-aggression-stimulant-front.jpg?v=9ac6fc8b5ad1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-aggression-stimulant-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1959,7 +1959,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-convergence-stimulant-front.jpg?v=b6a1fc0dfdd6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-convergence-stimulant-front.jpg?v=b622512d6f7a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-convergence-stimulant-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1968,7 +1968,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-neurostimulant-front.jpg?v=1ef0919e0ecc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-neurostimulant-front.jpg?v=7e69c5b8febb",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/equipment/vespid-stingwings-neurostimulant-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2225,7 +2225,7 @@
       ],
       "CustomDeck": {
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-darting-flight-front.jpg?v=9f690cb5e12a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-darting-flight-front.jpg?v=9025b1b43fc3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-darting-flight-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2234,7 +2234,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-neutron-overload-front.jpg?v=6f8ac88db9aa",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-neutron-overload-front.jpg?v=8e4a04127bb8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-neutron-overload-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2243,7 +2243,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-ocelli-front.jpg?v=33493ce7ba3c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-ocelli-front.jpg?v=9f5a1bc27e61",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-ocelli-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2252,7 +2252,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-vicious-venom-front.jpg?v=36fe37f889ff",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-vicious-venom-front.jpg?v=e0c44b9bbc0d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/firefight_ploys/vespid-stingwings-vicious-venom-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2509,7 +2509,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-aerial-agility-front.jpg?v=7e30a17ad165",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-aerial-agility-front.jpg?v=f04e9123415b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-aerial-agility-back.jpg?v=1784729915",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2518,7 +2518,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-airborne-predators-front.jpg?v=f4edf3f057d3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-airborne-predators-front.jpg?v=43cabde9a1ef",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-airborne-predators-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2527,7 +2527,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-hardened-exoskeleton-front.jpg?v=6f25b6640fd5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-hardened-exoskeleton-front.jpg?v=247cd9d6d655",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-hardened-exoskeleton-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2536,7 +2536,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-sting-front.jpg?v=fbca9add3473",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-sting-front.jpg?v=d3dcec20f0ae",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/vespid-stingwings/cards/strategy_ploys/vespid-stingwings-sting-back.jpg?v=1783538542",
           "NumWidth": 1,
           "NumHeight": 1,

@@ -163,7 +163,7 @@ def build(output, base, selected=None):
             with fitz.open(src) as doc:
                 if len(doc) != 1 or not re.search('[\u4e00-\u9fff]', doc[0].get_text()):
                     raise ValueError(f'Expected a single Chinese card face: {src}')
-                doc[0].get_pixmap(matrix=fitz.Matrix(3, 3), alpha=False).save(target, jpg_quality=95)
+                doc[0].get_pixmap(matrix=fitz.Matrix(6, 6), alpha=False).save(target, jpg_quality=98)
             hashes[face['asset']] = digest(target)[:12]
 
         def replace_url(match):
@@ -227,7 +227,7 @@ def build(output, base, selected=None):
                     if target.suffix in ('.json', '.lua'):
                         pending.append(target)
             path.write_text(text, encoding='utf-8')
-        index[team] = {'name':spec['name'], 'box':{'url':box_url}}
+        index[team] = {'name':spec['name'], 'sort_key':spec.get('sort_key', team), 'box':{'url':box_url}}
         reports.append({'team':team, 'name':spec['name'], 'cards':len(fronts), 'content_faces':len(hashes),
                         'removed_duplicate_cards':removed_count, 'source_notes':spec.get('card_notes', []),
                         'tts_client_verified':team=='angels-of-death'})

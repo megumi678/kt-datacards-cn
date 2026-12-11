@@ -1126,7 +1126,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/operatives_selection/raveners-operative-selection-front.jpg?v=fd9757c5edb4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/operatives_selection/raveners-operative-selection-front.jpg?v=f7a306d68d37",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/operatives_selection/raveners-operative-selection-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1192,8 +1192,8 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/faction_rules/raveners-burrow-front.jpg?v=2991f0850391",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/faction_rules/raveners-burrow-back.jpg?v=4343f7ab497d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/faction_rules/raveners-burrow-front.jpg?v=892c55df4731",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/faction_rules/raveners-burrow-back.jpg?v=02209f2a71f9",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1201,7 +1201,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/faction_rules/raveners-predatory-instincts-front.jpg?v=c42c0a85639d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/faction_rules/raveners-predatory-instincts-front.jpg?v=70a7c8a62fb8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/faction_rules/raveners-predatory-instincts-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1210,8 +1210,8 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/faction_rules/raveners-tunnel-front.jpg?v=29651efd06f1",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/faction_rules/raveners-tunnel-back.jpg?v=a2752644a838",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/faction_rules/raveners-tunnel-front.jpg?v=dcc18d1c79b7",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/faction_rules/raveners-tunnel-back.jpg?v=a278ad4752b5",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1415,7 +1415,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/token_guide/raveners-token-guide-front.jpg?v=0ed3d05382e9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/token_guide/raveners-token-guide-front.jpg?v=caf5b32f0449",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/token_guide/raveners-token-guide-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1484,8 +1484,8 @@
       ],
       "CustomDeck": {
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-felltalon-front.jpg?v=97e82b3b20d0",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-felltalon-back.jpg?v=9e8ac2bfaad6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-felltalon-front.jpg?v=c2078507158f",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-felltalon-back.jpg?v=870dc40990ef",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1493,7 +1493,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-prime-front.jpg?v=058054832f61",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-prime-front.jpg?v=0f649d6aedd3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-prime-back.jpg?v=1784729914",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1502,7 +1502,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-tremorscythe-front.jpg?v=8180e06c0cd8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-tremorscythe-front.jpg?v=861d0ad13534",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-tremorscythe-back.jpg?v=1784729914",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1511,7 +1511,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-venomspitter-front.jpg?v=3303fe534b41",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-venomspitter-front.jpg?v=6e9e7e7f27ff",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-venomspitter-back.jpg?v=1784729914",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1520,7 +1520,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-warrior-front.jpg?v=4ad856636dbc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-warrior-front.jpg?v=82a5177fde5c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-warrior-back.jpg?v=1784729914",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1529,7 +1529,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-wrecker-front.jpg?v=727dccb31c68",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-wrecker-front.jpg?v=097e0beabe51",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/datacards/ravener-wrecker-back.jpg?v=1784729914",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1880,7 +1880,7 @@
       ],
       "CustomDeck": {
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-acid-blood-front.jpg?v=eac3aa4dee42",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-acid-blood-front.jpg?v=789df1e93f9f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-acid-blood-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1889,7 +1889,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-chromatospore-camouflage-front.jpg?v=0e0a0da7cf2e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-chromatospore-camouflage-front.jpg?v=99dabc083781",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-chromatospore-camouflage-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1898,7 +1898,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-heightened-senses-front.jpg?v=db1e3d9d4d14",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-heightened-senses-front.jpg?v=e67d5fbd5cbd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-heightened-senses-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1907,7 +1907,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-metamorphic-flesh-front.jpg?v=56b6dc5fab59",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-metamorphic-flesh-front.jpg?v=c2bc6ba65ca2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/equipment/raveners-metamorphic-flesh-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2164,7 +2164,7 @@
       ],
       "CustomDeck": {
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-burrowing-strike-front.jpg?v=a63636f56336",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-burrowing-strike-front.jpg?v=3625e11e624a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-burrowing-strike-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2173,7 +2173,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-death-frenzy-front.jpg?v=5b7f6919e2ad",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-death-frenzy-front.jpg?v=fbf71671368f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-death-frenzy-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2182,7 +2182,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-slithering-evasion-front.jpg?v=1bef49d049ed",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-slithering-evasion-front.jpg?v=5bc18cb543e1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-slithering-evasion-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2191,7 +2191,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-subterranean-horror-front.jpg?v=403601993976",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-subterranean-horror-front.jpg?v=f76c82b4abf4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/firefight_ploys/raveners-subterranean-horror-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2448,7 +2448,7 @@
       ],
       "CustomDeck": {
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-death-from-below-front.jpg?v=2e0f1dd27339",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-death-from-below-front.jpg?v=71fbd441214b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-death-from-below-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2457,7 +2457,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-tunnel-lurkers-front.jpg?v=bddf35e438cd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-tunnel-lurkers-front.jpg?v=caacb64bfe5f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-tunnel-lurkers-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2466,7 +2466,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-whipcord-emergence-front.jpg?v=40af6f685c78",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-whipcord-emergence-front.jpg?v=ee8dffa2115e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-whipcord-emergence-back.jpg?v=1784729914",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2475,7 +2475,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-writhe-out-of-sight-front.jpg?v=68373f955d71",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-writhe-out-of-sight-front.jpg?v=54120a894ee8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/raveners/cards/strategy_ploys/raveners-writhe-out-of-sight-back.jpg?v=1783538396",
           "NumWidth": 1,
           "NumHeight": 1,

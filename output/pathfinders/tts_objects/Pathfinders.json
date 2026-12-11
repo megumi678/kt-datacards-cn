@@ -2028,8 +2028,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/operatives_selection/pathfinders-operative-selection-front.jpg?v=32297b320a27",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/operatives_selection/pathfinders-operative-selection-back.jpg?v=a98dc6a38d48",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/operatives_selection/pathfinders-operative-selection-front.jpg?v=ddcd35777cba",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/operatives_selection/pathfinders-operative-selection-back.jpg?v=cf276a7c279a",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2093,8 +2093,8 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/faction_rules/pathfinders-markerlights-front.jpg?v=c80e7e978dde",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/faction_rules/pathfinders-markerlights-back.jpg?v=be4b871c3906",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/faction_rules/pathfinders-markerlights-front.jpg?v=2959b067ed78",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/faction_rules/pathfinders-markerlights-back.jpg?v=ad2f25c0ea74",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2102,8 +2102,8 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/faction_rules/pathfinders-markerlights-2-front.jpg?v=c80e7e978dde",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/faction_rules/pathfinders-markerlights-2-back.jpg?v=c3deeab40a52",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/faction_rules/pathfinders-markerlights-2-front.jpg?v=2959b067ed78",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/faction_rules/pathfinders-markerlights-2-back.jpg?v=f10d56cbe64e",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2260,7 +2260,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/token_guide/pathfinders-token-guide-front.jpg?v=88d8e23b3881",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/token_guide/pathfinders-token-guide-front.jpg?v=dbf3f4ed98ea",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/token_guide/pathfinders-token-guide-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2339,7 +2339,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/assault-grenadier-pathfinder-front.jpg?v=07780c0d0d0f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/assault-grenadier-pathfinder-front.jpg?v=4a4dd988264f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/assault-grenadier-pathfinder-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2348,7 +2348,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/blooded-pathfinder-front.jpg?v=edae6abe44fb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/blooded-pathfinder-front.jpg?v=0ce945916607",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/blooded-pathfinder-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2357,7 +2357,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/comms-specialist-pathfinder-front.jpg?v=259794227ff2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/comms-specialist-pathfinder-front.jpg?v=2bee9621b584",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/comms-specialist-pathfinder-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2366,8 +2366,8 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/drone-controller-pathfinder-front.jpg?v=354b000a3132",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/drone-controller-pathfinder-back.jpg?v=77eaf90dd14f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/drone-controller-pathfinder-front.jpg?v=a54b0c4aad30",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/drone-controller-pathfinder-back.jpg?v=82d26a2d593a",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2375,7 +2375,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/marksman-pathfinder-front.jpg?v=e124aab0501d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/marksman-pathfinder-front.jpg?v=df43501b0888",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/marksman-pathfinder-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2384,7 +2384,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mb3-recon-drone-front.jpg?v=90b4da7195af",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mb3-recon-drone-front.jpg?v=e47d536eb29b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mb3-recon-drone-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2393,8 +2393,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/medical-technician-pathfinder-front.jpg?v=322613b34ce0",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/medical-technician-pathfinder-back.jpg?v=d3c1639dff1c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/medical-technician-pathfinder-front.jpg?v=0d75dbfc511f",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/medical-technician-pathfinder-back.jpg?v=a21795f799af",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2402,7 +2402,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv1-gun-drone-front.jpg?v=a758763f285a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv1-gun-drone-front.jpg?v=7c93b72dc52f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv1-gun-drone-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2411,7 +2411,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv31-pulse-accelerator-drone-front.jpg?v=24d743bf797c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv31-pulse-accelerator-drone-front.jpg?v=883b9416fa4b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv31-pulse-accelerator-drone-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2420,7 +2420,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv33-grav-inhibitor-drone-front.jpg?v=16ec1af5476c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv33-grav-inhibitor-drone-front.jpg?v=2da0661108b1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv33-grav-inhibitor-drone-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2429,7 +2429,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv4-shield-drone-front.jpg?v=609349e11c44",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv4-shield-drone-front.jpg?v=cc72d103b2be",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv4-shield-drone-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2438,7 +2438,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv7-marker-drone-front.jpg?v=d644b9dcb20a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv7-marker-drone-front.jpg?v=22142606f756",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/mv7-marker-drone-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2447,7 +2447,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/shasla-pathfinder-front.jpg?v=ea842260e738",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/shasla-pathfinder-front.jpg?v=d267a82debac",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/shasla-pathfinder-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2456,7 +2456,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/shasui-pathfinder-front.jpg?v=e734e95e406e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/shasui-pathfinder-front.jpg?v=ba08805b238a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/shasui-pathfinder-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2465,7 +2465,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/transpectral-interference-pathfinder-front.jpg?v=eff2df7a31f6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/transpectral-interference-pathfinder-front.jpg?v=e4d4ad5b1b13",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/transpectral-interference-pathfinder-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2474,7 +2474,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/weapons-expert-pathfinder-front.jpg?v=8d0c20a54c23",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/weapons-expert-pathfinder-front.jpg?v=860d52c4be40",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/datacards/weapons-expert-pathfinder-back.jpg?v=1783538390",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3295,7 +3295,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-high-intensity-markerlight-front.jpg?v=236639cb3849",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-high-intensity-markerlight-front.jpg?v=e9ac79965b04",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-high-intensity-markerlight-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3304,7 +3304,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-orbital-survey-uplink-front.jpg?v=70d03c8653cd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-orbital-survey-uplink-front.jpg?v=492d6bb25798",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-orbital-survey-uplink-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3313,7 +3313,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-photon-grenade-front.jpg?v=b799b3b67dfb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-photon-grenade-front.jpg?v=83d0fee4c568",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-photon-grenade-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3322,7 +3322,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-target-analysis-optic-front.jpg?v=b35f1632486e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-target-analysis-optic-front.jpg?v=3e0339dee5a3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/equipment/pathfinders-target-analysis-optic-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3579,7 +3579,7 @@
       ],
       "CustomDeck": {
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-a-worthy-cause-front.jpg?v=2a9ebca314bc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-a-worthy-cause-front.jpg?v=876cd4e322e3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-a-worthy-cause-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3588,7 +3588,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-point-blank-fusillade-front.jpg?v=bca2a7d40930",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-point-blank-fusillade-front.jpg?v=47678168b0f4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-point-blank-fusillade-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3597,7 +3597,7 @@
           "Type": 0
         },
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-saviour-protocols-front.jpg?v=bf01b82cedad",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-saviour-protocols-front.jpg?v=3110f0af2d9c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-saviour-protocols-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3606,7 +3606,7 @@
           "Type": 0
         },
         "1028": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-supporting-fire-front.jpg?v=a2ee0e31252f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-supporting-fire-front.jpg?v=69bdc7714c03",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/firefight_ploys/pathfinders-supporting-fire-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3863,7 +3863,7 @@
       ],
       "CustomDeck": {
         "1029": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-bonded-front.jpg?v=0bb2d25692db",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-bonded-front.jpg?v=8491c75e9c8d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-bonded-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3872,7 +3872,7 @@
           "Type": 0
         },
         "1030": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-recon-sweep-front.jpg?v=19c21b6edfba",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-recon-sweep-front.jpg?v=78fd527eef19",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-recon-sweep-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3881,7 +3881,7 @@
           "Type": 0
         },
         "1031": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-suppressing-fire-front.jpg?v=7581cc3a85ef",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-suppressing-fire-front.jpg?v=c6131f5ccedb",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-suppressing-fire-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3890,7 +3890,7 @@
           "Type": 0
         },
         "1032": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-take-cover-front.jpg?v=393d20c3005b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-take-cover-front.jpg?v=aa886cdbc60f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/pathfinders/cards/strategy_ploys/pathfinders-take-cover-back.jpg?v=1783538391",
           "NumWidth": 1,
           "NumHeight": 1,

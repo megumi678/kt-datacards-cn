@@ -440,7 +440,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "siwangtianshi"
     },
     "battleclade": {
       "name": "战斗支队",
@@ -810,7 +811,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "zhandouzhidui"
     },
     "blades-of-khaine": {
       "name": "凯恩之刃",
@@ -1367,7 +1369,8 @@
         "output/blades-of-khaine/cards/faction_rules/blades-of-khaine-aspect-techniques-card8-front.jpg",
         "output/blades-of-khaine/cards/faction_rules/blades-of-khaine-aspect-techniques-card9-front.jpg"
       ],
-      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports."
+      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports.",
+      "sort_key": "kaienzhiren"
     },
     "blooded": {
       "name": "浴血者",
@@ -1821,7 +1824,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "yuxuezhe"
     },
     "brood-brothers": {
       "name": "族群裔兵",
@@ -2345,7 +2349,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "zuqunyibing"
     },
     "canoptek-circle": {
       "name": "冥工之环",
@@ -2729,7 +2734,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "minggongzhihuan"
     },
     "celestian-insidiants": {
       "name": "洁天使隐伏者",
@@ -3183,7 +3189,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "jietianshiyinfuzhe"
     },
     "chaos-cult": {
       "name": "混沌教派",
@@ -3613,7 +3620,8 @@
       "remove_fronts": [
         "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card8-front.jpg"
       ],
-      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports."
+      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports.",
+      "sort_key": "hundunjiaopai"
     },
     "corsair-voidscarred": {
       "name": "虚空创痕海盗",
@@ -4039,7 +4047,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "xukongchuanghenhaidao"
     },
     "death-korps": {
       "name": "死亡军团",
@@ -4507,7 +4516,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "siwangjuntuan"
     },
     "deathwatch": {
       "name": "死亡守望",
@@ -4891,7 +4901,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "siwangshouwang"
     },
     "elucidian-starstriders": {
       "name": "艾露西亚星行者",
@@ -5303,7 +5314,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "ailuxiyaxingxingzhe"
     },
     "exaction-squad": {
       "name": "强征小队",
@@ -5779,7 +5791,8 @@
           "asset": "output/exaction-squad/cards/operatives_selection/exaction-squad-operative-selection-front.jpg",
           "note": "中文选人卡取自官方中文 PDF 第 15 页附录，重新裁剪为两面。"
         }
-      ]
+      ],
+      "sort_key": "qiangzhengxiaodui"
     },
     "exodite-dragon-masters": {
       "name": "流亡驭龙师",
@@ -6373,7 +6386,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "liuwangyulongshi"
     },
     "farstalker-kinband": {
       "name": "远猎者族团",
@@ -6785,7 +6799,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "yuanliezhezutuan"
     },
     "fellgor-ravagers": {
       "name": "恶角兽掠夺者",
@@ -7183,7 +7198,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "ejiaoshoulveduozhe"
     },
     "gellerpox-infected": {
       "name": "盖勒痘魔",
@@ -7637,7 +7653,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "gailedoumo"
     },
     "goremongers": {
       "name": "洒血狂",
@@ -8105,7 +8122,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "saxuekuang"
     },
     "hand-of-the-archon": {
       "name": "执政官之手",
@@ -8553,7 +8571,8 @@
           "asset": "output/hand-of-the-archon/cards/datacards/kabalite-archsybarite-front.jpg",
           "note": "中文补译（非官方）：当前官方中文 PDF 缺少大享乐者数据卡，本卡基于原模板英文卡补译，数值沿用原模板，请核对版本。"
         }
-      ]
+      ],
+      "sort_key": "zhizhengguanzhishou"
     },
     "hearthkyn-salvagers": {
       "name": "炉心打捞者",
@@ -9035,7 +9054,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "luxindalaozhe"
     },
     "hernkyn-yaegirs": {
       "name": "远行者猎手",
@@ -9391,7 +9411,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "yuanxingzhelieshou"
     },
     "hierotek-circle": {
       "name": "神圣技师之环",
@@ -9901,7 +9922,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "shenshengjishizhihuan"
     },
     "hunter-clade": {
       "name": "猎手支队",
@@ -10411,7 +10433,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "lieshouzhidui"
     },
     "imperial-navy-breachers": {
       "name": "帝国海军跳帮队",
@@ -10879,7 +10902,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "diguohaijuntiaobangdui"
     },
     "inquisitorial-agents": {
       "name": "审判庭特勤",
@@ -11543,7 +11567,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "shenpantingteqin"
     },
     "kasrkin": {
       "name": "卡舍津",
@@ -12001,7 +12026,8 @@
       "remove_fronts": [
         "output/kasrkin/cards/faction_rules/kasrkin-skill-at-arms-card6-front.jpg"
       ],
-      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports."
+      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports.",
+      "sort_key": "kashejin"
     },
     "kommandos": {
       "name": "特种兵",
@@ -12385,7 +12411,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "tezhongbing"
     },
     "legionaries": {
       "name": "军团",
@@ -12857,7 +12884,8 @@
       "remove_fronts": [
         "output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card7-front.jpg"
       ],
-      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports."
+      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports.",
+      "sort_key": "juntuan"
     },
     "mandrakes": {
       "name": "曼德拉",
@@ -13241,7 +13269,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "mandela"
     },
     "murderwings": {
       "name": "屠戮之翼",
@@ -13737,7 +13766,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "tuluzhiyi"
     },
     "nemesis-claw": {
       "name": "复仇之爪",
@@ -14121,7 +14151,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "fuchouzhizhua"
     },
     "novitiates": {
       "name": "见习修女",
@@ -14547,7 +14578,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "jianxixiunv"
     },
     "pathfinders": {
       "name": "探路者",
@@ -15075,7 +15107,8 @@
       "remove_fronts": [
         "output/pathfinders/cards/equipment/pathfinders-target-analysis-optic-2-front.jpg"
       ],
-      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports."
+      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports.",
+      "sort_key": "tanluzhe"
     },
     "phobos-strike-team": {
       "name": "恐惧突袭小队",
@@ -15543,7 +15576,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "kongjutuxixiaodui"
     },
     "plague-marines": {
       "name": "瘟疫战士",
@@ -15885,7 +15919,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "wenyizhanshi"
     },
     "ratlings": {
       "name": "莱特林",
@@ -16325,7 +16360,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "laitelin"
     },
     "raveners": {
       "name": "蛇虫",
@@ -16695,7 +16731,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "shechong"
     },
     "sanctifiers": {
       "name": "净化者",
@@ -17177,7 +17214,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "jinghuazhe"
     },
     "scout-squad": {
       "name": "侦查小队",
@@ -17540,7 +17578,8 @@
         "output/scout-squad/cards/faction_rules/scout-squad-forward-scouting-options-are-presented-card3-front.jpg",
         "output/scout-squad/cards/faction_rules/scout-squad-forward-scouting-options-are-presented-card4-front.jpg"
       ],
-      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports."
+      "remove_reason": "Superseded duplicate cards already represented by the current manifest; old combined-category exports.",
+      "sort_key": "zhenchaxiaodui"
     },
     "spectre-squad": {
       "name": "魅影小队",
@@ -18036,7 +18075,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "meiyingxiaodui"
     },
     "tempestus-aquilons": {
       "name": "风暴飞鹰",
@@ -18420,7 +18460,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "fengbaofeiying"
     },
     "vespid-stingwings": {
       "name": "胡蜂尖翼",
@@ -18804,7 +18845,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "hufengjianyi"
     },
     "void-dancer-troupe": {
       "name": "虚空舞者剧团",
@@ -19132,7 +19174,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "xukongwuzhejutuan"
     },
     "warpcoven": {
       "name": "次元密会",
@@ -19586,7 +19629,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "ciyuanmihui"
     },
     "wolf-scouts": {
       "name": "狼侦察",
@@ -19970,7 +20014,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "langzhencha"
     },
     "wrecka-krew": {
       "name": "破坏专队",
@@ -20298,7 +20343,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "pohuaizhuandui"
     },
     "wyrmblade": {
       "name": "虫刃",
@@ -20752,7 +20798,8 @@
             338.64
           ]
         }
-      ]
+      ],
+      "sort_key": "chongren"
     },
     "xv26-stealth-battlesuits": {
       "name": "XV26 隐形战斗服",
@@ -21178,7 +21225,8 @@
             338.4
           ]
         }
-      ]
+      ],
+      "sort_key": "xv26yinxingzhandoufu"
     },
     "legion-of-the-damned": {
       "name": "咒缚军团",
@@ -21506,7 +21554,8 @@
             338.6400146484375
           ]
         }
-      ]
+      ],
+      "sort_key": "zhoufujuntuan"
     },
     "nobz-mob": {
       "name": "强蛮人暴群",
@@ -21960,7 +22009,8 @@
             338.6400146484375
           ]
         }
-      ]
+      ],
+      "sort_key": "qiangmanrenbaoqun"
     }
   },
   "known_source_notes": [

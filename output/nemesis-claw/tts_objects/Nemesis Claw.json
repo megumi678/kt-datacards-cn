@@ -1428,8 +1428,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/operatives_selection/nemesis-claw-operative-selection-front.jpg?v=525b3e71fe93",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/operatives_selection/nemesis-claw-operative-selection-back.jpg?v=bd1596fa63aa",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/operatives_selection/nemesis-claw-operative-selection-front.jpg?v=c136665833d3",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/operatives_selection/nemesis-claw-operative-selection-back.jpg?v=ee6d69ecadd1",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1493,7 +1493,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/faction_rules/nemesis-claw-astartes-front.jpg?v=4a397c439cc6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/faction_rules/nemesis-claw-astartes-front.jpg?v=c7a584c2e16d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/faction_rules/nemesis-claw-astartes-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1502,7 +1502,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/faction_rules/nemesis-claw-in-midnight-clad-front.jpg?v=4a84037369c9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/faction_rules/nemesis-claw-in-midnight-clad-front.jpg?v=12c5e734fa14",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/faction_rules/nemesis-claw-in-midnight-clad-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1660,7 +1660,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/token_guide/nemesis-claw-token-guide-front.jpg?v=67c8904e23a8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/token_guide/nemesis-claw-token-guide-front.jpg?v=e380a1018e87",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/token_guide/nemesis-claw-token-guide-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1731,8 +1731,8 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-fearmonger-front.jpg?v=46bf2bb7fb54",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-fearmonger-back.jpg?v=d86bfc093c1b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-fearmonger-front.jpg?v=a5a614e1ba10",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-fearmonger-back.jpg?v=b5f9d3c0ea44",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1740,7 +1740,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-gunner-front.jpg?v=7a9d21de2b25",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-gunner-front.jpg?v=a19f9e50296b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-gunner-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1749,7 +1749,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-heavy-gunner-front.jpg?v=c484bd966354",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-heavy-gunner-front.jpg?v=5368119d1e8b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-heavy-gunner-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1758,7 +1758,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-screecher-front.jpg?v=90e0296bda69",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-screecher-front.jpg?v=8ac0834d1fb0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-screecher-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1767,7 +1767,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-skinthief-front.jpg?v=283f67193fcf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-skinthief-front.jpg?v=efa585f87182",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-skinthief-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1776,7 +1776,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-ventrilokar-front.jpg?v=e4000ca7a70d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-ventrilokar-front.jpg?v=a404c38de446",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-ventrilokar-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1785,8 +1785,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-visionary-front.jpg?v=8ae166e96e6e",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-visionary-back.jpg?v=cf5282f2c69c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-visionary-front.jpg?v=1c6b4babeb98",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-visionary-back.jpg?v=5e2ccaac54ef",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1794,7 +1794,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-warrior-front.jpg?v=91a7155d63fe",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-warrior-front.jpg?v=5fd996e7be55",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/datacards/night-lord-warrior-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2239,7 +2239,7 @@
       ],
       "CustomDeck": {
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-chain-snare-front.jpg?v=99a0ecc1784c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-chain-snare-front.jpg?v=00f43923b32f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-chain-snare-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2248,7 +2248,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-comms-jammers-front.jpg?v=5e071135fa62",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-comms-jammers-front.jpg?v=f296634e3397",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-comms-jammers-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2257,7 +2257,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-flayed-skin-front.jpg?v=42a2bafa4775",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-flayed-skin-front.jpg?v=fb1c5f53bf1b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-flayed-skin-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2266,7 +2266,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-grisly-trophy-front.jpg?v=ec3f396d01c1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-grisly-trophy-front.jpg?v=63504d5b0e2d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/equipment/nemesis-claw-grisly-trophy-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2523,7 +2523,7 @@
       ],
       "CustomDeck": {
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-death-to-the-false-emperor-front.jpg?v=0267fede1186",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-death-to-the-false-emperor-front.jpg?v=138ed37c0f13",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-death-to-the-false-emperor-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2532,7 +2532,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-dirty-fighter-front.jpg?v=46279bbc3431",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-dirty-fighter-front.jpg?v=15179599411c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-dirty-fighter-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2541,7 +2541,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-proclivity-for-murder-front.jpg?v=d988059466f7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-proclivity-for-murder-front.jpg?v=686d5897ff12",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-proclivity-for-murder-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2550,7 +2550,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-vox-scream-front.jpg?v=31b1c9ef65a1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-vox-scream-front.jpg?v=d238df4861d7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/firefight_ploys/nemesis-claw-vox-scream-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2807,7 +2807,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-preysight-front.jpg?v=a6808c088a0c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-preysight-front.jpg?v=fb0b3a8b539e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-preysight-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2816,7 +2816,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-return-to-darkness-front.jpg?v=dc54f7b4645c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-return-to-darkness-front.jpg?v=27c5f5e2de9a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-return-to-darkness-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2825,7 +2825,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-the-black-hunt-front.jpg?v=1772df693c1e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-the-black-hunt-front.jpg?v=3b30f309aeab",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-the-black-hunt-back.jpg?v=1784729912",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2834,7 +2834,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-we-have-come-for-you-front.jpg?v=52d249ad573c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-we-have-come-for-you-front.jpg?v=040f86393990",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nemesis-claw/cards/strategy_ploys/nemesis-claw-we-have-come-for-you-back.jpg?v=1783538177",
           "NumWidth": 1,
           "NumHeight": 1,

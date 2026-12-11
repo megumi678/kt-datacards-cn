@@ -1880,7 +1880,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/operatives_selection/goremongers-operative-selection-front.jpg?v=4af2ffbe0d7a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/operatives_selection/goremongers-operative-selection-front.jpg?v=596a1822c2cf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/operatives_selection/goremongers-operative-selection-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1952,8 +1952,8 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-gore-tanks-front.jpg?v=18f66271d661",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-gore-tanks-back.jpg?v=9765b86913cd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-gore-tanks-front.jpg?v=75a8b8c69f8a",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-gore-tanks-back.jpg?v=becd77510386",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1961,7 +1961,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-runes-of-khorne-front.jpg?v=557207bc4910",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-runes-of-khorne-front.jpg?v=fd00962f9a1b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-runes-of-khorne-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1970,7 +1970,7 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card1-front.jpg?v=8e638f487378",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card1-front.jpg?v=73d29c8d5362",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card1-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1979,7 +1979,7 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card2-front.jpg?v=b709be6886c2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card2-front.jpg?v=735011ca5330",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card2-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1988,7 +1988,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card3-front.jpg?v=5e1287755fc8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card3-front.jpg?v=22766508d67b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card3-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1997,7 +1997,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card4-front.jpg?v=317ec1257fcb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card4-front.jpg?v=9f6d215b4e99",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card4-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2006,7 +2006,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card5-front.jpg?v=15da589f42d1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card5-front.jpg?v=f9227c206fad",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card5-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2015,7 +2015,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card6-front.jpg?v=0dd6f33895e5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card6-front.jpg?v=410ea0ef2baf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card6-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2024,7 +2024,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card7-front.jpg?v=667090691340",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card7-front.jpg?v=d1bd21356f6d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/faction_rules/goremongers-sanguavitae-card7-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2511,7 +2511,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/token_guide/goremongers-token-guide-front.jpg?v=1b79b3520770",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/token_guide/goremongers-token-guide-front.jpg?v=6e030edeeee1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/token_guide/goremongers-token-guide-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2581,7 +2581,7 @@
       ],
       "CustomDeck": {
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-aspirant-front.jpg?v=700030aa2789",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-aspirant-front.jpg?v=da247a716403",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-aspirant-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2590,7 +2590,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-blood-herald-front.jpg?v=7f8fa46ba399",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-blood-herald-front.jpg?v=7414273f419e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-blood-herald-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2599,7 +2599,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-bloodtaker-front.jpg?v=ad679b4d93f1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-bloodtaker-front.jpg?v=8573aa8a4c8e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-bloodtaker-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2608,8 +2608,8 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-impaler-front.jpg?v=796cad1ca1b7",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-impaler-back.jpg?v=e1654dce0410",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-impaler-front.jpg?v=b3a00e17ce3d",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-impaler-back.jpg?v=a33a4139a501",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2617,8 +2617,8 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-inciter-front.jpg?v=cf3367c40c08",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-inciter-back.jpg?v=1e759bcfd825",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-inciter-front.jpg?v=e5e7d1dc97e4",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-inciter-back.jpg?v=45a08355c6a2",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2626,7 +2626,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-skullclaimer-front.jpg?v=61d2a58198f6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-skullclaimer-front.jpg?v=8a304a2526d5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-skullclaimer-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2635,7 +2635,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-stalker-front.jpg?v=9166660ea26c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-stalker-front.jpg?v=f38ebcaf55ef",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/datacards/goremonger-stalker-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3033,7 +3033,7 @@
       ],
       "CustomDeck": {
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-bloody-cadaver-front.jpg?v=a413fa4a831d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-bloody-cadaver-front.jpg?v=a3494a211c71",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-bloody-cadaver-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3042,7 +3042,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-chaos-sigil-front.jpg?v=f6f213154c26",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-chaos-sigil-front.jpg?v=8b888aaec144",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-chaos-sigil-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3051,7 +3051,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-gory-totem-front.jpg?v=884e35f56a7c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-gory-totem-front.jpg?v=7f459de27cdf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-gory-totem-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3060,7 +3060,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-wrist-chains-front.jpg?v=50623d0ab3df",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-wrist-chains-front.jpg?v=4fa9aa4e79db",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/equipment/goremongers-wrist-chains-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3317,7 +3317,7 @@
       ],
       "CustomDeck": {
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-destructive-demise-front.jpg?v=ab5849574a08",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-destructive-demise-front.jpg?v=881af852130c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-destructive-demise-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3326,7 +3326,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-gorethirst-front.jpg?v=7cb1977d9362",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-gorethirst-front.jpg?v=9bf5a7506c3b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-gorethirst-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3335,7 +3335,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-lacerate-flesh-front.jpg?v=dd910b61bbad",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-lacerate-flesh-front.jpg?v=e38c2042ca3c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-lacerate-flesh-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3344,7 +3344,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-unbridled-aggression-front.jpg?v=c55945a25128",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-unbridled-aggression-front.jpg?v=d8b3e0d16476",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/firefight_ploys/goremongers-unbridled-aggression-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3601,7 +3601,7 @@
       ],
       "CustomDeck": {
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-augmented-endurance-front.jpg?v=5adda79181c4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-augmented-endurance-front.jpg?v=dd290c95e865",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-augmented-endurance-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3610,7 +3610,7 @@
           "Type": 0
         },
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-enhanced-violence-front.jpg?v=d91cc5aeb631",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-enhanced-violence-front.jpg?v=94a91f6d6e27",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-enhanced-violence-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3619,7 +3619,7 @@
           "Type": 0
         },
         "1028": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-gory-tenacity-front.jpg?v=9ca905709b15",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-gory-tenacity-front.jpg?v=4dd70b69e245",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-gory-tenacity-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3628,7 +3628,7 @@
           "Type": 0
         },
         "1029": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-hunt-for-blood-front.jpg?v=dd53fa423a25",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-hunt-for-blood-front.jpg?v=140071fa57c2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/goremongers/cards/strategy_ploys/goremongers-hunt-for-blood-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,

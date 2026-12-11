@@ -1278,7 +1278,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/operatives_selection/canoptek-circle-operative-selection-front.jpg?v=328556feee49",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/operatives_selection/canoptek-circle-operative-selection-front.jpg?v=87659cf5789a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/operatives_selection/canoptek-circle-operative-selection-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1340,8 +1340,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/faction_rules/canoptek-circle-obelisk-node-matrix-front.jpg?v=f18c926abacc",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/faction_rules/canoptek-circle-obelisk-node-matrix-back.jpg?v=73c974b3371a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/faction_rules/canoptek-circle-obelisk-node-matrix-front.jpg?v=73aa06bb46ca",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/faction_rules/canoptek-circle-obelisk-node-matrix-back.jpg?v=46974331eb67",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1402,7 +1402,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/token_guide/canoptek-circle-token-guide-front.jpg?v=5129fcee4189",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/token_guide/canoptek-circle-token-guide-front.jpg?v=ac50fa6a90d0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/token_guide/canoptek-circle-token-guide-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1472,8 +1472,8 @@
       ],
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-accelerator-front.jpg?v=4d714388409a",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-accelerator-back.jpg?v=afac2e49cb79",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-accelerator-front.jpg?v=56c524c74d0f",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-accelerator-back.jpg?v=13379e20a82c",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1481,8 +1481,8 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-reanimator-front.jpg?v=f27ab0be2d71",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-reanimator-back.jpg?v=9aac3bd91eed",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-reanimator-front.jpg?v=c8d44e054e36",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-reanimator-back.jpg?v=4d40be66d483",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1490,8 +1490,8 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-warrior-front.jpg?v=73760a9ead0f",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-warrior-back.jpg?v=e6aa3ffec489",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-warrior-front.jpg?v=a4fb2c697e0c",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-macrocyte-warrior-back.jpg?v=e4be6ee1008f",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1499,8 +1499,8 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-tomb-crawler-front.jpg?v=a65bd398be4a",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-tomb-crawler-back.jpg?v=ca51899ac640",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-tomb-crawler-front.jpg?v=3e583f4e1282",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/canoptek-tomb-crawler-back.jpg?v=af8721d1ce5c",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1508,7 +1508,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/geomancer-card1-front.jpg?v=22ae0f5f3bc1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/geomancer-card1-front.jpg?v=0cf17f3311d1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/geomancer-card1-back.jpg?v=1784729906",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1517,7 +1517,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/geomancer-card2-front.jpg?v=9443b3a36659",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/geomancer-card2-front.jpg?v=b89371ca5e98",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/geomancer-card2-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1526,7 +1526,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/geomancer-card3-front.jpg?v=c8746c83f04c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/geomancer-card3-front.jpg?v=cdc0bd844fce",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/datacards/geomancer-card3-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1924,7 +1924,7 @@
       ],
       "CustomDeck": {
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-awakened-obelisk-nodes-front.jpg?v=f735e65e9ed4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-awakened-obelisk-nodes-front.jpg?v=2b06ab9e871a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-awakened-obelisk-nodes-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1933,7 +1933,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-matrix-manipulator-front.jpg?v=c64cbdc10dc5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-matrix-manipulator-front.jpg?v=68a58848a45d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-matrix-manipulator-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1942,7 +1942,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-nanoscarab-caskets-front.jpg?v=a113133fa8f2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-nanoscarab-caskets-front.jpg?v=171e62e06bf4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-nanoscarab-caskets-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1951,7 +1951,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-phase-shifter-front.jpg?v=d82151eebfea",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-phase-shifter-front.jpg?v=9675293abf1b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/equipment/canoptek-circle-phase-shifter-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2208,7 +2208,7 @@
       ],
       "CustomDeck": {
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-animate-obelisk-nodes-front.jpg?v=655eb448cbfd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-animate-obelisk-nodes-front.jpg?v=b8318f74913c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-animate-obelisk-nodes-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2217,7 +2217,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-nodal-response-front.jpg?v=c425b2fee097",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-nodal-response-front.jpg?v=529bf5ca2338",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-nodal-response-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2226,7 +2226,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-sacrificial-thrall-front.jpg?v=06c0c6d6317c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-sacrificial-thrall-front.jpg?v=9b6fe709bccf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-sacrificial-thrall-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2235,7 +2235,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-shield-flare-front.jpg?v=9f1e4074c025",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-shield-flare-front.jpg?v=f993c8b97bf2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/firefight_ploys/canoptek-circle-shield-flare-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2492,7 +2492,7 @@
       ],
       "CustomDeck": {
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-cryptogravitic-repulsion-front.jpg?v=64fd6df85d9e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-cryptogravitic-repulsion-front.jpg?v=ca3b68545739",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-cryptogravitic-repulsion-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2501,7 +2501,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-hypershielding-front.jpg?v=6610f57ac9f9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-hypershielding-front.jpg?v=0079a9a88cbf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-hypershielding-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2510,7 +2510,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-souldrain-front.jpg?v=64b81b75d47f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-souldrain-front.jpg?v=40997ba339cc",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-souldrain-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2519,7 +2519,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-transdynamic-amplification-front.jpg?v=0725bf80bb48",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-transdynamic-amplification-front.jpg?v=59e46d964683",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/canoptek-circle/cards/strategy_ploys/canoptek-circle-transdynamic-amplification-back.jpg?v=1783537674",
           "NumWidth": 1,
           "NumHeight": 1,

@@ -463,5 +463,11 @@
     }
   ],
   "validated_asset_references": 4665,
-  "validation": "Static checks and simulated spawns; December additions require TTS smoke testing."
+  "validation": "Static checks and simulated spawns; December additions require TTS smoke testing.",
+  "card_image_render": {
+    "scale": 6,
+    "dpi": 432,
+    "jpeg_quality": 98
+  },
+  "menu_sort": "Chinese name full pinyin A-Z; Latin names sorted literally"
 }

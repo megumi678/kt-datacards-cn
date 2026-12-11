@@ -2178,8 +2178,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/operatives_selection/hearthkyn-salvagers-operative-selection-front.jpg?v=deb29827cde5",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/operatives_selection/hearthkyn-salvagers-operative-selection-back.jpg?v=93672d762f3f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/operatives_selection/hearthkyn-salvagers-operative-selection-front.jpg?v=45115540f809",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/operatives_selection/hearthkyn-salvagers-operative-selection-back.jpg?v=11cc8a7d15b9",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2240,7 +2240,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/faction_rules/hearthkyn-salvagers-grudge-front.jpg?v=5383725571a2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/faction_rules/hearthkyn-salvagers-grudge-front.jpg?v=53aa752453c1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/faction_rules/hearthkyn-salvagers-grudge-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2302,7 +2302,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/token_guide/hearthkyn-salvagers-token-guide-front.jpg?v=3dd041806b45",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/token_guide/hearthkyn-salvagers-token-guide-front.jpg?v=5bfded5da500",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/token_guide/hearthkyn-salvagers-token-guide-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2376,7 +2376,7 @@
       ],
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-dozr-front.jpg?v=f028d7a23f83",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-dozr-front.jpg?v=47b173336f71",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-dozr-back.jpg?v=1784729909",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2385,8 +2385,8 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-field-medic-front.jpg?v=0ba9453b12ab",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-field-medic-back.jpg?v=a8e7354e0261",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-field-medic-front.jpg?v=f052243ef552",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-field-medic-back.jpg?v=10506532f826",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2394,8 +2394,8 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-grenadier-front.jpg?v=17581e666894",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-grenadier-back.jpg?v=bbbe3498f45e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-grenadier-front.jpg?v=66532e2ea8f7",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-grenadier-back.jpg?v=b86a2d8f8fd7",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2403,8 +2403,8 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-gunner-front.jpg?v=5609f94d4e60",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-gunner-back.jpg?v=79b49c0aa968",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-gunner-front.jpg?v=bb246c287569",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-gunner-back.jpg?v=310d9810f503",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2412,7 +2412,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-jump-pack-warrior-front.jpg?v=c36a20161511",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-jump-pack-warrior-front.jpg?v=bef79f77635d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-jump-pack-warrior-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2421,8 +2421,8 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-kinlynk-front.jpg?v=541fd956f60a",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-kinlynk-back.jpg?v=528ce114f829",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-kinlynk-front.jpg?v=2b73f1d1c32b",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-kinlynk-back.jpg?v=f0079ea8d5e3",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2430,8 +2430,8 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-kognitaar-front.jpg?v=7b5647ecfeec",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-kognitaar-back.jpg?v=422ebaa80ff2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-kognitaar-front.jpg?v=7bb10607cd30",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-kognitaar-back.jpg?v=f9b7580261f7",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2439,8 +2439,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-lokatr-front.jpg?v=65d864e66b41",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-lokatr-back.jpg?v=c63e797d973d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-lokatr-front.jpg?v=69005201b410",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-lokatr-back.jpg?v=e50b57b35b53",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2448,7 +2448,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-lugger-front.jpg?v=f8cc619a4e46",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-lugger-front.jpg?v=d54e31fa29e0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-lugger-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2457,8 +2457,8 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-theyn-front.jpg?v=f8fc068fb505",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-theyn-back.jpg?v=9f1ce098b468",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-theyn-front.jpg?v=2779ff3798f1",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-theyn-back.jpg?v=fa61d6779f24",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2466,7 +2466,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-warrior-front.jpg?v=bd5268922bd1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-warrior-front.jpg?v=7888ad7ef7a7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/datacards/hearthkyn-warrior-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3052,7 +3052,7 @@
       ],
       "CustomDeck": {
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-climbing-rigs-front.jpg?v=65a13a0a9944",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-climbing-rigs-front.jpg?v=7c4eee5dfa15",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-climbing-rigs-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3061,7 +3061,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-excavation-tools-front.jpg?v=c539838c043e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-excavation-tools-front.jpg?v=ec58b3aea246",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-excavation-tools-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3070,7 +3070,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-plasma-knives-front.jpg?v=f7fec663a08a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-plasma-knives-front.jpg?v=af92fc309f2e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-plasma-knives-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3079,7 +3079,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-writ-of-claim-front.jpg?v=14157b56a9b1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-writ-of-claim-front.jpg?v=6252aefa021a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/equipment/hearthkyn-salvagers-writ-of-claim-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3336,7 +3336,7 @@
       ],
       "CustomDeck": {
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-engage-to-acquire-front.jpg?v=d78c3652bc45",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-engage-to-acquire-front.jpg?v=06a5f3d6c000",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-engage-to-acquire-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3345,7 +3345,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-sturdy-front.jpg?v=f4485ed196d1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-sturdy-front.jpg?v=4042f3137dde",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-sturdy-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3354,7 +3354,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-the-ancestors-are-watching-front.jpg?v=1cac7ac54d54",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-the-ancestors-are-watching-front.jpg?v=8242891e08b9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-the-ancestors-are-watching-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3363,7 +3363,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-worth-it-front.jpg?v=df152b3bde5c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-worth-it-front.jpg?v=ffe3d56375c1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/firefight_ploys/hearthkyn-salvagers-worth-it-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3620,7 +3620,7 @@
       ],
       "CustomDeck": {
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-need-keeps-front.jpg?v=3ddfb7556ab8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-need-keeps-front.jpg?v=c69b976a84d9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-need-keeps-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3629,7 +3629,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-proximate-firepower-front.jpg?v=abe013e62109",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-proximate-firepower-front.jpg?v=0dc971831900",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-proximate-firepower-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3638,7 +3638,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-toil-earns-front.jpg?v=713304f29bb6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-toil-earns-front.jpg?v=3aa59361e67c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-toil-earns-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3647,7 +3647,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-wrought-defence-front.jpg?v=6464ddbef100",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-wrought-defence-front.jpg?v=8f5f81b03489",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hearthkyn-salvagers/cards/strategy_ploys/hearthkyn-salvagers-wrought-defence-back.jpg?v=1783537931",
           "NumWidth": 1,
           "NumHeight": 1,

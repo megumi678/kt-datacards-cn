@@ -281,7 +281,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/operatives_selection/plague-marines-operative-selection-front.jpg?v=d951e308286d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/operatives_selection/plague-marines-operative-selection-front.jpg?v=c5c7c5114a28",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/operatives_selection/plague-marines-operative-selection-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -347,7 +347,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/faction_rules/plague-marines-astartes-front.jpg?v=c6e3ba03aa96",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/faction_rules/plague-marines-astartes-front.jpg?v=1865e96dad2a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/faction_rules/plague-marines-astartes-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -356,7 +356,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/faction_rules/plague-marines-disgustingly-resilient-front.jpg?v=c068b76f6597",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/faction_rules/plague-marines-disgustingly-resilient-front.jpg?v=cf479344ae54",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/faction_rules/plague-marines-disgustingly-resilient-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -365,7 +365,7 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/faction_rules/plague-marines-poison-front.jpg?v=06b9484732d8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/faction_rules/plague-marines-poison-front.jpg?v=719cac353940",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/faction_rules/plague-marines-poison-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -578,8 +578,8 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/malignant-plaguecaster-front.jpg?v=3a829e701e9f",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/malignant-plaguecaster-back.jpg?v=b995d8ca70ad",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/malignant-plaguecaster-front.jpg?v=26f775ed0852",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/malignant-plaguecaster-back.jpg?v=d2c76703c170",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -587,7 +587,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-bombardier-front.jpg?v=3f40a50de2b6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-bombardier-front.jpg?v=c96bc4959fc0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-bombardier-back.jpg?v=1784729913",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -596,7 +596,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-champion-front.jpg?v=149af591bf3f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-champion-front.jpg?v=da7319cb1461",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-champion-back.jpg?v=1784729913",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -605,7 +605,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-fighter-front.jpg?v=5b6ce3bebc74",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-fighter-front.jpg?v=dc4b15c782d6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-fighter-back.jpg?v=1783538360",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -614,7 +614,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-heavy-gunner-front.jpg?v=c8339cf3a8aa",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-heavy-gunner-front.jpg?v=20cf421a4111",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-heavy-gunner-back.jpg?v=1783538360",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -623,7 +623,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-icon-bearer-front.jpg?v=6d0181b62623",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-icon-bearer-front.jpg?v=d72a25cb4dd6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-icon-bearer-back.jpg?v=1783538360",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -632,7 +632,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-warrior-front.jpg?v=44c3a732bc55",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-warrior-front.jpg?v=b32d7e6932cb",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/datacards/plague-marine-warrior-back.jpg?v=1784729913",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1030,7 +1030,7 @@
       ],
       "CustomDeck": {
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-blight-grenades-front.jpg?v=ce32acf4683a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-blight-grenades-front.jpg?v=262d127841e4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-blight-grenades-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1039,7 +1039,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-plague-bells-front.jpg?v=4328c60a91ee",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-plague-bells-front.jpg?v=077e246fdf74",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-plague-bells-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1048,7 +1048,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-plague-rounds-front.jpg?v=6d5b8d1fbd1c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-plague-rounds-front.jpg?v=95a4a14fa088",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-plague-rounds-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1057,7 +1057,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-poison-vents-front.jpg?v=e25631ae92e1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-poison-vents-front.jpg?v=36fe6d62e538",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/equipment/plague-marines-poison-vents-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1314,7 +1314,7 @@
       ],
       "CustomDeck": {
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-curse-of-rot-front.jpg?v=f33430366a07",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-curse-of-rot-front.jpg?v=7dbd47396ecd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-curse-of-rot-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1323,7 +1323,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-poisonous-demise-front.jpg?v=0b2f91f19caa",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-poisonous-demise-front.jpg?v=417caefde1b6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-poisonous-demise-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1332,7 +1332,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-sickening-resilience-front.jpg?v=6de348eb1c70",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-sickening-resilience-front.jpg?v=2086dd0aab10",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-sickening-resilience-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1341,7 +1341,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-virulent-poison-front.jpg?v=cd2f544600d5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-virulent-poison-front.jpg?v=6e962a7d5d94",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/firefight_ploys/plague-marines-virulent-poison-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1598,7 +1598,7 @@
       ],
       "CustomDeck": {
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-cloud-of-flies-front.jpg?v=1d508b8d5b60",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-cloud-of-flies-front.jpg?v=fd094e8b843d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-cloud-of-flies-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1607,7 +1607,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-contagion-front.jpg?v=a93458c69c94",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-contagion-front.jpg?v=48203b887eaf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-contagion-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1616,7 +1616,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-lumbering-death-front.jpg?v=154b6b869480",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-lumbering-death-front.jpg?v=f26788f4ed04",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-lumbering-death-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1625,7 +1625,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-nurglings-front.jpg?v=9beae6659aa4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-nurglings-front.jpg?v=4377f4af11f8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/plague-marines/cards/strategy_ploys/plague-marines-nurglings-back.jpg?v=1783538361",
           "NumWidth": 1,
           "NumHeight": 1,

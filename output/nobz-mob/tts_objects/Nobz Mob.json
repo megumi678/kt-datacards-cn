@@ -1728,8 +1728,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/operatives_selection/nobz-mob-operative-selection-front.jpg?v=4e5e47bbc93d",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/operatives_selection/nobz-mob-operative-selection-back.jpg?v=1726ef8a86dd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/operatives_selection/nobz-mob-operative-selection-front.jpg?v=7aeb4e643ab8",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/operatives_selection/nobz-mob-operative-selection-back.jpg?v=5642b6c53d36",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1793,7 +1793,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/faction_rules/nobz-mob-ammo-runt-front.jpg?v=50febbe843a1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/faction_rules/nobz-mob-ammo-runt-front.jpg?v=74b9cc4ed85c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/faction_rules/nobz-mob-ammo-runt-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1802,8 +1802,8 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/faction_rules/nobz-mob-might-makes-right-front.jpg?v=3fafadc1fa34",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/faction_rules/nobz-mob-might-makes-right-back.jpg?v=7154b073bff2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/faction_rules/nobz-mob-might-makes-right-front.jpg?v=52e75d164396",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/faction_rules/nobz-mob-might-makes-right-back.jpg?v=25bf5f129afc",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1960,7 +1960,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/token_guide/nobz-mob-token-guide-front.jpg?v=b35846ff5da2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/token_guide/nobz-mob-token-guide-front.jpg?v=0c30cd16a5f6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/token_guide/nobz-mob-token-guide-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2033,7 +2033,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/bomb-grot-front.jpg?v=7db568a319e3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/bomb-grot-front.jpg?v=cee174761687",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/bomb-grot-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2042,7 +2042,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/boss-nob-front.jpg?v=6a35bad00dc2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/boss-nob-front.jpg?v=351326abd228",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/boss-nob-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2051,7 +2051,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/dakka-boss-front.jpg?v=752e1a3c6f1f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/dakka-boss-front.jpg?v=97eb239960d0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/dakka-boss-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2060,7 +2060,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/gun-grot-front.jpg?v=1f507e40cc18",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/gun-grot-front.jpg?v=4395e43a7bc4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/gun-grot-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2069,7 +2069,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/hacka-boss-front.jpg?v=566750cf3a1d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/hacka-boss-front.jpg?v=f4ed39ceff76",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/hacka-boss-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2078,8 +2078,8 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/killa-boss-front.jpg?v=2ff7f60818f9",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/killa-boss-back.jpg?v=e3ee171550c3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/killa-boss-front.jpg?v=df36554a1e3f",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/killa-boss-back.jpg?v=b6fa3d40fa96",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2087,8 +2087,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/klaw-boss-front.jpg?v=320d2f103426",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/klaw-boss-back.jpg?v=8e2cebd722c1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/klaw-boss-front.jpg?v=54ca19fa6d5f",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/klaw-boss-back.jpg?v=13334eeb6185",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2096,8 +2096,8 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/klobber-boss-front.jpg?v=15329c885be7",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/klobber-boss-back.jpg?v=009f8b45eeef",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/klobber-boss-front.jpg?v=0b19e009d847",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/klobber-boss-back.jpg?v=b5d5d0e9da2c",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2105,7 +2105,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/knife-grot-front.jpg?v=376fab1bacd8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/knife-grot-front.jpg?v=e9b9221cba56",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/knife-grot-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2114,8 +2114,8 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/skorcha-boss-front.jpg?v=ff1e1b44c706",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/skorcha-boss-back.jpg?v=8325c3c07215",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/skorcha-boss-front.jpg?v=a279f93e1c91",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/datacards/skorcha-boss-back.jpg?v=e80a1460f8df",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2653,7 +2653,7 @@
       ],
       "CustomDeck": {
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-bosspoles-front.jpg?v=558ba6461522",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-bosspoles-front.jpg?v=86b3f4ae3525",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-bosspoles-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2662,7 +2662,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-eavy-armour-front.jpg?v=69e394973233",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-eavy-armour-front.jpg?v=f809383ebaf6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-eavy-armour-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2671,7 +2671,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-mek-speshul-front.jpg?v=3ce4e342553a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-mek-speshul-front.jpg?v=af05f8332edd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-mek-speshul-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2680,7 +2680,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-skav-squig-front.jpg?v=5fe06df4c900",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-skav-squig-front.jpg?v=64f986498709",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/equipment/nobz-mob-skav-squig-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2937,7 +2937,7 @@
       ],
       "CustomDeck": {
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-duff-up-front.jpg?v=6f4ea099c027",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-duff-up-front.jpg?v=d7ab1231ef21",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-duff-up-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2946,7 +2946,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-ere-we-go-front.jpg?v=e5a8dc565fa0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-ere-we-go-front.jpg?v=d858439b0740",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-ere-we-go-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2955,7 +2955,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-lucky-grot-front.jpg?v=ded9f2d642de",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-lucky-grot-front.jpg?v=ffe7d4268fda",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-lucky-grot-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2964,7 +2964,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-up-for-a-scrap-front.jpg?v=ae2db0f42e36",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-up-for-a-scrap-front.jpg?v=f8ebfab708d1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/firefight_ploys/nobz-mob-up-for-a-scrap-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3221,7 +3221,7 @@
       ],
       "CustomDeck": {
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-dakka-dakka-dakka-front.jpg?v=988a9936a740",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-dakka-dakka-dakka-front.jpg?v=4d7137c1dea9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-dakka-dakka-dakka-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3230,7 +3230,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-get-stuck-in-front.jpg?v=14d362cb265b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-get-stuck-in-front.jpg?v=620b2fc587cc",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-get-stuck-in-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3239,7 +3239,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-orks-is-never-beaten-front.jpg?v=7a5d0db2dadf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-orks-is-never-beaten-front.jpg?v=eb27b899d7e6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-orks-is-never-beaten-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3248,7 +3248,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-waaagh-front.jpg?v=18b0984c05b6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-waaagh-front.jpg?v=517fd2a4c8a2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/nobz-mob/cards/strategy_ploys/nobz-mob-waaagh-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,

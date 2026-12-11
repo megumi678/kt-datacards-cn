@@ -1428,7 +1428,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/operatives_selection/xv26-stealth-battlesuits-operative-selection-front.jpg?v=13a2783a6a90",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/operatives_selection/xv26-stealth-battlesuits-operative-selection-front.jpg?v=12ea898dd376",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/operatives_selection/xv26-stealth-battlesuits-operative-selection-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1493,7 +1493,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/faction_rules/xv26-stealth-battlesuits-kauyon-front.jpg?v=8255717868ef",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/faction_rules/xv26-stealth-battlesuits-kauyon-front.jpg?v=9048f7eda98d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/faction_rules/xv26-stealth-battlesuits-kauyon-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1502,7 +1502,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/faction_rules/xv26-stealth-battlesuits-stealth-fields-front.jpg?v=0ae496107b4d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/faction_rules/xv26-stealth-battlesuits-stealth-fields-front.jpg?v=03ce7066fd0e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/faction_rules/xv26-stealth-battlesuits-stealth-fields-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1660,7 +1660,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/token_guide/xv26-stealth-battlesuits-token-guide-front.jpg?v=d0e1b4922603",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/token_guide/xv26-stealth-battlesuits-token-guide-front.jpg?v=7048e7206019",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/token_guide/xv26-stealth-battlesuits-token-guide-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1731,8 +1731,8 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/mv15-gun-drone-front.jpg?v=9f413e19eed6",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/mv15-gun-drone-back.jpg?v=7cf6a78346c2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/mv15-gun-drone-front.jpg?v=64acca2e8d63",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/mv15-gun-drone-back.jpg?v=17ab7dcbe923",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1740,8 +1740,8 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/mv75-marker-drone-front.jpg?v=b4cda7a841b4",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/mv75-marker-drone-back.jpg?v=d5da2108c113",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/mv75-marker-drone-front.jpg?v=ee2581fd32bb",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/mv75-marker-drone-back.jpg?v=468e53d5be3c",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1749,8 +1749,8 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-designator-front.jpg?v=a77b6330479a",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-designator-back.jpg?v=4820d810006d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-designator-front.jpg?v=f09d6e0978eb",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-designator-back.jpg?v=9ad92eefe3a8",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1758,7 +1758,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-infiltrator-front.jpg?v=e2cfc38c5ac1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-infiltrator-front.jpg?v=407ee6b6dc91",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-infiltrator-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1767,7 +1767,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-liberator-front.jpg?v=c909f5f57e9b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-liberator-front.jpg?v=1f69f7efeec3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-liberator-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1776,8 +1776,8 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-lodestar-front.jpg?v=0473025c9105",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-lodestar-back.jpg?v=68e647df0fc9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-lodestar-front.jpg?v=21485e4aec80",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-lodestar-back.jpg?v=92acae7f423d",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1785,8 +1785,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-neutraliser-front.jpg?v=008858c8f085",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-neutraliser-back.jpg?v=d2f4ea36b685",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-neutraliser-front.jpg?v=0953896a7b02",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-neutraliser-back.jpg?v=fa21a73bc089",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1794,8 +1794,8 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-shasvre-front.jpg?v=072d2d753972",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-shasvre-back.jpg?v=5d9ee1571fd0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-shasvre-front.jpg?v=b79c1a86c7e3",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/datacards/xv26-shasvre-back.jpg?v=12f8f5176abc",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2239,7 +2239,7 @@
       ],
       "CustomDeck": {
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-advanced-blacksun-filters-front.jpg?v=cd9ac910fe30",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-advanced-blacksun-filters-front.jpg?v=1c6d1510abdb",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-advanced-blacksun-filters-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2248,7 +2248,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-counter-network-jammers-front.jpg?v=293fcb35ed17",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-counter-network-jammers-front.jpg?v=a5a021e131f3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-counter-network-jammers-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2257,7 +2257,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-hardwired-target-locks-front.jpg?v=07d4a0b679c9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-hardwired-target-locks-front.jpg?v=69d89fcda650",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-hardwired-target-locks-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2266,7 +2266,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-xv26-multitrackers-front.jpg?v=374dce80af6c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-xv26-multitrackers-front.jpg?v=254175ebba3d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/equipment/xv26-stealth-battlesuits-xv26-multitrackers-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2523,7 +2523,7 @@
       ],
       "CustomDeck": {
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-engage-jet-pack-front.jpg?v=d7bc167ee7d3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-engage-jet-pack-front.jpg?v=efefc1b3be54",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-engage-jet-pack-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2532,7 +2532,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-ghostshroud-front.jpg?v=ebdb7f80bb13",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-ghostshroud-front.jpg?v=ffeda375767c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-ghostshroud-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2541,7 +2541,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-saviour-protocols-front.jpg?v=35fb1420d5ee",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-saviour-protocols-front.jpg?v=2e7626c78120",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-saviour-protocols-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2550,7 +2550,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-vectored-retro-thrusters-front.jpg?v=887f63d79ffc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-vectored-retro-thrusters-front.jpg?v=97e1e5928706",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/firefight_ploys/xv26-stealth-battlesuits-vectored-retro-thrusters-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2807,7 +2807,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-bonds-of-unity-front.jpg?v=18ee57ca1e93",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-bonds-of-unity-front.jpg?v=b88afd16b251",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-bonds-of-unity-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2816,7 +2816,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-holowave-countermeasures-front.jpg?v=3c15d539d149",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-holowave-countermeasures-front.jpg?v=debcd5dcfa96",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-holowave-countermeasures-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2825,7 +2825,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-patient-hunters-front.jpg?v=a8916a678869",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-patient-hunters-front.jpg?v=2531e7f14267",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-patient-hunters-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2834,7 +2834,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-prepare-ambush-front.jpg?v=7562cb711bfd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-prepare-ambush-front.jpg?v=73262e3aaf69",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/xv26-stealth-battlesuits/cards/strategy_ploys/xv26-stealth-battlesuits-prepare-ambush-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,

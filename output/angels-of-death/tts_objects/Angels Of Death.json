@@ -281,8 +281,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/operatives_selection/angels-of-death-operative-selection-front.jpg?v=ded306097d8a",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/operatives_selection/angels-of-death-operative-selection-back.jpg?v=b4ec74555609",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/operatives_selection/angels-of-death-operative-selection-front.jpg?v=dafd64c3637d",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/operatives_selection/angels-of-death-operative-selection-back.jpg?v=9e730fd0e27d",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -347,7 +347,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/faction_rules/angels-of-death-astartes-front.jpg?v=dd49eb6181f2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/faction_rules/angels-of-death-astartes-front.jpg?v=840ab8428ab3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/faction_rules/angels-of-death-astartes-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -356,8 +356,8 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/faction_rules/angels-of-death-chapter-tactics-card1-front.jpg?v=3ad304dfb333",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/faction_rules/angels-of-death-chapter-tactics-card1-back.jpg?v=b9ba8ce832cd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/faction_rules/angels-of-death-chapter-tactics-card1-front.jpg?v=d9af16fe753e",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/faction_rules/angels-of-death-chapter-tactics-card1-back.jpg?v=742c06fc1048",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -365,8 +365,8 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/faction_rules/angels-of-death-chapter-tactics-card2-front.jpg?v=9a9ae78447be",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/faction_rules/angels-of-death-chapter-tactics-card2-back.jpg?v=7f85b1fced37",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/faction_rules/angels-of-death-chapter-tactics-card2-front.jpg?v=215e60a893d0",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/faction_rules/angels-of-death-chapter-tactics-card2-back.jpg?v=dff07e3fdc77",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -580,7 +580,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/assault-intercessor-grenadier-front.jpg?v=9f4079d899fb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/assault-intercessor-grenadier-front.jpg?v=9268ff03078c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/assault-intercessor-grenadier-back.jpg?v=1784629419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -589,8 +589,8 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/assault-intercessor-sergeant-front.jpg?v=f9b2ccc413d1",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/assault-intercessor-sergeant-back.jpg?v=70d3adf44e9d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/assault-intercessor-sergeant-front.jpg?v=886980135c6f",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/assault-intercessor-sergeant-back.jpg?v=dc3a95ece014",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -598,7 +598,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/assault-intercessor-warrior-front.jpg?v=cb7050a79025",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/assault-intercessor-warrior-front.jpg?v=1e1359bb1740",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/assault-intercessor-warrior-back.jpg?v=1784629419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -607,8 +607,8 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/eliminator-sniper-front.jpg?v=7cb1dc35cd16",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/eliminator-sniper-back.jpg?v=3ecc2fbd3b8a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/eliminator-sniper-front.jpg?v=245e8efbd1ec",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/eliminator-sniper-back.jpg?v=5f7285339b4d",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -616,7 +616,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/heavy-intercessor-gunner-front.jpg?v=2b9d1ce26d56",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/heavy-intercessor-gunner-front.jpg?v=53e3070371b8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/heavy-intercessor-gunner-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -625,7 +625,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/intercessor-gunner-front.jpg?v=161ea4dd4f6a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/intercessor-gunner-front.jpg?v=3472e8fd1841",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/intercessor-gunner-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -634,8 +634,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/intercessor-sergeant-front.jpg?v=649dae847661",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/intercessor-sergeant-back.jpg?v=df4150316f28",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/intercessor-sergeant-front.jpg?v=ba9cf85b56db",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/intercessor-sergeant-back.jpg?v=86235f6ecf03",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -643,7 +643,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/intercessor-warrior-front.jpg?v=c3ea363e8be0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/intercessor-warrior-front.jpg?v=a1bbcc24a5e0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/intercessor-warrior-back.jpg?v=1784629419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -652,7 +652,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/space-marine-captain-front.jpg?v=948c750f044d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/space-marine-captain-front.jpg?v=d0c379a8a814",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/datacards/space-marine-captain-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1144,7 +1144,7 @@
       ],
       "CustomDeck": {
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-auspex-front.jpg?v=187d508c6a27",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-auspex-front.jpg?v=2ab537160fef",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-auspex-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1153,7 +1153,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-chapter-reliquaries-front.jpg?v=d3f5934b2fa2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-chapter-reliquaries-front.jpg?v=040e094b21d3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-chapter-reliquaries-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1162,7 +1162,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-purity-seals-front.jpg?v=6dc6eaeba3b7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-purity-seals-front.jpg?v=bf924e0beffb",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-purity-seals-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1171,7 +1171,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-tilting-shields-front.jpg?v=434389d568ce",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-tilting-shields-front.jpg?v=53c9aa7aea25",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/equipment/angels-of-death-tilting-shields-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1428,7 +1428,7 @@
       ],
       "CustomDeck": {
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-adjust-doctrine-front.jpg?v=3323dc8d2500",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-adjust-doctrine-front.jpg?v=8ac27a80ca70",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-adjust-doctrine-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1437,7 +1437,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-shock-assault-front.jpg?v=8127296e321e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-shock-assault-front.jpg?v=7217617a83ee",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-shock-assault-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1446,7 +1446,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-transhuman-physiology-front.jpg?v=e0e2b137f215",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-transhuman-physiology-front.jpg?v=f6ff4d1290c5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-transhuman-physiology-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1455,7 +1455,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-wrath-of-vengeance-front.jpg?v=cfa674fcaca5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-wrath-of-vengeance-front.jpg?v=0289ccf16d0a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/firefight_ploys/angels-of-death-wrath-of-vengeance-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1712,7 +1712,7 @@
       ],
       "CustomDeck": {
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-adaptive-tactics-front.jpg?v=58de3f57156c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-adaptive-tactics-front.jpg?v=73475bd5979f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-adaptive-tactics-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1721,7 +1721,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-and-they-shall-know-no-fear-front.jpg?v=13498c302eb1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-and-they-shall-know-no-fear-front.jpg?v=6c1357ad7c27",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-and-they-shall-know-no-fear-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1730,7 +1730,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-combat-doctrine-front.jpg?v=0dbccf3f101e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-combat-doctrine-front.jpg?v=20b14fccc182",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-combat-doctrine-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1739,7 +1739,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-indomitus-front.jpg?v=4782aaa68b8d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-indomitus-front.jpg?v=305a173da670",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/angels-of-death/cards/strategy_ploys/angels-of-death-indomitus-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,

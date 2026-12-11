@@ -2178,8 +2178,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/operatives_selection/sanctifiers-operative-selection-front.jpg?v=4460448424f7",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/operatives_selection/sanctifiers-operative-selection-back.jpg?v=2c232756980e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/operatives_selection/sanctifiers-operative-selection-front.jpg?v=9498dff3b4e0",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/operatives_selection/sanctifiers-operative-selection-back.jpg?v=892e6d7624a0",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2243,7 +2243,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/faction_rules/sanctifiers-blaze-front.jpg?v=8c9b7e991873",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/faction_rules/sanctifiers-blaze-front.jpg?v=d2dbf294f286",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/faction_rules/sanctifiers-blaze-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2252,8 +2252,8 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/faction_rules/sanctifiers-ministorum-sermon-front.jpg?v=ab8c86b92c06",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/faction_rules/sanctifiers-ministorum-sermon-back.jpg?v=f7822d611a50",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/faction_rules/sanctifiers-ministorum-sermon-front.jpg?v=4cd6485b8a13",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/faction_rules/sanctifiers-ministorum-sermon-back.jpg?v=e750d0bd0efb",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2410,7 +2410,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/token_guide/sanctifiers-token-guide-front.jpg?v=1febd35601f1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/token_guide/sanctifiers-token-guide-front.jpg?v=67fc94566a9e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/token_guide/sanctifiers-token-guide-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2484,8 +2484,8 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-cherub-front.jpg?v=29c73d24d4ce",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-cherub-back.jpg?v=f8aa8a5b9db5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-cherub-front.jpg?v=e80b53794386",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-cherub-back.jpg?v=436a9f425065",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2493,8 +2493,8 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-confessor-front.jpg?v=7434844adcbe",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-confessor-back.jpg?v=e224e857c549",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-confessor-front.jpg?v=13f447687b3e",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-confessor-back.jpg?v=43fff90184e3",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2502,7 +2502,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-conflagrator-front.jpg?v=9dbb089b9515",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-conflagrator-front.jpg?v=e7baf27b058b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-conflagrator-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2511,7 +2511,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-death-cult-assassin-front.jpg?v=8e4daf64b32d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-death-cult-assassin-front.jpg?v=84d891d8a995",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-death-cult-assassin-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2520,7 +2520,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-drill-abbot-front.jpg?v=41474fc5b7c2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-drill-abbot-front.jpg?v=0f12adf151e4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-drill-abbot-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2529,8 +2529,8 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-miraculist-front.jpg?v=927052e06409",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-miraculist-back.jpg?v=85427267aa3b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-miraculist-front.jpg?v=d767d55e0193",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-miraculist-back.jpg?v=f6cd29d24934",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2538,8 +2538,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-missionary-front.jpg?v=bcab08cb44ca",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-missionary-back.jpg?v=7a3ce48c4512",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-missionary-front.jpg?v=cdd6c37ee541",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-missionary-back.jpg?v=9d71dbdd489b",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2547,7 +2547,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-persecutor-front.jpg?v=39f0bfba8709",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-persecutor-front.jpg?v=e228edb2dd48",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-persecutor-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2556,7 +2556,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-preacher-front.jpg?v=64c562b50e32",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-preacher-front.jpg?v=04680c4a8014",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-preacher-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2565,7 +2565,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-reliquant-front.jpg?v=b8463f11a46e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-reliquant-front.jpg?v=d5e23cc0aa2a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-reliquant-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2574,7 +2574,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-salvationist-front.jpg?v=ee736be0bdaf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-salvationist-front.jpg?v=7cce2e833a35",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/datacards/sanctifier-salvationist-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3160,7 +3160,7 @@
       ],
       "CustomDeck": {
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-ecclesiarchy-texts-front.jpg?v=fafcf9e27552",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-ecclesiarchy-texts-front.jpg?v=904c1b03dfea",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-ecclesiarchy-texts-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3169,7 +3169,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-imperial-cult-symbols-front.jpg?v=ff8f9df4a845",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-imperial-cult-symbols-front.jpg?v=f850d62a1599",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-imperial-cult-symbols-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3178,7 +3178,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-purity-seals-front.jpg?v=2523b40d36e9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-purity-seals-front.jpg?v=f4c38d02b39f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-purity-seals-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3187,8 +3187,8 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-sanctification-orbs-front.jpg?v=61e3a53e9e8b",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-sanctification-orbs-back.jpg?v=bce1466a6284",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-sanctification-orbs-front.jpg?v=fdb31eb9fca0",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/equipment/sanctifiers-sanctification-orbs-back.jpg?v=c7c7e667aef6",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -3444,7 +3444,7 @@
       ],
       "CustomDeck": {
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-ardent-eradication-front.jpg?v=8d5cb57ce9f1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-ardent-eradication-front.jpg?v=42416046928a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-ardent-eradication-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3453,7 +3453,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-redeemed-through-fire-front.jpg?v=6f8834555645",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-redeemed-through-fire-front.jpg?v=1c814dd61bab",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-redeemed-through-fire-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3462,7 +3462,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-rosarius-front.jpg?v=37b86e824d7a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-rosarius-front.jpg?v=6882add853e8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-rosarius-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3471,7 +3471,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-unwavering-devotion-front.jpg?v=60be3adaab3b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-unwavering-devotion-front.jpg?v=cc3b6540fac1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/firefight_ploys/sanctifiers-unwavering-devotion-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3728,7 +3728,7 @@
       ],
       "CustomDeck": {
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-fervent-brawl-front.jpg?v=becdca05c890",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-fervent-brawl-front.jpg?v=1d92d772d38b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-fervent-brawl-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3737,7 +3737,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-rally-the-flock-front.jpg?v=e96d94851d42",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-rally-the-flock-front.jpg?v=fc95cb415eca",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-rally-the-flock-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3746,7 +3746,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-the-emperor-protects-front.jpg?v=05b2bd5189d1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-the-emperor-protects-front.jpg?v=8ff7078e7938",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-the-emperor-protects-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3755,7 +3755,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-zealous-persecution-front.jpg?v=c03a4dc2929c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-zealous-persecution-front.jpg?v=a40569e8cdd7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/sanctifiers/cards/strategy_ploys/sanctifiers-zealous-persecution-back.jpg?v=1783538419",
           "NumWidth": 1,
           "NumHeight": 1,

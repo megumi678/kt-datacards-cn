@@ -1880,8 +1880,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/operatives_selection/phobos-strike-team-operative-selection-front.jpg?v=568bc494a76d",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/operatives_selection/phobos-strike-team-operative-selection-back.jpg?v=cc1c7cb70c5b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/operatives_selection/phobos-strike-team-operative-selection-front.jpg?v=c11fa88d2abb",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/operatives_selection/phobos-strike-team-operative-selection-back.jpg?v=60d6c9bc9910",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1947,7 +1947,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-astartes-front.jpg?v=c87ded3d9b37",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-astartes-front.jpg?v=f552a8dd32f2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-astartes-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1956,7 +1956,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-multi-spectrum-array-front.jpg?v=a5ea87827d4e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-multi-spectrum-array-front.jpg?v=0c5470650eb0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-multi-spectrum-array-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1965,7 +1965,7 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-omni-scrambler-front.jpg?v=1007309eefd1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-omni-scrambler-front.jpg?v=752f28dd468d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-omni-scrambler-back.jpg?v=1784729913",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1974,7 +1974,7 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-terror-front.jpg?v=3fb97be44c32",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-terror-front.jpg?v=fe3eb17d2619",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/faction_rules/phobos-strike-team-terror-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2226,7 +2226,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/token_guide/phobos-strike-team-token-guide-front.jpg?v=f9f40043d4be",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/token_guide/phobos-strike-team-token-guide-front.jpg?v=2da45c6554a6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/token_guide/phobos-strike-team-token-guide-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2302,7 +2302,7 @@
       ],
       "CustomDeck": {
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-marksman-front.jpg?v=cf8a50a485bf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-marksman-front.jpg?v=f64ce513627e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-marksman-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2311,7 +2311,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-minelayer-front.jpg?v=c9e362565c17",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-minelayer-front.jpg?v=9c8bc265fa05",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-minelayer-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2320,7 +2320,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-sergeant-front.jpg?v=a70f5c4e889f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-sergeant-front.jpg?v=cf7603ee63b7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-sergeant-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2329,7 +2329,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-warrior-front.jpg?v=e5e5e8ce2932",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-warrior-front.jpg?v=bbe08e460602",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/incursor-warrior-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2338,7 +2338,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-commsman-front.jpg?v=ae90efa2c1c9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-commsman-front.jpg?v=4a1ea9345c62",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-commsman-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2347,8 +2347,8 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-helix-adept-front.jpg?v=fd8715ee1d45",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-helix-adept-back.jpg?v=e2608170ce91",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-helix-adept-front.jpg?v=1bdb12b8d8f5",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-helix-adept-back.jpg?v=c3348c29c2a7",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2356,7 +2356,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-saboteur-front.jpg?v=b31d63ad92d5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-saboteur-front.jpg?v=241c7d23832d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-saboteur-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2365,7 +2365,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-sergeant-front.jpg?v=aa1fa32047a4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-sergeant-front.jpg?v=a8708c9fbfbe",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-sergeant-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2374,7 +2374,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-veteran-front.jpg?v=eef4eb425d62",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-veteran-front.jpg?v=7d8e3dd8f3bd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-veteran-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2383,7 +2383,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-voxbreaker-front.jpg?v=bca0d21039ef",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-voxbreaker-front.jpg?v=9d63b11fadf0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-voxbreaker-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2392,7 +2392,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-warrior-front.jpg?v=877b14a3d788",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-warrior-front.jpg?v=85a77aef5063",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/infiltrator-warrior-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2401,7 +2401,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/reiver-sergeant-front.jpg?v=baeccee0ee44",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/reiver-sergeant-front.jpg?v=75b3e3b85aad",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/reiver-sergeant-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2410,7 +2410,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/reiver-warrior-front.jpg?v=2cb77c967cdb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/reiver-warrior-front.jpg?v=02a2344e9208",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/datacards/reiver-warrior-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3090,7 +3090,7 @@
       ],
       "CustomDeck": {
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-additional-utility-grenades-front.jpg?v=187578e46458",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-additional-utility-grenades-front.jpg?v=d87a5241ec29",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-additional-utility-grenades-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3099,7 +3099,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-combat-blades-front.jpg?v=b354d7d9ae2e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-combat-blades-front.jpg?v=e5798b52387d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-combat-blades-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3108,7 +3108,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-purity-seals-front.jpg?v=5fe2d5fd66f8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-purity-seals-front.jpg?v=39d404f659d2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-purity-seals-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3117,7 +3117,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-special-issue-ammunition-front.jpg?v=5a6b2b20a192",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-special-issue-ammunition-front.jpg?v=94afdec6f3c4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/equipment/phobos-strike-team-special-issue-ammunition-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3374,7 +3374,7 @@
       ],
       "CustomDeck": {
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-critical-shot-front.jpg?v=729bc84b2f41",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-critical-shot-front.jpg?v=906b24f6e494",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-critical-shot-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3383,7 +3383,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-patient-ambush-front.jpg?v=5c0b8cae2f43",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-patient-ambush-front.jpg?v=c90e1de27771",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-patient-ambush-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3392,7 +3392,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-stealth-assault-front.jpg?v=3fc741b386b4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-stealth-assault-front.jpg?v=48cca7a07494",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-stealth-assault-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3401,7 +3401,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-transhuman-physiology-front.jpg?v=81e826b96cb8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-transhuman-physiology-front.jpg?v=fecad9c49580",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/firefight_ploys/phobos-strike-team-transhuman-physiology-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3658,7 +3658,7 @@
       ],
       "CustomDeck": {
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-and-they-shall-know-no-fear-front.jpg?v=8f3f9e0e1a6b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-and-they-shall-know-no-fear-front.jpg?v=72dc981a8e99",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-and-they-shall-know-no-fear-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3667,7 +3667,7 @@
           "Type": 0
         },
         "1028": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-deadly-shots-front.jpg?v=6e192495eb42",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-deadly-shots-front.jpg?v=77c070e48df8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-deadly-shots-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3676,7 +3676,7 @@
           "Type": 0
         },
         "1029": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-guerrilla-warfare-front.jpg?v=b26e6704777c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-guerrilla-warfare-front.jpg?v=04cbae1d31c9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-guerrilla-warfare-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3685,7 +3685,7 @@
           "Type": 0
         },
         "1030": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-lethal-assaults-front.jpg?v=f9fa826c2d29",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-lethal-assaults-front.jpg?v=a32851add661",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/phobos-strike-team/cards/strategy_ploys/phobos-strike-team-lethal-assaults-back.jpg?v=1783538372",
           "NumWidth": 1,
           "NumHeight": 1,

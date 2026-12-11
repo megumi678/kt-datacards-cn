@@ -1578,7 +1578,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/operatives_selection/legion-of-the-damned-operative-selection-front.jpg?v=1313a1dd8b30",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/operatives_selection/legion-of-the-damned-operative-selection-front.jpg?v=80308d966f65",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/operatives_selection/legion-of-the-damned-operative-selection-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1643,8 +1643,8 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-arrive-in-time-of-need-front.jpg?v=f782d492a8a3",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-arrive-in-time-of-need-back.jpg?v=9922626494e1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-arrive-in-time-of-need-front.jpg?v=b5cf6d139ac5",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-arrive-in-time-of-need-back.jpg?v=a09f97b44388",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1652,8 +1652,8 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-pyromortis-front.jpg?v=954b53681e1b",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-pyromortis-back.jpg?v=b9e38368a06b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-pyromortis-front.jpg?v=26490698b3b5",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/faction_rules/legion-of-the-damned-pyromortis-back.jpg?v=e220ad1507a6",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1810,7 +1810,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/token_guide/legion-of-the-damned-token-guide-front.jpg?v=8d9055afd180",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/token_guide/legion-of-the-damned-token-guide-front.jpg?v=46daf80d1d7f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/token_guide/legion-of-the-damned-token-guide-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1878,7 +1878,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-ancient-front.jpg?v=16a7d0b58caa",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-ancient-front.jpg?v=277738253a85",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-ancient-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1887,7 +1887,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-gunner-front.jpg?v=1563a0919479",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-gunner-front.jpg?v=2214adf06726",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-gunner-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1896,7 +1896,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-incinerator-front.jpg?v=ad7db5fd085d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-incinerator-front.jpg?v=9a1fe3aee545",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-incinerator-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1905,7 +1905,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-sergeant-front.jpg?v=2d10d9bcd543",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-sergeant-front.jpg?v=d069b96a15c6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/legionnaire-sergeant-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1914,7 +1914,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/spectral-legionnaire-front.jpg?v=39d2f4f1d8a6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/spectral-legionnaire-front.jpg?v=f2d1d72aab5c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/datacards/spectral-legionnaire-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2218,7 +2218,7 @@
       ],
       "CustomDeck": {
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-gheist-shells-front.jpg?v=b13562b717c5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-gheist-shells-front.jpg?v=b5ca7a0b544b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-gheist-shells-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2227,7 +2227,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-ghostly-flames-front.jpg?v=64510e777074",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-ghostly-flames-front.jpg?v=b21a66c3b89b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-ghostly-flames-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2236,7 +2236,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-imperial-tarot-scryer-front.jpg?v=74b5be43cdaa",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-imperial-tarot-scryer-front.jpg?v=1e7903a197ef",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-imperial-tarot-scryer-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2245,7 +2245,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-seals-of-execration-front.jpg?v=f724af99f2a9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-seals-of-execration-front.jpg?v=5683066dba06",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/equipment/legion-of-the-damned-seals-of-execration-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2502,7 +2502,7 @@
       ],
       "CustomDeck": {
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-eternal-martyrs-front.jpg?v=51c4ae3e2f63",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-eternal-martyrs-front.jpg?v=32dbf1aea23b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-eternal-martyrs-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2511,7 +2511,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-spectral-forms-front.jpg?v=9e466f447cd4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-spectral-forms-front.jpg?v=be127781d4c5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-spectral-forms-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2520,7 +2520,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-strike-fear-front.jpg?v=d7af9338fef0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-strike-fear-front.jpg?v=2b4b3c156d0a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-strike-fear-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2529,7 +2529,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-the-emperors-wrath-front.jpg?v=8492afe8f3cc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-the-emperors-wrath-front.jpg?v=db3666003050",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/firefight_ploys/legion-of-the-damned-the-emperors-wrath-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2786,7 +2786,7 @@
       ],
       "CustomDeck": {
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-burning-malice-front.jpg?v=a5ad94e74a46",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-burning-malice-front.jpg?v=17fa074bb2c4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-burning-malice-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2795,7 +2795,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-damnation-bolts-front.jpg?v=fe96832146a5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-damnation-bolts-front.jpg?v=86672f163ec5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-damnation-bolts-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2804,7 +2804,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-supernatural-might-front.jpg?v=a570c561a7b8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-supernatural-might-front.jpg?v=7f2883f7e3f6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-supernatural-might-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2813,7 +2813,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-undying-revenants-front.jpg?v=9e5b51cf597c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-undying-revenants-front.jpg?v=23995195cf89",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legion-of-the-damned/cards/strategy_ploys/legion-of-the-damned-undying-revenants-back.jpg?v=1796827462",
           "NumWidth": 1,
           "NumHeight": 1,

@@ -1428,7 +1428,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/operatives_selection/fellgor-ravagers-operative-selection-front.jpg?v=d34b2a00245f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/operatives_selection/fellgor-ravagers-operative-selection-front.jpg?v=700b4d4bcf3b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/operatives_selection/fellgor-ravagers-operative-selection-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1490,8 +1490,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/faction_rules/fellgor-ravagers-frenzy-front.jpg?v=a48ce3f19654",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/faction_rules/fellgor-ravagers-frenzy-back.jpg?v=765e091a06b7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/faction_rules/fellgor-ravagers-frenzy-front.jpg?v=7809e3c67940",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/faction_rules/fellgor-ravagers-frenzy-back.jpg?v=323c6077b866",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1552,7 +1552,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/token_guide/fellgor-ravagers-token-guide-front.jpg?v=8112f7be7657",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/token_guide/fellgor-ravagers-token-guide-front.jpg?v=2af3931388da",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/token_guide/fellgor-ravagers-token-guide-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1626,7 +1626,7 @@
       ],
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-deathknell-front.jpg?v=a4466bc97f36",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-deathknell-front.jpg?v=1ca49e2766bc",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-deathknell-back.jpg?v=1784729908",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1635,7 +1635,7 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-fluxbray-front.jpg?v=d7f3efae6d1b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-fluxbray-front.jpg?v=1bc8b07af3e4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-fluxbray-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1644,7 +1644,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-gnarlscar-front.jpg?v=38235f328297",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-gnarlscar-front.jpg?v=f83bfa6ad1c8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-gnarlscar-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1653,7 +1653,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-gorehorn-front.jpg?v=2dbbe3b76a6a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-gorehorn-front.jpg?v=254a75a1f35c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-gorehorn-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1662,7 +1662,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-herd-goad-front.jpg?v=f5b7c25ddbca",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-herd-goad-front.jpg?v=6c9fcb91a205",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-herd-goad-back.jpg?v=1784729908",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1671,7 +1671,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-ironhorn-front.jpg?v=7c7a5522c710",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-ironhorn-front.jpg?v=a0996ae2dd9c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-ironhorn-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1680,7 +1680,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-mangler-front.jpg?v=edb95acaf832",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-mangler-front.jpg?v=ebcb95e98b60",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-mangler-back.jpg?v=1784729908",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1689,8 +1689,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-shaman-front.jpg?v=7a48eba9ae36",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-shaman-back.jpg?v=5628fb95e67d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-shaman-front.jpg?v=b6d8d83166bc",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-shaman-back.jpg?v=d56b78f1086c",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1698,7 +1698,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-toxhorn-front.jpg?v=988b660cb3de",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-toxhorn-front.jpg?v=3cfa601f941a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-toxhorn-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1707,7 +1707,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-vandal-front.jpg?v=a8656dfbc743",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-vandal-front.jpg?v=5df5954cc865",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-vandal-back.jpg?v=1784729908",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1716,7 +1716,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-warrior-front.jpg?v=c9ae9eb8b9fe",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-warrior-front.jpg?v=b3539164efb9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/datacards/fellgor-warrior-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2302,7 +2302,7 @@
       ],
       "CustomDeck": {
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-brass-adornments-front.jpg?v=53d0360f3725",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-brass-adornments-front.jpg?v=23f0f977d52c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-brass-adornments-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2311,7 +2311,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-chaos-sigil-front.jpg?v=76974fbde0f4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-chaos-sigil-front.jpg?v=471a1ee7cbb3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-chaos-sigil-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2320,7 +2320,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-gore-marks-front.jpg?v=1c05df51a469",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-gore-marks-front.jpg?v=63301d85d9aa",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-gore-marks-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2329,7 +2329,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-war-paint-front.jpg?v=f5760e8f0bca",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-war-paint-front.jpg?v=d0ffd75bb04e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/equipment/fellgor-ravagers-war-paint-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2586,7 +2586,7 @@
       ],
       "CustomDeck": {
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-animalistic-fury-front.jpg?v=95ca93dae139",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-animalistic-fury-front.jpg?v=c1568c7cd3b4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-animalistic-fury-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2595,7 +2595,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-bloodsense-front.jpg?v=020cf93f4a4b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-bloodsense-front.jpg?v=0bcbdbaadb52",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-bloodsense-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2604,7 +2604,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-ruthless-rampage-front.jpg?v=856259665546",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-ruthless-rampage-front.jpg?v=d4c3774c3849",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-ruthless-rampage-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2613,7 +2613,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-wild-rage-front.jpg?v=c80de55c5e18",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-wild-rage-front.jpg?v=dbab40a5870b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/firefight_ploys/fellgor-ravagers-wild-rage-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2870,7 +2870,7 @@
       ],
       "CustomDeck": {
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-ambush-front.jpg?v=34b7d4eb59cb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-ambush-front.jpg?v=b196d76d5473",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-ambush-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2879,7 +2879,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-pelting-firepower-front.jpg?v=400019bf8cd4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-pelting-firepower-front.jpg?v=4434a2bfe5ea",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-pelting-firepower-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2888,7 +2888,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-reckless-determination-front.jpg?v=2e45aef77297",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-reckless-determination-front.jpg?v=e6c889e46a4f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-reckless-determination-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2897,7 +2897,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-violent-temperament-front.jpg?v=1fdc9d1a46cc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-violent-temperament-front.jpg?v=5026ea7a5374",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/fellgor-ravagers/cards/strategy_ploys/fellgor-ravagers-violent-temperament-back.jpg?v=1783537881",
           "NumWidth": 1,
           "NumHeight": 1,

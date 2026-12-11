@@ -281,7 +281,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/operatives_selection/gellerpox-infected-operative-selection-front.jpg?v=9567e0417d69",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/operatives_selection/gellerpox-infected-operative-selection-front.jpg?v=fe98d3dbbb46",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/operatives_selection/gellerpox-infected-operative-selection-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -349,8 +349,8 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-mutoid-vermin-front.jpg?v=cacd3d62da89",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-mutoid-vermin-back.jpg?v=9c2ff9711e25",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-mutoid-vermin-front.jpg?v=2d87a841e3ad",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-mutoid-vermin-back.jpg?v=13507c57e42d",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -358,7 +358,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-nightmare-hulks-front.jpg?v=ff1df2450fef",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-nightmare-hulks-front.jpg?v=6f7e94971e60",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-nightmare-hulks-back.jpg?v=1784729908",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -367,7 +367,7 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-revoltingly-resilient-front.jpg?v=d53aa63de694",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-revoltingly-resilient-front.jpg?v=4046445f9ebc",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-revoltingly-resilient-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -376,8 +376,8 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-techno-curse-front.jpg?v=5ad615619223",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-techno-curse-back.jpg?v=83a13ec3ed54",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-techno-curse-front.jpg?v=22458c15639b",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-techno-curse-back.jpg?v=c5aa21dac7ed",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -385,8 +385,8 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-techno-curse-2-front.jpg?v=5ad615619223",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-techno-curse-2-back.jpg?v=6ee200fe06c5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-techno-curse-2-front.jpg?v=22458c15639b",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/faction_rules/gellerpox-infected-techno-curse-2-back.jpg?v=9874dfac9c2f",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -694,8 +694,8 @@
       ],
       "CustomDeck": {
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/bloatspawn-front.jpg?v=21c30d32d41c",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/bloatspawn-back.jpg?v=eb8ee31fec39",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/bloatspawn-front.jpg?v=1da75c3f057f",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/bloatspawn-back.jpg?v=2bb30ca8380c",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -703,7 +703,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/cursemite-front.jpg?v=fce9aa67d97b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/cursemite-front.jpg?v=b5c1d8a3f0a3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/cursemite-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -712,7 +712,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/eyestinger-swarm-front.jpg?v=9594ead1fdbf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/eyestinger-swarm-front.jpg?v=a974abc51e83",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/eyestinger-swarm-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -721,7 +721,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/fleshscreamer-front.jpg?v=d2f4b12d5951",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/fleshscreamer-front.jpg?v=8433cf63f5f3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/fleshscreamer-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -730,7 +730,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/glitchling-front.jpg?v=8909ad82ab35",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/glitchling-front.jpg?v=df3fbba0f7a6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/glitchling-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -739,7 +739,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/lumberghast-front.jpg?v=8a9fb64847b7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/lumberghast-front.jpg?v=bd95ba079b66",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/lumberghast-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -748,7 +748,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/mutant-front.jpg?v=8250acf5feed",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/mutant-front.jpg?v=67dd6901aa80",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/mutant-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -757,7 +757,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/sludge-grub-front.jpg?v=371f513b56f2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/sludge-grub-front.jpg?v=badeb57754dc",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/sludge-grub-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -766,8 +766,8 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/vulgrar-thrice-cursed-front.jpg?v=363223ca2c01",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/vulgrar-thrice-cursed-back.jpg?v=290475e2fcd5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/vulgrar-thrice-cursed-front.jpg?v=563289fb5b61",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/datacards/vulgrar-thrice-cursed-back.jpg?v=b75c442f9463",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1258,7 +1258,7 @@
       ],
       "CustomDeck": {
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-mutated-symptoms-front.jpg?v=15a4784eda50",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-mutated-symptoms-front.jpg?v=c0d26d210368",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-mutated-symptoms-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1267,7 +1267,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-mutoid-vermin-front.jpg?v=79cbc632cbb9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-mutoid-vermin-front.jpg?v=622a6b5c66c3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-mutoid-vermin-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1276,7 +1276,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-plague-bellows-front.jpg?v=f98f94290a86",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-plague-bellows-front.jpg?v=1d018f42ff33",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-plague-bellows-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1285,7 +1285,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-polluted-stockpile-front.jpg?v=fb8c7a34b131",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-polluted-stockpile-front.jpg?v=adacc5629e5d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/equipment/gellerpox-infected-polluted-stockpile-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1542,7 +1542,7 @@
       ],
       "CustomDeck": {
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-barge-front.jpg?v=d04943fdfcb1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-barge-front.jpg?v=f0b50f660d04",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-barge-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1551,7 +1551,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-frightening-onslaught-front.jpg?v=655df385df32",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-frightening-onslaught-front.jpg?v=b2a1c6fa7bc7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-frightening-onslaught-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1560,7 +1560,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-putrescent-demise-front.jpg?v=a2e8d4b12c95",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-putrescent-demise-front.jpg?v=803285924b66",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-putrescent-demise-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1569,7 +1569,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-revolting-technology-front.jpg?v=fb537b8bb9fa",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-revolting-technology-front.jpg?v=fe709fda155c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/firefight_ploys/gellerpox-infected-revolting-technology-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1826,7 +1826,7 @@
       ],
       "CustomDeck": {
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-blessings-of-infection-front.jpg?v=d99f5d259e0d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-blessings-of-infection-front.jpg?v=b53074c42779",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-blessings-of-infection-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1835,7 +1835,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-drawn-to-the-hum-front.jpg?v=3d0a9b0c56b8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-drawn-to-the-hum-front.jpg?v=c142a97ef407",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-drawn-to-the-hum-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1844,7 +1844,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-plagueridden-determination-front.jpg?v=6f742725d0dd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-plagueridden-determination-front.jpg?v=f3b7d04b1c5e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-plagueridden-determination-back.jpg?v=1783537929",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1853,7 +1853,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-rust-emanations-front.jpg?v=c30994692fa7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-rust-emanations-front.jpg?v=60017f8c264c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/gellerpox-infected/cards/strategy_ploys/gellerpox-infected-rust-emanations-back.jpg?v=1784729908",
           "NumWidth": 1,
           "NumHeight": 1,

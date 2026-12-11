@@ -1878,7 +1878,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/operatives_selection/wolf-scouts-operative-selection-front.jpg?v=942d33b4b682",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/operatives_selection/wolf-scouts-operative-selection-front.jpg?v=73ea9701fc51",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/operatives_selection/wolf-scouts-operative-selection-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1943,7 +1943,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/faction_rules/wolf-scouts-elemental-storm-front.jpg?v=aed0579f6a8f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/faction_rules/wolf-scouts-elemental-storm-front.jpg?v=882f7a9e39a1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/faction_rules/wolf-scouts-elemental-storm-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1952,7 +1952,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/faction_rules/wolf-scouts-hunting-astartes-front.jpg?v=f56f1687ccb1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/faction_rules/wolf-scouts-hunting-astartes-front.jpg?v=5b45cca9b6c9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/faction_rules/wolf-scouts-hunting-astartes-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2110,7 +2110,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/token_guide/wolf-scouts-token-guide-front.jpg?v=2d7ae64a8cff",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/token_guide/wolf-scouts-token-guide-front.jpg?v=c1bc3957820c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/token_guide/wolf-scouts-token-guide-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2181,7 +2181,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-fangbearer-front.jpg?v=77064ead5edb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-fangbearer-front.jpg?v=93ac9f76cde2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-fangbearer-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2190,7 +2190,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-fenrisian-wolf-front.jpg?v=a8b919ae4e21",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-fenrisian-wolf-front.jpg?v=9667ba5037ce",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-fenrisian-wolf-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2199,8 +2199,8 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-frosteye-front.jpg?v=0d16a8b75730",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-frosteye-back.jpg?v=da79d11e6a60",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-frosteye-front.jpg?v=c1bc3d3e8700",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-frosteye-back.jpg?v=1ca6a00f2d2a",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2208,7 +2208,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-gunner-front.jpg?v=ea3e0fcecfe5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-gunner-front.jpg?v=c40ab7cbe410",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-gunner-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2217,7 +2217,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-hunter-front.jpg?v=ce9e98e5e4dc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-hunter-front.jpg?v=0bed23c232d3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-hunter-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2226,7 +2226,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-pack-leader-front.jpg?v=3b7d17d5bef5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-pack-leader-front.jpg?v=14f2037218f7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-pack-leader-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2235,8 +2235,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-rune-priest-skjald-front.jpg?v=38c0df6b8be2",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-rune-priest-skjald-back.jpg?v=c3a383128a49",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-rune-priest-skjald-front.jpg?v=2ac4557c6412",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-rune-priest-skjald-back.jpg?v=ba0317e463f9",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2244,8 +2244,8 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-trapmaster-front.jpg?v=2c47084b6d3e",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-trapmaster-back.jpg?v=334d53d5638d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-trapmaster-front.jpg?v=0a3957b2a7f5",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/datacards/wolf-scout-trapmaster-back.jpg?v=334d0e9123b1",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2689,7 +2689,7 @@
       ],
       "CustomDeck": {
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-frost-weapons-front.jpg?v=2bfb83356303",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-frost-weapons-front.jpg?v=d5adcf49603c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-frost-weapons-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2698,7 +2698,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-runic-charms-front.jpg?v=adf0bf40a1eb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-runic-charms-front.jpg?v=93ea55bb17ef",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-runic-charms-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2707,7 +2707,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-talismanic-trophies-front.jpg?v=c672df407a59",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-talismanic-trophies-front.jpg?v=eebd2e24d5f7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-talismanic-trophies-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2716,7 +2716,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-wolfteeth-necklaces-front.jpg?v=c74103e5c3c2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-wolfteeth-necklaces-front.jpg?v=25391cc69951",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/equipment/wolf-scouts-wolfteeth-necklaces-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2973,7 +2973,7 @@
       ],
       "CustomDeck": {
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-acute-senses-front.jpg?v=7da823853a96",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-acute-senses-front.jpg?v=a8b24f7ca6e2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-acute-senses-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2982,7 +2982,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-counterattack-front.jpg?v=724d681f4edf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-counterattack-front.jpg?v=2dbb87f1dcb3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-counterattack-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2991,7 +2991,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-touched-by-lokyar-front.jpg?v=d25e9f411918",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-touched-by-lokyar-front.jpg?v=d8b270cd5573",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-touched-by-lokyar-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3000,7 +3000,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-transhuman-physiology-front.jpg?v=6697a9cebe4c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-transhuman-physiology-front.jpg?v=560a9816a8b2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/firefight_ploys/wolf-scouts-transhuman-physiology-back.jpg?v=1783538610",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3257,7 +3257,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-cloaked-by-the-storm-front.jpg?v=4cb846aad22c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-cloaked-by-the-storm-front.jpg?v=a0fab472e602",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-cloaked-by-the-storm-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3266,7 +3266,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-savage-fighters-front.jpg?v=b12515d3bfc3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-savage-fighters-front.jpg?v=db318b4b9c8a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-savage-fighters-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3275,7 +3275,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-storms-bite-front.jpg?v=66bfcfe42a00",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-storms-bite-front.jpg?v=95775e9b5962",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-storms-bite-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3284,7 +3284,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-tempestuous-wrath-front.jpg?v=5902e2788a2a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-tempestuous-wrath-front.jpg?v=47b37f7dca05",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wolf-scouts/cards/strategy_ploys/wolf-scouts-tempestuous-wrath-back.jpg?v=1784729916",
           "NumWidth": 1,
           "NumHeight": 1,

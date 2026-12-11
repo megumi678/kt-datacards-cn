@@ -281,8 +281,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/operatives_selection/wyrmblade-operative-selection-front.jpg?v=2cf3cd424465",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/operatives_selection/wyrmblade-operative-selection-back.jpg?v=4bcd0d9f5b14",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/operatives_selection/wyrmblade-operative-selection-front.jpg?v=f24b7b524ca6",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/operatives_selection/wyrmblade-operative-selection-back.jpg?v=2c39de5f3b39",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -347,7 +347,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/faction_rules/wyrmblade-cult-agent-front.jpg?v=6ee2c238a8ef",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/faction_rules/wyrmblade-cult-agent-front.jpg?v=118de38a000a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/faction_rules/wyrmblade-cult-agent-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -356,7 +356,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/faction_rules/wyrmblade-cult-ambush-front.jpg?v=a716d2674e2e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/faction_rules/wyrmblade-cult-ambush-front.jpg?v=29cc4f52714e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/faction_rules/wyrmblade-cult-ambush-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -365,8 +365,8 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/faction_rules/wyrmblade-familiar-territory-front.jpg?v=42442566f628",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/faction_rules/wyrmblade-familiar-territory-back.jpg?v=cff78e8c715a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/faction_rules/wyrmblade-familiar-territory-front.jpg?v=9cfa740cbc5a",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/faction_rules/wyrmblade-familiar-territory-back.jpg?v=beb2534f1ba3",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -580,7 +580,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/kelermorph-front.jpg?v=d99dcd8701d3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/kelermorph-front.jpg?v=1147528931e8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/kelermorph-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -589,8 +589,8 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/locus-front.jpg?v=d8229274b6d9",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/locus-back.jpg?v=9adc9cc1dcf3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/locus-front.jpg?v=f7fe54ea471c",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/locus-back.jpg?v=ec51c3306585",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -598,7 +598,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-gunner-front.jpg?v=c8c9c0d16a2c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-gunner-front.jpg?v=7c93628c81f4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-gunner-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -607,8 +607,8 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-heavy-gunner-front.jpg?v=01dbac4eb54f",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-heavy-gunner-back.jpg?v=4650ee2627df",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-heavy-gunner-front.jpg?v=69027efd7ddc",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-heavy-gunner-back.jpg?v=9d3b57208c0a",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -616,7 +616,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-icon-bearer-front.jpg?v=ed0c180e4490",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-icon-bearer-front.jpg?v=1ca9f77ef3c5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-icon-bearer-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -625,8 +625,8 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-leader-front.jpg?v=c244e04f85b4",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-leader-back.jpg?v=be09deb56092",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-leader-front.jpg?v=62bb58c66e17",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-leader-back.jpg?v=39b39107c278",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -634,7 +634,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-warrior-front.jpg?v=b328469af1d5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-warrior-front.jpg?v=c401ae55451b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/neophyte-warrior-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -643,8 +643,8 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/sanctus-sniper-front.jpg?v=073709b851bb",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/sanctus-sniper-back.jpg?v=6224d0641e7a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/sanctus-sniper-front.jpg?v=997f9a338e99",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/sanctus-sniper-back.jpg?v=e2c1902cd126",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -652,8 +652,8 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/sanctus-talon-front.jpg?v=3a3cad223da7",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/sanctus-talon-back.jpg?v=5c4221ece92f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/sanctus-talon-front.jpg?v=1f5a4fab534b",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/datacards/sanctus-talon-back.jpg?v=82faaab2cfe3",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1144,7 +1144,7 @@
       ],
       "CustomDeck": {
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-blasting-charges-front.jpg?v=5f69ea888955",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-blasting-charges-front.jpg?v=f0d94b8238a8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-blasting-charges-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1153,7 +1153,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-cult-knives-front.jpg?v=503997162a4e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-cult-knives-front.jpg?v=855af68417fa",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-cult-knives-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1162,7 +1162,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-explosive-traps-front.jpg?v=09c02d2f8ad8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-explosive-traps-front.jpg?v=7c40667ff12d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-explosive-traps-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1171,7 +1171,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-spotlights-front.jpg?v=e30b6e7893b4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-spotlights-front.jpg?v=f186e32fa15f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/equipment/wyrmblade-spotlights-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1428,7 +1428,7 @@
       ],
       "CustomDeck": {
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-a-plan-generations-in-front.jpg?v=7d2e0b12e135",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-a-plan-generations-in-front.jpg?v=093ebad0e403",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-a-plan-generations-in-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1437,7 +1437,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-coiled-serpent-front.jpg?v=ba6888348fb2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-coiled-serpent-front.jpg?v=72cfcc183af0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-coiled-serpent-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1446,7 +1446,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-slink-into-darkness-front.jpg?v=24be468e2c9d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-slink-into-darkness-front.jpg?v=4e73efcccb8e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-slink-into-darkness-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1455,7 +1455,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-unquestioning-loyalty-front.jpg?v=15a80fc307c3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-unquestioning-loyalty-front.jpg?v=24355e9fefdb",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/firefight_ploys/wyrmblade-unquestioning-loyalty-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1712,7 +1712,7 @@
       ],
       "CustomDeck": {
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-crossfire-front.jpg?v=a49f9aa77ef4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-crossfire-front.jpg?v=f11d3282b2cb",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-crossfire-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1721,7 +1721,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-divert-and-disappear-front.jpg?v=f265da0782cc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-divert-and-disappear-front.jpg?v=55bdbc307647",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-divert-and-disappear-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1730,7 +1730,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-one-with-the-shadows-front.jpg?v=800cb0e39a49",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-one-with-the-shadows-front.jpg?v=12900870c56c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-one-with-the-shadows-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1739,7 +1739,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-the-day-is-at-hand-front.jpg?v=30aac467b619",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-the-day-is-at-hand-front.jpg?v=75f143e3480a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wyrmblade/cards/strategy_ploys/wyrmblade-the-day-is-at-hand-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,

@@ -978,8 +978,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/operatives_selection/tempestus-aquilons-operative-selection-front.jpg?v=70bbb0531373",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/operatives_selection/tempestus-aquilons-operative-selection-back.jpg?v=74e6659c5e9c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/operatives_selection/tempestus-aquilons-operative-selection-front.jpg?v=d799d6fc16b6",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/operatives_selection/tempestus-aquilons-operative-selection-back.jpg?v=bef84ec56877",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1043,8 +1043,8 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/faction_rules/tempestus-aquilons-drop-insertion-front.jpg?v=f7b89f8338a1",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/faction_rules/tempestus-aquilons-drop-insertion-back.jpg?v=5e3abd30d6cb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/faction_rules/tempestus-aquilons-drop-insertion-front.jpg?v=698a1379fde9",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/faction_rules/tempestus-aquilons-drop-insertion-back.jpg?v=41501bb48b29",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1052,7 +1052,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/faction_rules/tempestus-aquilons-gravchute-front.jpg?v=67c64bc5c132",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/faction_rules/tempestus-aquilons-gravchute-front.jpg?v=7e57510875d3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/faction_rules/tempestus-aquilons-gravchute-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1210,7 +1210,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/token_guide/tempestus-aquilons-token-guide-front.jpg?v=89f5bdb8ee9b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/token_guide/tempestus-aquilons-token-guide-front.jpg?v=0a184d0a7104",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/token_guide/tempestus-aquilons-token-guide-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1281,7 +1281,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-grenadier-front.jpg?v=196275b5e388",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-grenadier-front.jpg?v=1958e76712a8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-grenadier-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1290,7 +1290,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-gunfighter-front.jpg?v=4c2131542d9e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-gunfighter-front.jpg?v=2c5ed8331638",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-gunfighter-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1299,7 +1299,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-gunner-front.jpg?v=ec5ce48a2d73",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-gunner-front.jpg?v=8d42e7aa86bd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-gunner-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1308,7 +1308,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-marksman-front.jpg?v=3c61d0116ed1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-marksman-front.jpg?v=7276e78b4f0d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-marksman-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1317,7 +1317,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-precursor-front.jpg?v=307fa13e9eed",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-precursor-front.jpg?v=e03ccb733774",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-precursor-back.jpg?v=1784729915",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1326,7 +1326,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-servosentry-front.jpg?v=3c6182ccbdbd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-servosentry-front.jpg?v=fd9c916eda48",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-servosentry-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1335,8 +1335,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-tempestor-front.jpg?v=836826575e1a",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-tempestor-back.jpg?v=843f2facf367",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-tempestor-front.jpg?v=f12641c8295f",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-tempestor-back.jpg?v=50192a94a691",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1344,7 +1344,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-trooper-front.jpg?v=55891dcb85b9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-trooper-front.jpg?v=69aacba76937",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/datacards/aquilon-trooper-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1789,7 +1789,7 @@
       ],
       "CustomDeck": {
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-combat-stimms-front.jpg?v=10b6f538be52",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-combat-stimms-front.jpg?v=097fdb0fa049",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-combat-stimms-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1798,7 +1798,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-drop-augury-front.jpg?v=046bbd042664",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-drop-augury-front.jpg?v=4888e14ac109",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-drop-augury-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1807,7 +1807,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-remote-overseer-front.jpg?v=0da0f7f6ed56",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-remote-overseer-front.jpg?v=05a8e1d6d39f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-remote-overseer-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1816,7 +1816,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-tempestus-daggers-front.jpg?v=11cb142bcda2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-tempestus-daggers-front.jpg?v=8350e7f9c188",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/equipment/tempestus-aquilons-tempestus-daggers-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2073,7 +2073,7 @@
       ],
       "CustomDeck": {
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-adjust-coordinates-front.jpg?v=09723d4080c6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-adjust-coordinates-front.jpg?v=cd4f9690123d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-adjust-coordinates-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2082,7 +2082,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-hot-drop-front.jpg?v=81a0448041d3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-hot-drop-front.jpg?v=3e7a0414ba00",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-hot-drop-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2091,7 +2091,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-progena-front.jpg?v=357b6951504e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-progena-front.jpg?v=f197a6ab37f4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-progena-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2100,7 +2100,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-tempestus-exemplars-front.jpg?v=e68f3cabdf61",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-tempestus-exemplars-front.jpg?v=65cc3179813f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/firefight_ploys/tempestus-aquilons-tempestus-exemplars-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2357,7 +2357,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-drop-and-secure-front.jpg?v=7b0881db886c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-drop-and-secure-front.jpg?v=a3530d9edbee",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-drop-and-secure-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2366,7 +2366,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-eye-above-front.jpg?v=ac6e77038a35",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-eye-above-front.jpg?v=aeca2196a67f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-eye-above-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2375,7 +2375,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-maintain-momentum-front.jpg?v=ac4537c8c002",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-maintain-momentum-front.jpg?v=8ead1a2f4900",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-maintain-momentum-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2384,7 +2384,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-sudden-offensive-front.jpg?v=02ada315e938",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-sudden-offensive-front.jpg?v=251f6f2fae0b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/tempestus-aquilons/cards/strategy_ploys/tempestus-aquilons-sudden-offensive-back.jpg?v=1783538417",
           "NumWidth": 1,
           "NumHeight": 1,

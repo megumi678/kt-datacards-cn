@@ -1728,8 +1728,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/operatives_selection/legionaries-operative-selection-front.jpg?v=d9ed14c38e9c",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/operatives_selection/legionaries-operative-selection-back.jpg?v=9af082dcdecf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/operatives_selection/legionaries-operative-selection-front.jpg?v=292504391598",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/operatives_selection/legionaries-operative-selection-back.jpg?v=79d86a96b6db",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1798,7 +1798,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-astartes-front.jpg?v=150b7c6fb4ca",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-astartes-front.jpg?v=593759a4b203",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-astartes-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1807,7 +1807,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card1-front.jpg?v=c178d39ef13f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card1-front.jpg?v=4f1ca74313cf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card1-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1816,7 +1816,7 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card2-front.jpg?v=77b5648bcd11",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card2-front.jpg?v=abf1a5d53ec3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card2-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1825,7 +1825,7 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card3-front.jpg?v=4c24cba69112",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card3-front.jpg?v=482880a36283",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card3-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1834,7 +1834,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card4-front.jpg?v=a0b7bb59a1e1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card4-front.jpg?v=284774df57ca",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card4-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1843,7 +1843,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card5-front.jpg?v=0d855ceac349",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card5-front.jpg?v=7256d6245893",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card5-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1852,7 +1852,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card6-front.jpg?v=f1ad5c0fed10",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card6-front.jpg?v=ce7ace4e8ef8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/faction_rules/legionaries-marks-of-chaos-card6-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2245,7 +2245,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/token_guide/legionaries-token-guide-front.jpg?v=154bde9b50b3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/token_guide/legionaries-token-guide-front.jpg?v=c4a50db1babe",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/token_guide/legionaries-token-guide-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2318,7 +2318,7 @@
       ],
       "CustomDeck": {
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-anointed-front.jpg?v=ce735f30ef74",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-anointed-front.jpg?v=ea8c302ef882",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-anointed-back.jpg?v=1784729911",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2327,7 +2327,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-aspiring-champion-front.jpg?v=94d6f681146f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-aspiring-champion-front.jpg?v=6a7fef29cf61",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-aspiring-champion-back.jpg?v=1783538193",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2336,7 +2336,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-balefire-acolyte-front.jpg?v=76ad2e2e8730",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-balefire-acolyte-front.jpg?v=d7935b1f8703",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-balefire-acolyte-back.jpg?v=1783538193",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2345,7 +2345,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-butcher-front.jpg?v=6d110aa9f9e3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-butcher-front.jpg?v=9a5652a48015",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-butcher-back.jpg?v=1783538193",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2354,7 +2354,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-chosen-front.jpg?v=819983d8bf3f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-chosen-front.jpg?v=1f578d8c3210",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-chosen-back.jpg?v=1783538193",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2363,7 +2363,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-gunner-front.jpg?v=7a0cb1db7213",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-gunner-front.jpg?v=7fed4d86918e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-gunner-back.jpg?v=1783538193",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2372,7 +2372,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-heavy-gunner-front.jpg?v=10dfd5358b5a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-heavy-gunner-front.jpg?v=75ba25783e67",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-heavy-gunner-back.jpg?v=1783538193",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2381,7 +2381,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-icon-bearer-front.jpg?v=f978ec1e015a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-icon-bearer-front.jpg?v=a2da97f962d5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-icon-bearer-back.jpg?v=1783538193",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2390,8 +2390,8 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-shrivetalon-front.jpg?v=f6c1eea8f05f",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-shrivetalon-back.jpg?v=1e5dd3fb127f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-shrivetalon-front.jpg?v=85c76eb2b05c",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-shrivetalon-back.jpg?v=7e1d4611b0a4",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2399,7 +2399,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-warrior-front.jpg?v=b6d3108a3181",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-warrior-front.jpg?v=e1b9358056c8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/datacards/legionary-warrior-back.jpg?v=1783538193",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2938,7 +2938,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-chaos-talismans-front.jpg?v=609ced14122d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-chaos-talismans-front.jpg?v=d4c85f82d1c9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-chaos-talismans-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2947,7 +2947,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-malefic-blades-front.jpg?v=97556a258b87",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-malefic-blades-front.jpg?v=b4ed3bda624b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-malefic-blades-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2956,7 +2956,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-tainted-rounds-front.jpg?v=4294b9cc36ab",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-tainted-rounds-front.jpg?v=51486d358db4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-tainted-rounds-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2965,7 +2965,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-warded-armour-front.jpg?v=c6f8ba6f68d2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-warded-armour-front.jpg?v=ce93cbdcbd48",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/equipment/legionaries-warded-armour-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3222,7 +3222,7 @@
       ],
       "CustomDeck": {
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-malignant-aura-front.jpg?v=3fe7fae6e71f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-malignant-aura-front.jpg?v=10afbbed8eb0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-malignant-aura-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3231,7 +3231,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-mutability-and-change-front.jpg?v=8c2d30514895",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-mutability-and-change-front.jpg?v=7f50a38a18e7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-mutability-and-change-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3240,7 +3240,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-sickening-captivation-front.jpg?v=e7f7e7c7a6cb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-sickening-captivation-front.jpg?v=157e0ef170d1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-sickening-captivation-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3249,7 +3249,7 @@
           "Type": 0
         },
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-unending-bloodshed-front.jpg?v=e453855e2c74",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-unending-bloodshed-front.jpg?v=97254282b193",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/firefight_ploys/legionaries-unending-bloodshed-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3506,7 +3506,7 @@
       ],
       "CustomDeck": {
         "1028": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-blood-for-the-blood-god-front.jpg?v=5c3442447eec",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-blood-for-the-blood-god-front.jpg?v=3904e750baab",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-blood-for-the-blood-god-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3515,7 +3515,7 @@
           "Type": 0
         },
         "1029": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-fickle-fates-front.jpg?v=eda8705b1b9f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-fickle-fates-front.jpg?v=850b5b9616a6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-fickle-fates-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3524,7 +3524,7 @@
           "Type": 0
         },
         "1030": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-implacable-front.jpg?v=9e3684c44884",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-implacable-front.jpg?v=ffcb92df4037",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-implacable-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3533,7 +3533,7 @@
           "Type": 0
         },
         "1031": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-quicksilver-speed-front.jpg?v=3be2b272f510",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-quicksilver-speed-front.jpg?v=444fa82295d8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/legionaries/cards/strategy_ploys/legionaries-quicksilver-speed-back.jpg?v=1783538195",
           "NumWidth": 1,
           "NumHeight": 1,

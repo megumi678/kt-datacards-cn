@@ -2928,7 +2928,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/operatives_selection/exodite-dragon-masters-operative-selection-front.jpg?v=ffe111789887",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/operatives_selection/exodite-dragon-masters-operative-selection-front.jpg?v=b94e0b160a5a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/operatives_selection/exodite-dragon-masters-operative-selection-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3011,7 +3011,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-bladed-stance-front.jpg?v=3597106d4b77",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-bladed-stance-front.jpg?v=6797d5f9e0e5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-bladed-stance-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3020,7 +3020,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-cleansing-of-the-pale-moon-front.jpg?v=afbb9037ddbf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-cleansing-of-the-pale-moon-front.jpg?v=139b5fa8e57d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-cleansing-of-the-pale-moon-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3029,8 +3029,8 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-draconic-cavalry-tactics-front.jpg?v=594c620683da",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-draconic-cavalry-tactics-back.jpg?v=78049d832a1e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-draconic-cavalry-tactics-front.jpg?v=fc32f91d1d86",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-draconic-cavalry-tactics-back.jpg?v=4ac61e206ef0",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -3038,8 +3038,8 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-drakesteed-agility-front.jpg?v=1810c5cd890a",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-drakesteed-agility-back.jpg?v=f302b829c567",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-drakesteed-agility-front.jpg?v=8f6f15682a0b",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-drakesteed-agility-back.jpg?v=865c6b054d47",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -3047,7 +3047,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-earthen-wrath-front.jpg?v=9772ba17a831",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-earthen-wrath-front.jpg?v=118e615f4349",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-earthen-wrath-back.jpg?v=1785001925",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3056,7 +3056,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-elusive-phantasm-front.jpg?v=825a129d42cf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-elusive-phantasm-front.jpg?v=d9135ff9268d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-elusive-phantasm-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3065,7 +3065,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-fated-shot-front.jpg?v=c90bd59e5fc0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-fated-shot-front.jpg?v=32b858e5586d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-fated-shot-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3074,7 +3074,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-focused-reflection-front.jpg?v=441d149a89a8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-focused-reflection-front.jpg?v=8ba3a9500590",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-focused-reflection-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3083,7 +3083,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-friendly-operative-has-speed-4-you-can-retain-front.jpg?v=c7907af857fa",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-friendly-operative-has-speed-4-you-can-retain-front.jpg?v=089200875eb7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-friendly-operative-has-speed-4-you-can-retain-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3092,7 +3092,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-gloaming-mantle-front.jpg?v=e7d7b36fcb62",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-gloaming-mantle-front.jpg?v=fefb1a25483c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-gloaming-mantle-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3101,7 +3101,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-mercurial-speed-front.jpg?v=352e120c85ef",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-mercurial-speed-front.jpg?v=d35b22af931f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-mercurial-speed-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3110,7 +3110,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-moonsong-cull-front.jpg?v=7e32fcad8bb8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-moonsong-cull-front.jpg?v=46dbcb7ecb39",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-moonsong-cull-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3119,7 +3119,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-nexus-sentinel-front.jpg?v=db0509a65d05",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-nexus-sentinel-front.jpg?v=bfaefa02dc98",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-nexus-sentinel-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3128,7 +3128,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-nomad-executioner-front.jpg?v=c429fcbdb1e3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-nomad-executioner-front.jpg?v=ae2dc88cc3c5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-nomad-executioner-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3137,7 +3137,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-pivot-the-active-operative-up-to-45-this-front.jpg?v=3b5ce07cf9b6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-pivot-the-active-operative-up-to-45-this-front.jpg?v=0807af6b0d40",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-pivot-the-active-operative-up-to-45-this-back.jpg?v=1785001925",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3146,7 +3146,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-sow-the-seeds-front.jpg?v=1bdb360ae561",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-sow-the-seeds-front.jpg?v=786141bd8bb0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-sow-the-seeds-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3155,7 +3155,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-speartip-of-the-clan-front.jpg?v=036da51ea1c1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-speartip-of-the-clan-front.jpg?v=18eb05cf5178",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-speartip-of-the-clan-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3164,7 +3164,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-spectral-nimbus-front.jpg?v=94530d27e0a6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-spectral-nimbus-front.jpg?v=27ff8c409db4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-spectral-nimbus-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3173,8 +3173,8 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-wails-of-the-world-front.jpg?v=6dd36242840f",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-wails-of-the-world-back.jpg?v=d19d72fe48f9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-wails-of-the-world-front.jpg?v=78a94b18f70a",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-wails-of-the-world-back.jpg?v=d51638923a4f",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -3182,7 +3182,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-winds-grace-front.jpg?v=773c1a7f9bc0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-winds-grace-front.jpg?v=fe717ea73bdc",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/faction_rules/exodite-dragon-masters-winds-grace-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4186,7 +4186,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/token_guide/exodite-dragon-masters-token-guide-front.jpg?v=98c50dcb4f82",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/token_guide/exodite-dragon-masters-token-guide-front.jpg?v=be7286d7c8f0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/token_guide/exodite-dragon-masters-token-guide-back.jpg?v=1785001925",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4253,7 +4253,7 @@
       ],
       "CustomDeck": {
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/dragon-master-clanblade-front.jpg?v=ff847b00b673",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/dragon-master-clanblade-front.jpg?v=117e17026011",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/dragon-master-clanblade-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4262,7 +4262,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/dragon-master-leystalker-front.jpg?v=4edc46887ae1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/dragon-master-leystalker-front.jpg?v=388def85f2c4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/dragon-master-leystalker-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4271,8 +4271,8 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/dragon-master-stonesinger-front.jpg?v=db7d8db977be",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/dragon-master-stonesinger-back.jpg?v=fdaa319a16b2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/dragon-master-stonesinger-front.jpg?v=cc699625df63",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/dragon-master-stonesinger-back.jpg?v=0b23a50409d5",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -4280,7 +4280,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/drakolithe-front.jpg?v=3441c8287580",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/drakolithe-front.jpg?v=2a96bd0f0ee0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/datacards/drakolithe-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4537,7 +4537,7 @@
       ],
       "CustomDeck": {
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-clan-talismans-front.jpg?v=f446a4a79755",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-clan-talismans-front.jpg?v=0a710e502914",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-clan-talismans-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4546,7 +4546,7 @@
           "Type": 0
         },
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-dragonscale-mesh-front.jpg?v=b8ae26a9f6b4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-dragonscale-mesh-front.jpg?v=b4501802c666",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-dragonscale-mesh-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4555,7 +4555,7 @@
           "Type": 0
         },
         "1028": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-lileathan-crystal-matrices-front.jpg?v=6eec456a26f9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-lileathan-crystal-matrices-front.jpg?v=f825d7118615",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-lileathan-crystal-matrices-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4564,7 +4564,7 @@
           "Type": 0
         },
         "1029": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-spirit-stones-front.jpg?v=c4891d7e8f76",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-spirit-stones-front.jpg?v=635a6e2b0074",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/equipment/exodite-dragon-masters-spirit-stones-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4821,7 +4821,7 @@
       ],
       "CustomDeck": {
         "1030": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-feral-hunger-front.jpg?v=7b4a9f17eb07",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-feral-hunger-front.jpg?v=e225014888f4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-feral-hunger-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4830,7 +4830,7 @@
           "Type": 0
         },
         "1031": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-leap-front.jpg?v=70eadf877bc6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-leap-front.jpg?v=7af304670669",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-leap-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4839,7 +4839,7 @@
           "Type": 0
         },
         "1032": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-riding-mastery-front.jpg?v=0e803f9039e3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-riding-mastery-front.jpg?v=279c8c233355",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-riding-mastery-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4848,7 +4848,7 @@
           "Type": 0
         },
         "1033": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-survivalist-spirit-front.jpg?v=24918e53cabe",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-survivalist-spirit-front.jpg?v=0ff05c254a17",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/firefight_ploys/exodite-dragon-masters-survivalist-spirit-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -5105,7 +5105,7 @@
       ],
       "CustomDeck": {
         "1034": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-draconic-fury-front.jpg?v=8c16e1748af8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-draconic-fury-front.jpg?v=9a633c8958f9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-draconic-fury-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -5114,7 +5114,7 @@
           "Type": 0
         },
         "1035": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-ride-them-down-front.jpg?v=b3d74db03421",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-ride-them-down-front.jpg?v=5106f9a04581",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-ride-them-down-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -5123,7 +5123,7 @@
           "Type": 0
         },
         "1036": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-sinuous-flux-front.jpg?v=47b181e28b25",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-sinuous-flux-front.jpg?v=82c605de0e34",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-sinuous-flux-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -5132,7 +5132,7 @@
           "Type": 0
         },
         "1037": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-wind-swift-precision-front.jpg?v=a1a4e1cfe5f5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-wind-swift-precision-front.jpg?v=5059e3babd64",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/exodite-dragon-masters/cards/strategy_ploys/exodite-dragon-masters-wind-swift-precision-back.jpg?v=1784731095",
           "NumWidth": 1,
           "NumHeight": 1,

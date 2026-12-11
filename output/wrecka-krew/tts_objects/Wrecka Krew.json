@@ -2030,7 +2030,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/operatives_selection/wrecka-krew-operative-selection-front.jpg?v=733c878b4ca7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/operatives_selection/wrecka-krew-operative-selection-front.jpg?v=c4a9011f9d41",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/operatives_selection/wrecka-krew-operative-selection-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2095,7 +2095,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/faction_rules/wrecka-krew-tanked-up-front.jpg?v=93f9b242c2bc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/faction_rules/wrecka-krew-tanked-up-front.jpg?v=aeb9c61f17b9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/faction_rules/wrecka-krew-tanked-up-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2104,7 +2104,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/faction_rules/wrecka-krew-wrecka-rampage-front.jpg?v=2b8812423648",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/faction_rules/wrecka-krew-wrecka-rampage-front.jpg?v=cbb5e951f6f5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/faction_rules/wrecka-krew-wrecka-rampage-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2262,7 +2262,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/token_guide/wrecka-krew-token-guide-front.jpg?v=904d46e94808",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/token_guide/wrecka-krew-token-guide-front.jpg?v=38b0816c1115",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/token_guide/wrecka-krew-token-guide-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2332,7 +2332,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/breaka-boy-demolisha-front.jpg?v=2e8c3e10285b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/breaka-boy-demolisha-front.jpg?v=a3e437081504",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/breaka-boy-demolisha-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2341,7 +2341,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/breaka-boy-fighter-front.jpg?v=6ad42e7086ac",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/breaka-boy-fighter-front.jpg?v=a003960f9f18",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/breaka-boy-fighter-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2350,7 +2350,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/breaka-boy-krusha-front.jpg?v=5ebbf6e101d8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/breaka-boy-krusha-front.jpg?v=5b5aa158bcf2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/breaka-boy-krusha-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2359,7 +2359,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/tankbusta-gunner-front.jpg?v=b9a3d6537721",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/tankbusta-gunner-front.jpg?v=30f615285382",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/tankbusta-gunner-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2368,7 +2368,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/tankbusta-rokkiteer-front.jpg?v=06aa9950f8cc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/tankbusta-rokkiteer-front.jpg?v=fbc7e34f15f0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/tankbusta-rokkiteer-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2377,7 +2377,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/wrecka-bomb-squig-front.jpg?v=5469c2e6fdfc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/wrecka-bomb-squig-front.jpg?v=9f4e8754feaa",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/wrecka-bomb-squig-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2386,7 +2386,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/wrecka-boss-nob-front.jpg?v=4675d30d49ab",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/wrecka-boss-nob-front.jpg?v=e3cb41dd2556",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/datacards/wrecka-boss-nob-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2784,7 +2784,7 @@
       ],
       "CustomDeck": {
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-drill-rokkits-front.jpg?v=cbb3c0105e78",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-drill-rokkits-front.jpg?v=936eeb15b532",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-drill-rokkits-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2793,7 +2793,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-engine-oil-front.jpg?v=3a98a3da6279",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-engine-oil-front.jpg?v=6ea52cc222b1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-engine-oil-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2802,7 +2802,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-extra-armour-front.jpg?v=e2666b8ddb82",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-extra-armour-front.jpg?v=e6231ca51410",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-extra-armour-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2811,7 +2811,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-glyphs-front.jpg?v=d97a1e089c4f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-glyphs-front.jpg?v=b2e329c4a192",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/equipment/wrecka-krew-glyphs-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3068,7 +3068,7 @@
       ],
       "CustomDeck": {
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-demolition-job-front.jpg?v=febcfc705a7e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-demolition-job-front.jpg?v=7c7b48590c11",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-demolition-job-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3077,7 +3077,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-just-a-scratch-front.jpg?v=53eeab13cd0b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-just-a-scratch-front.jpg?v=ef94a25633c4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-just-a-scratch-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3086,7 +3086,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-kaboom-front.jpg?v=aa45bac51db3",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-kaboom-front.jpg?v=513fce0c7c9c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-kaboom-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3095,7 +3095,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-proppa-scrap-front.jpg?v=92628625cf54",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-proppa-scrap-front.jpg?v=d3567f87e4aa",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/firefight_ploys/wrecka-krew-proppa-scrap-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3352,7 +3352,7 @@
       ],
       "CustomDeck": {
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-amped-up-front.jpg?v=786859ac3c64",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-amped-up-front.jpg?v=317865ee1fda",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-amped-up-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3361,7 +3361,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-destruction-front.jpg?v=c6d3ae885d5d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-destruction-front.jpg?v=db6a4a76b7e0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-destruction-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3370,7 +3370,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-tuff-gitz-front.jpg?v=76f9e2905bf5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-tuff-gitz-front.jpg?v=c4ccdb1a87fd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-tuff-gitz-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3379,7 +3379,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-waaagh-front.jpg?v=64344549e797",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-waaagh-front.jpg?v=efe4e603700a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/wrecka-krew/cards/strategy_ploys/wrecka-krew-waaagh-back.jpg?v=1783538609",
           "NumWidth": 1,
           "NumHeight": 1,

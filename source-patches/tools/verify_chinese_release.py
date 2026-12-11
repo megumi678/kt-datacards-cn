@@ -88,6 +88,9 @@ self={setName=function(_) end,setDescription=function(_) end,createButton=functi
     assert xml.count('id="team_')==len(index)
     for entry in index.values():
         assert entry['name'] in xml
+    ordered = sorted(index.items(), key=lambda item: (item[1].get('sort_key', item[0]), item[0]))
+    positions = [xml.index('>' + entry['name'] + '</Button>') for _, entry in ordered]
+    assert positions == sorted(positions), 'Menu order does not match pinyin sort keys'
     for i in range(1,len(index)+1):
         lua.globals().spawnerChooseTeam(to_lua({'color':'White'}),None,f'team_{i}')
     assert len(spawned)==len(index)

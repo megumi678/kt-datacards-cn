@@ -1878,7 +1878,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/operatives_selection/mandrakes-operative-selection-front.jpg?v=6d6a54631100",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/operatives_selection/mandrakes-operative-selection-front.jpg?v=48dc9f86fccd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/operatives_selection/mandrakes-operative-selection-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1945,7 +1945,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-shadow-passage-front.jpg?v=59929df1aed6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-shadow-passage-front.jpg?v=4a01cd1d9da3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-shadow-passage-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1954,7 +1954,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-soulstrike-front.jpg?v=408a5472f5a7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-soulstrike-front.jpg?v=ab9fd51cc9e7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-soulstrike-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1963,7 +1963,7 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-umbral-entities-front.jpg?v=d911062afa49",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-umbral-entities-front.jpg?v=f4cc04bea51d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-umbral-entities-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1972,7 +1972,7 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-within-shadow-front.jpg?v=9533b7ab4d86",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-within-shadow-front.jpg?v=35554d86e2cc",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/faction_rules/mandrakes-within-shadow-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2224,7 +2224,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/token_guide/mandrakes-token-guide-front.jpg?v=b922aef6c86c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/token_guide/mandrakes-token-guide-front.jpg?v=a975cba0699e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/token_guide/mandrakes-token-guide-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2293,8 +2293,8 @@
       ],
       "CustomDeck": {
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-abyssal-front.jpg?v=d9871a77d113",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-abyssal-back.jpg?v=abd96dcac634",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-abyssal-front.jpg?v=0f212130cb58",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-abyssal-back.jpg?v=806377d9f9db",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2302,7 +2302,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-chooser-of-the-flesh-front.jpg?v=4d59f8135e4c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-chooser-of-the-flesh-front.jpg?v=4a2a63a81b36",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-chooser-of-the-flesh-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2311,8 +2311,8 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-dirgemaw-front.jpg?v=5cffae0624d0",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-dirgemaw-back.jpg?v=b7ea60d8eafa",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-dirgemaw-front.jpg?v=ea795fcc56c4",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-dirgemaw-back.jpg?v=71287bdbcf18",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2320,7 +2320,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-nightfiend-front.jpg?v=ae12c9f54c7e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-nightfiend-front.jpg?v=31126e19257f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-nightfiend-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2329,8 +2329,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-shadeweaver-front.jpg?v=f38a853c4578",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-shadeweaver-back.jpg?v=0a3aaca41242",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-shadeweaver-front.jpg?v=edbf812204f1",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-shadeweaver-back.jpg?v=600e6345e9e3",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2338,7 +2338,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-warrior-front.jpg?v=c534c3711500",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-warrior-front.jpg?v=36832ec22cf7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/datacards/mandrake-warrior-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2689,7 +2689,7 @@
       ],
       "CustomDeck": {
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-bone-darts-front.jpg?v=8554f4d364f8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-bone-darts-front.jpg?v=be6d59de0d8e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-bone-darts-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2698,7 +2698,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-chain-snare-front.jpg?v=24fe9f28aa9c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-chain-snare-front.jpg?v=d38b56b48f00",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-chain-snare-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2707,7 +2707,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-shadow-glyph-front.jpg?v=4fa15e8f17a9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-shadow-glyph-front.jpg?v=d9557ccf0771",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-shadow-glyph-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2716,7 +2716,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-soul-gem-front.jpg?v=9c4ebc8db1d0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-soul-gem-front.jpg?v=4739d69033aa",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/equipment/mandrakes-soul-gem-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2973,7 +2973,7 @@
       ],
       "CustomDeck": {
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-nowhere-to-hide-front.jpg?v=b1f8486bd724",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-nowhere-to-hide-front.jpg?v=434982f286e1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-nowhere-to-hide-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2982,7 +2982,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-shadows-bite-front.jpg?v=1e22c93d7ae8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-shadows-bite-front.jpg?v=549d69061375",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-shadows-bite-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2991,7 +2991,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-slither-out-of-sight-front.jpg?v=0429c609b3cd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-slither-out-of-sight-front.jpg?v=854ff384760c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-slither-out-of-sight-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3000,7 +3000,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-soul-feast-front.jpg?v=c6dc0039df3e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-soul-feast-front.jpg?v=a101b127f943",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/firefight_ploys/mandrakes-soul-feast-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3257,7 +3257,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-blade-in-the-dark-front.jpg?v=63e12d0876ca",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-blade-in-the-dark-front.jpg?v=2b96515570ea",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-blade-in-the-dark-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3266,7 +3266,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-creeping-horror-front.jpg?v=e61d8418e9ba",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-creeping-horror-front.jpg?v=fe06c26732ba",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-creeping-horror-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3275,7 +3275,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-gloaming-shroud-front.jpg?v=63b5183edd21",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-gloaming-shroud-front.jpg?v=e664453f51b0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-gloaming-shroud-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3284,7 +3284,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-inescapable-nightmare-front.jpg?v=825e8de74d44",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-inescapable-nightmare-front.jpg?v=20b8dff4e600",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/mandrakes/cards/strategy_ploys/mandrakes-inescapable-nightmare-back.jpg?v=1783538151",
           "NumWidth": 1,
           "NumHeight": 1,

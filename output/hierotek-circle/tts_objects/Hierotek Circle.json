@@ -2328,8 +2328,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/operatives_selection/hierotek-circle-operative-selection-front.jpg?v=611e78b556e4",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/operatives_selection/hierotek-circle-operative-selection-back.jpg?v=eaf72b889756",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/operatives_selection/hierotek-circle-operative-selection-front.jpg?v=dd0c600f761c",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/operatives_selection/hierotek-circle-operative-selection-back.jpg?v=065fcd0284fc",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2394,7 +2394,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/faction_rules/hierotek-circle-living-metal-front.jpg?v=6be19ee6bf2a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/faction_rules/hierotek-circle-living-metal-front.jpg?v=ccf7572fc939",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/faction_rules/hierotek-circle-living-metal-back.jpg?v=1784729910",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2403,7 +2403,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/faction_rules/hierotek-circle-magnify-front.jpg?v=989f02ff3523",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/faction_rules/hierotek-circle-magnify-front.jpg?v=5a7957be55f1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/faction_rules/hierotek-circle-magnify-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2412,8 +2412,8 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/faction_rules/hierotek-circle-reanimation-protocols-front.jpg?v=acdcf0ed8351",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/faction_rules/hierotek-circle-reanimation-protocols-back.jpg?v=433d852723d8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/faction_rules/hierotek-circle-reanimation-protocols-front.jpg?v=fc9789f6381e",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/faction_rules/hierotek-circle-reanimation-protocols-back.jpg?v=1bff6c96c3b8",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2617,7 +2617,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/token_guide/hierotek-circle-token-guide-front.jpg?v=ab302868e0dc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/token_guide/hierotek-circle-token-guide-front.jpg?v=26e310a19c2b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/token_guide/hierotek-circle-token-guide-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2695,7 +2695,7 @@
       ],
       "CustomDeck": {
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/apprentek-front.jpg?v=2f2a4b86f7d9",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/apprentek-front.jpg?v=6ef503b6dbef",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/apprentek-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2704,7 +2704,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/chronomancer-card1-front.jpg?v=a9017a2f5c69",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/chronomancer-card1-front.jpg?v=0e39445c6c84",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/chronomancer-card1-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2713,7 +2713,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/chronomancer-card2-front.jpg?v=999c04e4d055",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/chronomancer-card2-front.jpg?v=51c9fde4f0ce",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/chronomancer-card2-back.jpg?v=1784729910",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2722,7 +2722,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/chronomancer-card3-front.jpg?v=417671f67468",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/chronomancer-card3-front.jpg?v=d5813fc9e0d5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/chronomancer-card3-back.jpg?v=1784729910",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2731,7 +2731,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/deathmark-front.jpg?v=0b12d97083b0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/deathmark-front.jpg?v=432f4c4be2e0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/deathmark-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2740,8 +2740,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/immortal-despotek-front.jpg?v=eab3c4cf3ce6",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/immortal-despotek-back.jpg?v=f855606df13a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/immortal-despotek-front.jpg?v=f688c51b982c",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/immortal-despotek-back.jpg?v=d4d3dd12a153",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2749,7 +2749,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/immortal-guardian-front.jpg?v=2c5b8a762a86",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/immortal-guardian-front.jpg?v=2efb32c416c9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/immortal-guardian-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2758,7 +2758,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/plasmacyte-accelerator-front.jpg?v=09dca96640cf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/plasmacyte-accelerator-front.jpg?v=8aa27f0b6d69",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/plasmacyte-accelerator-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2767,8 +2767,8 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/plasmacyte-reanimator-front.jpg?v=02c1294e6301",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/plasmacyte-reanimator-back.jpg?v=79a842d0fc7d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/plasmacyte-reanimator-front.jpg?v=7dc37366e247",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/plasmacyte-reanimator-back.jpg?v=66579ce1d738",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2776,7 +2776,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/psychomancer-card1-front.jpg?v=0b5e5869fbc5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/psychomancer-card1-front.jpg?v=1413ba71b462",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/psychomancer-card1-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2785,7 +2785,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/psychomancer-card2-front.jpg?v=ced3a460a5d1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/psychomancer-card2-front.jpg?v=51a1d15ad865",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/psychomancer-card2-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2794,7 +2794,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/psychomancer-card3-front.jpg?v=51abead4eeda",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/psychomancer-card3-front.jpg?v=9aa10982c03e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/psychomancer-card3-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2803,7 +2803,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/technomancer-card1-front.jpg?v=9afc4ebcef0f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/technomancer-card1-front.jpg?v=7e9c5d7290a1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/technomancer-card1-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2812,7 +2812,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/technomancer-card2-front.jpg?v=bc66455ef77c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/technomancer-card2-front.jpg?v=460fda9e1244",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/technomancer-card2-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2821,7 +2821,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/technomancer-card3-front.jpg?v=f7100aae744b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/technomancer-card3-front.jpg?v=79416078d45f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/datacards/technomancer-card3-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3595,7 +3595,7 @@
       ],
       "CustomDeck": {
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-magnification-conduits-front.jpg?v=25872a8a2e1b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-magnification-conduits-front.jpg?v=021e06e2e867",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-magnification-conduits-back.jpg?v=1784729910",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3604,7 +3604,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-phase-shifter-front.jpg?v=57c2c69cb342",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-phase-shifter-front.jpg?v=3281037ec9f8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-phase-shifter-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3613,7 +3613,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-tesla-weave-front.jpg?v=a810b593f92e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-tesla-weave-front.jpg?v=7bd8263327b1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-tesla-weave-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3622,7 +3622,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-tesseract-cube-front.jpg?v=98e552434b15",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-tesseract-cube-front.jpg?v=f224a47607d6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/equipment/hierotek-circle-tesseract-cube-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3879,7 +3879,7 @@
       ],
       "CustomDeck": {
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-cortical-control-front.jpg?v=f4780277372e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-cortical-control-front.jpg?v=78fd33358313",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-cortical-control-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3888,7 +3888,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-dimensional-ambush-front.jpg?v=8db29e94a68a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-dimensional-ambush-front.jpg?v=12b9d476ccb2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-dimensional-ambush-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3897,7 +3897,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-living-lightning-front.jpg?v=ac6371cb2a04",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-living-lightning-front.jpg?v=5c85c1193254",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-living-lightning-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3906,7 +3906,7 @@
           "Type": 0
         },
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-reanimated-function-front.jpg?v=54c2a6b79416",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-reanimated-function-front.jpg?v=4208da2818ae",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/firefight_ploys/hierotek-circle-reanimated-function-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4163,7 +4163,7 @@
       ],
       "CustomDeck": {
         "1028": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-command-underlings-front.jpg?v=9f0857ad2273",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-command-underlings-front.jpg?v=d07835b80211",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-command-underlings-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4172,7 +4172,7 @@
           "Type": 0
         },
         "1029": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-methodical-elimination-front.jpg?v=f91bf8b99ba5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-methodical-elimination-front.jpg?v=a27f393f8df5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-methodical-elimination-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4181,7 +4181,7 @@
           "Type": 0
         },
         "1030": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-relentless-onslaught-front.jpg?v=72a7b9dd98f8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-relentless-onslaught-front.jpg?v=803d1f697144",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-relentless-onslaught-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -4190,7 +4190,7 @@
           "Type": 0
         },
         "1031": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-undying-androids-front.jpg?v=faae74e182b0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-undying-androids-front.jpg?v=c844a879a3d0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/hierotek-circle/cards/strategy_ploys/hierotek-circle-undying-androids-back.jpg?v=1783538102",
           "NumWidth": 1,
           "NumHeight": 1,

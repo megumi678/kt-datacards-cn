@@ -281,7 +281,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/operatives_selection/chaos-cult-operative-selection-front.jpg?v=4bc1d8237f41",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/operatives_selection/chaos-cult-operative-selection-front.jpg?v=501f59fea52f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/operatives_selection/chaos-cult-operative-selection-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -352,7 +352,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card1-front.jpg?v=eec1f8cf1815",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card1-front.jpg?v=e29331a9822e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card1-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -361,7 +361,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card2-front.jpg?v=4c6184d7141a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card2-front.jpg?v=db7fe42aad68",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card2-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -370,7 +370,7 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card3-front.jpg?v=5dbb9040e72f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card3-front.jpg?v=53293bc69a01",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card3-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -379,7 +379,7 @@
           "Type": 0
         },
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card4-front.jpg?v=055b6300a717",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card4-front.jpg?v=6fa2491eaf2c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card4-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -388,7 +388,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card5-front.jpg?v=5b2cadfef23b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card5-front.jpg?v=3a1c76ada70e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card5-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -397,7 +397,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card6-front.jpg?v=09f09b46a772",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card6-front.jpg?v=f6f16fa50e4d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card6-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -406,7 +406,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card7-front.jpg?v=4c1cc699d567",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card7-front.jpg?v=8008c91ebc24",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card7-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -415,8 +415,8 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-mutation-front.jpg?v=761c17f03761",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-mutation-back.jpg?v=56697d66b9b4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-mutation-front.jpg?v=dfc5dc16c4b4",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/faction_rules/chaos-cult-mutation-back.jpg?v=a769d0aecf71",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -863,7 +863,7 @@
       ],
       "CustomDeck": {
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/blessed-blade-front.jpg?v=299deab70252",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/blessed-blade-front.jpg?v=fef0466c4b99",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/blessed-blade-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -872,7 +872,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/chaos-devotee-front.jpg?v=26ad34b3cb10",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/chaos-devotee-front.jpg?v=e9f101b8fa94",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/chaos-devotee-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -881,7 +881,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/chaos-mutant-front.jpg?v=931f0e366013",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/chaos-mutant-front.jpg?v=1fd290a7071a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/chaos-mutant-back.jpg?v=1784729906",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -890,7 +890,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/chaos-torment-front.jpg?v=cba3402638c0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/chaos-torment-front.jpg?v=208251b60406",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/chaos-torment-back.jpg?v=1784729906",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -899,7 +899,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/cult-demagogue-front.jpg?v=51456761b98b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/cult-demagogue-front.jpg?v=3b7158e8e5df",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/cult-demagogue-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -908,8 +908,8 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/iconarch-front.jpg?v=65dcd07e42bd",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/iconarch-back.jpg?v=c9c4abab7567",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/iconarch-front.jpg?v=79a7476b6019",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/iconarch-back.jpg?v=f70ed6c30837",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -917,7 +917,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/mindwitch-front.jpg?v=8f1e1449d942",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/mindwitch-front.jpg?v=535c396ffb61",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/datacards/mindwitch-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1315,7 +1315,7 @@
       ],
       "CustomDeck": {
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-baleful-script-front.jpg?v=4dfef8b8d7e1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-baleful-script-front.jpg?v=145bd47f2140",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-baleful-script-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1324,7 +1324,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-covert-guises-front.jpg?v=688e01fa6ef6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-covert-guises-front.jpg?v=ec24a2b1ecbe",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-covert-guises-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1333,7 +1333,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-unholy-talisman-front.jpg?v=4b00f1da155e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-unholy-talisman-front.jpg?v=3dfeb0ddb966",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-unholy-talisman-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1342,7 +1342,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-vile-blessing-front.jpg?v=1df370cff82b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-vile-blessing-front.jpg?v=513dd5fbcd68",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/equipment/chaos-cult-vile-blessing-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1599,7 +1599,7 @@
       ],
       "CustomDeck": {
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-abhorrent-mutation-front.jpg?v=3336ecb4dbc4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-abhorrent-mutation-front.jpg?v=ed028ad9c640",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-abhorrent-mutation-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1608,7 +1608,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-faithful-follower-front.jpg?v=586eb79af6ef",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-faithful-follower-front.jpg?v=d182e558cfa3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-faithful-follower-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1617,7 +1617,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-frenzied-demise-front.jpg?v=808a83570a8b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-frenzied-demise-front.jpg?v=1b5032f86ee6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-frenzied-demise-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1626,7 +1626,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-unleash-the-daemon-front.jpg?v=80914963335a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-unleash-the-daemon-front.jpg?v=58d6f087d373",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/firefight_ploys/chaos-cult-unleash-the-daemon-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1883,7 +1883,7 @@
       ],
       "CustomDeck": {
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-creatures-of-nightmare-front.jpg?v=43fdad7723b6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-creatures-of-nightmare-front.jpg?v=ee049cafccc7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-creatures-of-nightmare-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1892,7 +1892,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-exaltation-in-pain-front.jpg?v=36d808517944",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-exaltation-in-pain-front.jpg?v=77ec89d5ab55",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-exaltation-in-pain-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1901,7 +1901,7 @@
           "Type": 0
         },
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-fervent-onslaught-front.jpg?v=a740c3aa1c7d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-fervent-onslaught-front.jpg?v=fa1fb6082c31",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-fervent-onslaught-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1910,7 +1910,7 @@
           "Type": 0
         },
         "1028": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-sickening-aura-front.jpg?v=585960f0af97",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-sickening-aura-front.jpg?v=7b1be3f2204a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/chaos-cult/cards/strategy_ploys/chaos-cult-sickening-aura-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,

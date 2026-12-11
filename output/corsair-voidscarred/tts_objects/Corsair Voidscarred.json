@@ -1278,8 +1278,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/operatives_selection/corsair-voidscarred-operative-selection-front.jpg?v=6646108b0679",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/operatives_selection/corsair-voidscarred-operative-selection-back.jpg?v=822337a84308",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/operatives_selection/corsair-voidscarred-operative-selection-front.jpg?v=a5d6945d736a",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/operatives_selection/corsair-voidscarred-operative-selection-back.jpg?v=7e5a027b2030",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1343,7 +1343,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/faction_rules/corsair-voidscarred-aeldari-raiders-front.jpg?v=fbf416c716f4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/faction_rules/corsair-voidscarred-aeldari-raiders-front.jpg?v=8441d80f841e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/faction_rules/corsair-voidscarred-aeldari-raiders-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1352,7 +1352,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/faction_rules/corsair-voidscarred-rifles-front.jpg?v=c1cc4412d950",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/faction_rules/corsair-voidscarred-rifles-front.jpg?v=e76802bdd0cc",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/faction_rules/corsair-voidscarred-rifles-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1510,7 +1510,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/token_guide/corsair-voidscarred-token-guide-front.jpg?v=ecce4bee616f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/token_guide/corsair-voidscarred-token-guide-front.jpg?v=fc6b8c72710a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/token_guide/corsair-voidscarred-token-guide-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1584,7 +1584,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-fate-dealer-front.jpg?v=616dda678f21",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-fate-dealer-front.jpg?v=e18104f8db99",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-fate-dealer-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1593,7 +1593,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-felarch-front.jpg?v=81d4d3b1c380",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-felarch-front.jpg?v=1448daec2ade",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-felarch-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1602,7 +1602,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-gunner-front.jpg?v=991767d54e60",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-gunner-front.jpg?v=0041199b2906",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-gunner-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1611,7 +1611,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-heavy-gunner-front.jpg?v=665b5a0e83f6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-heavy-gunner-front.jpg?v=ee3bef945305",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-heavy-gunner-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1620,7 +1620,7 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-kurnathi-front.jpg?v=893e00ebb27e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-kurnathi-front.jpg?v=3319171f1213",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-kurnathi-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1629,7 +1629,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-kurnite-hunter-front.jpg?v=a43846d02c2e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-kurnite-hunter-front.jpg?v=b17043e153ba",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-kurnite-hunter-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1638,8 +1638,8 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-shade-runner-front.jpg?v=0447ea6b5d9a",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-shade-runner-back.jpg?v=685439e7f06e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-shade-runner-front.jpg?v=6e05ea8dc039",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-shade-runner-back.jpg?v=52600523b084",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1647,7 +1647,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-soul-weaver-front.jpg?v=11edfee81ec5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-soul-weaver-front.jpg?v=6e83fc0a3dd9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-soul-weaver-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1656,7 +1656,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-starstorm-duellist-front.jpg?v=c22a934ea81b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-starstorm-duellist-front.jpg?v=65d2bf356dfa",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-starstorm-duellist-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1665,7 +1665,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-warrior-front.jpg?v=e663ecad6e33",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-warrior-front.jpg?v=e4568f5e1f8a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-warrior-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1674,8 +1674,8 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-way-seeker-front.jpg?v=440674b11126",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-way-seeker-back.jpg?v=c489f0365742",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-way-seeker-front.jpg?v=546b980c3119",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/datacards/voidscarred-way-seeker-back.jpg?v=ea793ae40f7e",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2260,7 +2260,7 @@
       ],
       "CustomDeck": {
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-diuturnal-mantles-front.jpg?v=b5b97330b741",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-diuturnal-mantles-front.jpg?v=bdd8da5a1310",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-diuturnal-mantles-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2269,7 +2269,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-mistfield-front.jpg?v=b0728a3e0007",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-mistfield-front.jpg?v=71817c9dda51",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-mistfield-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2278,7 +2278,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-runes-of-guidance-front.jpg?v=066f30a19db6",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-runes-of-guidance-front.jpg?v=d3329b656fb6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-runes-of-guidance-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2287,7 +2287,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-star-charts-front.jpg?v=f46a33a54d8c",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-star-charts-front.jpg?v=04979dcc59ae",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/equipment/corsair-voidscarred-star-charts-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2544,7 +2544,7 @@
       ],
       "CustomDeck": {
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-capricious-flight-front.jpg?v=ab5916dade22",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-capricious-flight-front.jpg?v=308fef8f83b0",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-capricious-flight-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2553,7 +2553,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-contemptuous-adventurer-front.jpg?v=cc8f680413e7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-contemptuous-adventurer-front.jpg?v=c7801f712cb5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-contemptuous-adventurer-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2562,7 +2562,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-light-fingers-front.jpg?v=12bd84768dd2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-light-fingers-front.jpg?v=77eb45ecf8e8",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-light-fingers-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2571,7 +2571,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-opportunistic-fighters-front.jpg?v=0672d4d03a12",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-opportunistic-fighters-front.jpg?v=bbce005cc6ad",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/firefight_ploys/corsair-voidscarred-opportunistic-fighters-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2828,7 +2828,7 @@
       ],
       "CustomDeck": {
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-mobile-engagement-front.jpg?v=1b3b470253e4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-mobile-engagement-front.jpg?v=66879fd8975c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-mobile-engagement-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2837,7 +2837,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-outcasts-front.jpg?v=1f2eecc025a1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-outcasts-front.jpg?v=b4a4643bd167",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-outcasts-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2846,7 +2846,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-piratical-profiteers-front.jpg?v=e75e7fe0de9a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-piratical-profiteers-front.jpg?v=26da6b720311",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-piratical-profiteers-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2855,7 +2855,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-plunderers-front.jpg?v=8c733233c56b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-plunderers-front.jpg?v=afb63d3e106c",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/corsair-voidscarred/cards/strategy_ploys/corsair-voidscarred-plunderers-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,

@@ -1878,8 +1878,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/operatives_selection/death-korps-operative-selection-front.jpg?v=452678e2a792",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/operatives_selection/death-korps-operative-selection-back.jpg?v=2f15cbe2a4d1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/operatives_selection/death-korps-operative-selection-front.jpg?v=41a0ad6bbb36",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/operatives_selection/death-korps-operative-selection-back.jpg?v=f67e22a4b33e",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -1944,7 +1944,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/faction_rules/death-korps-guardsmen-orders-card1-front.jpg?v=a320c1f008af",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/faction_rules/death-korps-guardsmen-orders-card1-front.jpg?v=5e3390fd1df6",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/faction_rules/death-korps-guardsmen-orders-card1-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1953,7 +1953,7 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/faction_rules/death-korps-guardsmen-orders-card2-front.jpg?v=efc491b6ff86",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/faction_rules/death-korps-guardsmen-orders-card2-front.jpg?v=c13d300e68cd",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/faction_rules/death-korps-guardsmen-orders-card2-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1962,7 +1962,7 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/faction_rules/death-korps-guardsmen-orders-card3-front.jpg?v=ed01afe313de",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/faction_rules/death-korps-guardsmen-orders-card3-front.jpg?v=402ca7b20921",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/faction_rules/death-korps-guardsmen-orders-card3-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2167,7 +2167,7 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/token_guide/death-korps-token-guide-front.jpg?v=988f73f870cc",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/token_guide/death-korps-token-guide-front.jpg?v=5d37a0e57032",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/token_guide/death-korps-token-guide-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2242,7 +2242,7 @@
       ],
       "CustomDeck": {
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-bruiser-front.jpg?v=80ffd3441227",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-bruiser-front.jpg?v=8bbf2e4439a1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-bruiser-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2251,8 +2251,8 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-confidant-front.jpg?v=d8a31f6724de",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-confidant-back.jpg?v=7dd58b94fab7",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-confidant-front.jpg?v=e47337d3cd02",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-confidant-back.jpg?v=5d00f064e493",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2260,7 +2260,7 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-gunner-front.jpg?v=537078a0f956",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-gunner-front.jpg?v=cfb1072494e1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-gunner-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2269,8 +2269,8 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-medic-front.jpg?v=9f580da52d63",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-medic-back.jpg?v=6a1b7e14802e",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-medic-front.jpg?v=08e1ffd07547",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-medic-back.jpg?v=35859fe539aa",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2278,7 +2278,7 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-sapper-front.jpg?v=32f72f37665a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-sapper-front.jpg?v=1e514bdc567d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-sapper-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2287,7 +2287,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-sniper-front.jpg?v=ddefd0b83132",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-sniper-front.jpg?v=9d765c7de74a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-sniper-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2296,7 +2296,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-spotter-front.jpg?v=57379fc169e0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-spotter-front.jpg?v=b3746ca50636",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-spotter-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2305,7 +2305,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-trooper-front.jpg?v=3a7e6dcbc0e5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-trooper-front.jpg?v=caa5bfc510b4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-trooper-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2314,7 +2314,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-veteran-front.jpg?v=2c2f213944bd",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-veteran-front.jpg?v=54f42cd06547",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-veteran-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2323,7 +2323,7 @@
           "Type": 0
         },
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-vox-operator-front.jpg?v=f9b7233177ac",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-vox-operator-front.jpg?v=512ad0267422",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-vox-operator-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2332,8 +2332,8 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-watchmaster-front.jpg?v=3a5e457be0ac",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-watchmaster-back.jpg?v=8214248ef750",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-watchmaster-front.jpg?v=522cb7da2e10",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-watchmaster-back.jpg?v=bb964ec62a37",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -2341,7 +2341,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-zealot-front.jpg?v=568da1dae9c1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-zealot-front.jpg?v=c627ad1f0b52",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/datacards/death-korps-zealot-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2974,7 +2974,7 @@
       ],
       "CustomDeck": {
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-chronometer-front.jpg?v=50cac7e65eaa",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-chronometer-front.jpg?v=cc2cbd214baf",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-chronometer-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2983,7 +2983,7 @@
           "Type": 0
         },
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-comm-beads-front.jpg?v=8721f3d8ff12",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-comm-beads-front.jpg?v=7eaa46c7d7d1",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-comm-beads-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -2992,7 +2992,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-gas-bombardment-front.jpg?v=dff3798ea269",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-gas-bombardment-front.jpg?v=c50c6d9b5e06",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-gas-bombardment-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3001,7 +3001,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-hand-axes-front.jpg?v=030434cec765",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-hand-axes-front.jpg?v=669ecd05b715",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/equipment/death-korps-hand-axes-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3258,7 +3258,7 @@
       ],
       "CustomDeck": {
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-combined-arms-front.jpg?v=19f629bdcec0",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-combined-arms-front.jpg?v=240e685e1da2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-combined-arms-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3267,7 +3267,7 @@
           "Type": 0
         },
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-in-death-atonement-front.jpg?v=f80cad656337",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-in-death-atonement-front.jpg?v=2bac0528761e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-in-death-atonement-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3276,7 +3276,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-in-life-shame-front.jpg?v=7c8f4aa4956a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-in-life-shame-front.jpg?v=09452c6abf8a",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-in-life-shame-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3285,7 +3285,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-inspirational-leadership-front.jpg?v=1dd08d523a90",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-inspirational-leadership-front.jpg?v=29fa3611d2af",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/firefight_ploys/death-korps-inspirational-leadership-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3542,7 +3542,7 @@
       ],
       "CustomDeck": {
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-clear-the-line-front.jpg?v=20742ea39c3a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-clear-the-line-front.jpg?v=1918c41ae7b3",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-clear-the-line-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3551,7 +3551,7 @@
           "Type": 0
         },
         "1026": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-regroup-front.jpg?v=5d1b1f6ce5c8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-regroup-front.jpg?v=17ac3679a0d5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-regroup-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3560,7 +3560,7 @@
           "Type": 0
         },
         "1027": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-siege-warfare-front.jpg?v=9616612caa96",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-siege-warfare-front.jpg?v=98e883297872",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-siege-warfare-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -3569,7 +3569,7 @@
           "Type": 0
         },
         "1028": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-take-cover-front.jpg?v=25169b364555",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-take-cover-front.jpg?v=4227150f53f9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/death-korps/cards/strategy_ploys/death-korps-take-cover-back.jpg?v=1783537675",
           "NumWidth": 1,
           "NumHeight": 1,

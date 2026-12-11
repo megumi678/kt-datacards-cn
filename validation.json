@@ -5,6 +5,7 @@
   "asset_references": 4665,
   "unique_lua_scripts_compiled": 63,
   "mock_spawns": 50,
-  "in_game_validation": "Earlier release tested by user; legion-of-the-damned, nobz-mob and updated menu require TTS smoke testing.",
-  "menu_name_checks": 50
+  "in_game_validation": "User confirmed 50-team menu and Chaos Cult name; HD images and pinyin order require in-game testing.",
+  "pinyin_sort_checked": true,
+  "hd_faces_checked": 1543
 }

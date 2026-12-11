@@ -281,8 +281,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "1000": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/operatives_selection/warpcoven-operative-selection-front.jpg?v=82e13eab8163",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/operatives_selection/warpcoven-operative-selection-back.jpg?v=ba060a30d9b2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/operatives_selection/warpcoven-operative-selection-front.jpg?v=c770e055fa0c",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/operatives_selection/warpcoven-operative-selection-back.jpg?v=ef4e91f583dc",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -347,7 +347,7 @@
       ],
       "CustomDeck": {
         "1001": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/faction_rules/warpcoven-astartes-front.jpg?v=648534aa0bbf",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/faction_rules/warpcoven-astartes-front.jpg?v=7cbccbb5f869",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/faction_rules/warpcoven-astartes-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -356,8 +356,8 @@
           "Type": 0
         },
         "1002": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/faction_rules/warpcoven-boons-of-tzeentch-card1-front.jpg?v=e2bbce890b5a",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/faction_rules/warpcoven-boons-of-tzeentch-card1-back.jpg?v=cc4a75986f82",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/faction_rules/warpcoven-boons-of-tzeentch-card1-front.jpg?v=3f4032be8d47",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/faction_rules/warpcoven-boons-of-tzeentch-card1-back.jpg?v=1198c85efe67",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -365,8 +365,8 @@
           "Type": 0
         },
         "1003": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/faction_rules/warpcoven-boons-of-tzeentch-card2-front.jpg?v=2b474f59d121",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/faction_rules/warpcoven-boons-of-tzeentch-card2-back.jpg?v=ab392fb388e1",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/faction_rules/warpcoven-boons-of-tzeentch-card2-front.jpg?v=c310d6adcfd2",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/faction_rules/warpcoven-boons-of-tzeentch-card2-back.jpg?v=013978b5838a",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -581,7 +581,7 @@
       ],
       "CustomDeck": {
         "1004": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/rubric-marine-gunner-front.jpg?v=5339b8c78189",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/rubric-marine-gunner-front.jpg?v=24b4823697b9",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/rubric-marine-gunner-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -590,7 +590,7 @@
           "Type": 0
         },
         "1005": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/rubric-marine-icon-bearer-front.jpg?v=f0d68578c0ba",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/rubric-marine-icon-bearer-front.jpg?v=b9c657723406",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/rubric-marine-icon-bearer-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -599,7 +599,7 @@
           "Type": 0
         },
         "1006": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/rubric-marine-warrior-front.jpg?v=83eb2dd5fb0b",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/rubric-marine-warrior-front.jpg?v=90d0cff3cbd7",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/rubric-marine-warrior-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -608,8 +608,8 @@
           "Type": 0
         },
         "1007": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-destiny-front.jpg?v=07145ab223e7",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-destiny-back.jpg?v=f3e1ea940ffb",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-destiny-front.jpg?v=424f1b729c72",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-destiny-back.jpg?v=c504e65c5694",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -617,8 +617,8 @@
           "Type": 0
         },
         "1008": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-tempyrion-front.jpg?v=c8bf9fb44381",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-tempyrion-back.jpg?v=9b2c9fbeffc8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-tempyrion-front.jpg?v=ff75b552e544",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-tempyrion-back.jpg?v=2d9cc525099c",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -626,8 +626,8 @@
           "Type": 0
         },
         "1009": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-warpfire-front.jpg?v=e8166dbdf0cd",
-          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-warpfire-back.jpg?v=199294e65a1d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-warpfire-front.jpg?v=a546aecf4742",
+          "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/sorcerer-of-warpfire-back.jpg?v=2c6ae82bbea1",
           "NumWidth": 1,
           "NumHeight": 1,
           "BackIsHidden": true,
@@ -635,7 +635,7 @@
           "Type": 0
         },
         "1010": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-champion-front.jpg?v=31ccb4078c22",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-champion-front.jpg?v=6f75fea0ebd2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-champion-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -644,7 +644,7 @@
           "Type": 0
         },
         "1011": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-horn-bearer-front.jpg?v=16e2978c45c4",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-horn-bearer-front.jpg?v=1f27d43ce49b",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-horn-bearer-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -653,7 +653,7 @@
           "Type": 0
         },
         "1012": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-icon-bearer-front.jpg?v=0ad152d619d8",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-icon-bearer-front.jpg?v=3be52dd53a58",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-icon-bearer-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -662,7 +662,7 @@
           "Type": 0
         },
         "1013": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-warrior-front.jpg?v=4e0d52e5ea52",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-warrior-front.jpg?v=1ef38ca2db27",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/datacards/tzaangor-warrior-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1201,7 +1201,7 @@
       ],
       "CustomDeck": {
         "1014": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-arcane-robes-front.jpg?v=c8c67e9aa66d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-arcane-robes-front.jpg?v=0382ac97d0e5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-arcane-robes-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1210,7 +1210,7 @@
           "Type": 0
         },
         "1015": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-daemonmaw-weapons-front.jpg?v=7cf0ad68df96",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-daemonmaw-weapons-front.jpg?v=8ab351c56e50",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-daemonmaw-weapons-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1219,7 +1219,7 @@
           "Type": 0
         },
         "1016": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-ensorcelled-rounds-front.jpg?v=2a983bdde2ad",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-ensorcelled-rounds-front.jpg?v=8253368a559f",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-ensorcelled-rounds-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1228,7 +1228,7 @@
           "Type": 0
         },
         "1017": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-sorcerous-scrolls-front.jpg?v=7ae2883aa198",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-sorcerous-scrolls-front.jpg?v=89055038dfb4",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/equipment/warpcoven-sorcerous-scrolls-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1485,7 +1485,7 @@
       ],
       "CustomDeck": {
         "1018": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-all-is-dust-front.jpg?v=4d8d63c2a9c5",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-all-is-dust-front.jpg?v=299ade9ff64e",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-all-is-dust-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1494,7 +1494,7 @@
           "Type": 0
         },
         "1019": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-capricious-plan-front.jpg?v=ca09d8b0330d",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-capricious-plan-front.jpg?v=e8d359792859",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-capricious-plan-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1503,7 +1503,7 @@
           "Type": 0
         },
         "1020": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-mutant-herd-front.jpg?v=c66bd2f13308",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-mutant-herd-front.jpg?v=a1fce4e947f5",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-mutant-herd-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1512,7 +1512,7 @@
           "Type": 0
         },
         "1021": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-psychic-cabal-front.jpg?v=34b39ab72f0f",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-psychic-cabal-front.jpg?v=9982e3573955",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/firefight_ploys/warpcoven-psychic-cabal-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1769,7 +1769,7 @@
       ],
       "CustomDeck": {
         "1022": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-aetherial-warding-front.jpg?v=61937c412b8a",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-aetherial-warding-front.jpg?v=a7186e9edc66",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-aetherial-warding-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1778,7 +1778,7 @@
           "Type": 0
         },
         "1023": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-brotherhood-of-sorcerers-front.jpg?v=c4d865772c76",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-brotherhood-of-sorcerers-front.jpg?v=8fcfb0e1fe1d",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-brotherhood-of-sorcerers-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1787,7 +1787,7 @@
           "Type": 0
         },
         "1024": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-fate-itself-is-my-weapon-front.jpg?v=fa2e7e861b89",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-fate-itself-is-my-weapon-front.jpg?v=4fb3fead76b2",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-fate-itself-is-my-weapon-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
@@ -1796,7 +1796,7 @@
           "Type": 0
         },
         "1025": {
-          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-savage-herd-front.jpg?v=531654e301c2",
+          "FaceURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-savage-herd-front.jpg?v=13fd919a13ab",
           "BackURL": "https://raw.githubusercontent.com/megumi678/kt-datacards-cn/main/output/warpcoven/cards/strategy_ploys/warpcoven-savage-herd-back.jpg?v=1783538618",
           "NumWidth": 1,
           "NumHeight": 1,
